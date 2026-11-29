@@ -1,0 +1,10 @@
+/* A: use color only for the offer, its value and its deadline. */
+.direction-plain .deal-ribbon span:last-child{color:#a13b1d;font-weight:700}
+.direction-plain .offer-heading h2>strong{color:#007a42}
+.direction-plain .offer-value b{color:#a13b1d;border-bottom:3px solid #e4bc46;padding-bottom:2px}
+.direction-plain .price-comparison thead th:nth-child(3){background:#087343;color:#fff;font-weight:700}
+.direction-plain .price-comparison tbody td:nth-child(3){background:#e8f5eb}
+.direction-plain .price-comparison tbody td strong{color:#00743e}
+.direction-plain .price-comparison tfoot td:last-child{background:#087343;border-top-color:#087343}
+.direction-plain .price-comparison tfoot td:last-child strong{color:#fff}
+.direction-plain .perk-pair strong,.direction-plain .perk-ticket-total strong{color:#087343}
