@@ -855,3 +855,12 @@ footer.site-footer{padding-top:26px;padding-bottom:12px}
 @media(max-width:360px){#model-cases .case-sales-chart .case-chart-value{font-size:20px}}
 
 #model-cases .case-sales-note{font-size:12px!important;line-height:1.8!important;color:#34444f;margin:16px 0 0;text-align:left}
+
+/* 検索後に商材・仕事内容を読み取りやすくする。狭い画面でも見出しの横幅を確保 */
+@media(max-width:700px){
+#rewards .agency-offer-product{display:grid;grid-template-columns:80px minmax(0,1fr);gap:10px 14px;width:100%}
+#rewards .agency-offer-product>div{display:contents}
+#rewards .agency-offer-product>img{grid-area:1/1;width:80px}
+#rewards .agency-offer-product>div>span{grid-area:1/2}
+#main #rewards .agency-offer-product h3,#rewards .agency-offer-product p{grid-column:1/-1;margin:0!important}
+}
