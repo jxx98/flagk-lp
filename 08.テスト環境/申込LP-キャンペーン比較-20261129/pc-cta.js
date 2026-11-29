@@ -6,11 +6,16 @@
   if(!form||!panel||!title)return;
   const benefit=panel.querySelector('.pc-form-benefit');
   const caption=panel.querySelector('.old-hero-form-caption');
+  const standard=title.hasAttribute('data-standard-copy');
+  const originalTitle=title.innerHTML;
   const syncCopy=()=>{
     const value=form.querySelector('input[name="h_new_store"]:checked')?.value;
-    title.textContent=value==='name_change'?'屋号・店舗名変更のご相談':value==='no'?'ご利用中・手続き中のご相談':'キャンペーンで出店を申し込む';
-    benefit.hidden=value!=='yes';
-    caption.textContent=value==='yes'?'送信後、担当者が適用条件をご案内します。':'送信後、担当者よりご連絡します。';
+    if(value==='name_change')title.textContent='屋号・店舗名変更のご相談';
+    else if(value==='no')title.textContent='ご利用中・手続き中のご相談';
+    else if(standard)title.innerHTML=originalTitle;
+    else title.textContent='キャンペーンで出店を申し込む';
+    if(benefit)benefit.hidden=value!=='yes';
+    caption.textContent=value==='yes'&&!standard?'送信後、担当者が適用条件をご案内します。':'送信後、担当者よりご連絡します。';
   };
   form.addEventListener('change',syncCopy);syncCopy();
   let observer;

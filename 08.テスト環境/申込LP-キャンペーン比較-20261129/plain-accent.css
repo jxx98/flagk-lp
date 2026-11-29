@@ -8,3 +8,41 @@
 .direction-plain .price-comparison tfoot td:last-child{background:#087343;border-top-color:#087343}
 .direction-plain .price-comparison tfoot td:last-child strong{color:#fff}
 .direction-plain .perk-pair strong,.direction-plain .perk-ticket-total strong{color:#087343}
+/* Keep the white price table; make the extra benefits feel like a ticket. */
+.direction-plain #pc-form-title{color:#202822}
+.direction-plain .offer-heading .offer-value{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 10px;margin-top:14px;color:#4e5e52}
+.direction-plain .offer-saving{display:inline-flex;align-items:baseline;gap:6px;white-space:nowrap}
+.direction-plain .offer-value b{font:800 31px/1.2 Arial,sans-serif;padding-bottom:2px}
+.direction-plain .offer-value b small{font-family:'Noto Sans JP',sans-serif;font-size:15px;margin-left:3px}
+.direction-plain .offer-saving>strong{font-size:19px;color:#a13b1d}
+.direction-plain .perk-ticket{position:relative;margin:0 25px 18px;padding:17px 22px 16px;border:1px solid #d6b34c;background:#fff1b5;text-align:left}
+.direction-plain .perk-ticket:before,.direction-plain .perk-ticket:after{display:block;width:20px;height:20px;top:50%;background:#fff;transform:translateY(-50%);border-radius:50%}
+.direction-plain .perk-ticket:before{left:-11px}.direction-plain .perk-ticket:after{right:-11px}
+.direction-plain .perk-ticket-label{color:#34503b;font-size:12px;display:flex;align-items:baseline;gap:9px;margin-bottom:12px}
+.direction-plain .perk-ticket-label strong{font-size:22px;color:#a13b1d;font-weight:800}
+.direction-plain .perk-pair>div+span+div{border-left:1px dashed #b99738}
+.direction-plain .perk-pair strong{font-size:33px}
+.direction-plain .perk-ticket-total{margin-top:13px;padding-top:10px;border-top:1px dashed #b99738;color:#5d552b}
+.direction-plain .perk-ticket-total strong{font-size:16px}
+.direction-plain .campaign-float{background:#fff1b5;border:1px solid #d6b34c;border-radius:2px!important;mask:radial-gradient(circle at 0 50%,#0000 9px,#000 9.5px) left/51% 100% no-repeat,radial-gradient(circle at 100% 50%,#0000 9px,#000 9.5px) right/51% 100% no-repeat}
+.direction-plain .float-deadline{background:#087343}
+.direction-plain .float-body{padding-inline:22px}
+.direction-plain .float-bonus{border-bottom:1px dashed #b99738;padding-bottom:11px;margin-bottom:11px}
+.direction-plain .float-price strong{color:#087343}
+.direction-plain .float-cta{border-radius:2px}
+@media(min-width:900px){.direction-plain .campaign-offer .deal-action{display:none}}
+@media(max-width:768px){
+ .direction-plain .offer-heading .offer-value{gap:5px 7px;margin-top:11px;font-size:11px}
+ .direction-plain .offer-value b{font-size:27px}.direction-plain .offer-value b small{font-size:13px}.direction-plain .offer-saving>strong{font-size:17px}
+ .direction-plain .perk-ticket{margin:0 16px 14px;padding:13px 16px}.direction-plain .perk-ticket-label{font-size:11px;margin-bottom:10px}
+ .direction-plain .perk-ticket-label strong{font-size:20px}.direction-plain .perk-pair strong{font-size:28px}
+ .direction-plain .perk-ticket-total{margin-top:11px;padding-top:8px;font-size:10px}.direction-plain .perk-ticket-total strong{font-size:14px}
+ .direction-plain .mb-bar.deal-mobile-bar{background:#fff1b5;border:1px solid #d6b34c;border-radius:2px;box-shadow:none;mask:radial-gradient(circle at 0 50%,#0000 8px,#000 8.5px) left/51% 100% no-repeat,radial-gradient(circle at 100% 50%,#0000 8px,#000 8.5px) right/51% 100% no-repeat}
+ .direction-plain .mobile-deal-link{padding-left:18px;padding-right:17px;grid-template-columns:minmax(0,1fr) 91px}
+ .direction-plain .mobile-deal-top{color:#344b34}.direction-plain .mobile-deal-top b{color:#a13b1d}
+ .direction-plain .mobile-deal-price s{color:#6e775f}.direction-plain .mobile-deal-price>span{color:#34503b}.direction-plain .mobile-deal-price strong{color:#087343}
+ .direction-plain .mobile-deal-bonus{color:#344b34}.direction-plain .mobile-deal-bonus b{color:#087343}
+ .direction-plain .mobile-deal-cta{position:relative;border-radius:2px;background:#c94015;color:white}
+ .direction-plain .mobile-deal-cta:before{content:'';position:absolute;left:-9px;top:-12px;bottom:-12px;border-left:1px dashed #b99738}
+}
+@media(max-width:359px){.direction-plain .perk-pair strong{font-size:24px}.direction-plain .mobile-deal-link{grid-template-columns:minmax(0,1fr) 77px}.direction-plain .offer-value b{font-size:24px}}
