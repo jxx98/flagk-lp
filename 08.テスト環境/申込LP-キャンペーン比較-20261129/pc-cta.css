@@ -1,0 +1,17 @@
+/* Comparison variant: one main desktop CTA, in the right form. */
+@media(min-width:900px){
+ .compare-page .campaign-offer .campaign-apply{display:none}
+ .compare-page .campaign-offer .deal-action{padding-top:4px}
+ .compare-page #hero .hv2-form-panel{display:flex;flex-direction:column;max-height:calc(100dvh - 135px);overflow:hidden}
+ .compare-page:has(.cookie-banner.cookie-show) #hero .hv2-form-panel{max-height:calc(100dvh - 205px)}
+ .compare-page #hero .old-hero-form-intro{flex:none;padding:19px 24px 12px}
+ .compare-page #pc-form-title{font-size:22px;line-height:1.5;margin:0;color:#193e2c}
+ .pc-form-benefit{margin:10px 0 0;padding:9px 12px;background:#fff2c1;border-left:3px solid #e8b93b;border-radius:4px;color:#42513c;font-size:12px;line-height:1.8;font-weight:700}
+ .pc-form-benefit strong{font-size:17px;color:#087343}
+ .compare-page .old-hero-form-scroll{min-height:0;flex:1 1 auto;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#b9ccbd #f4f7f1}
+ .compare-page .old-hero-submit-dock{flex:none;padding:14px 24px;gap:8px}
+ .compare-page #hero-submit-btn{font-size:16px;background:#c94015;color:white;box-shadow:0 3px 0 #8e2b0b;min-height:50px}
+ .compare-page #hero-submit-btn:disabled{background:#f2c8b9;color:#7b4b3b;opacity:1;box-shadow:none;cursor:not-allowed}
+ .compare-page.campaign-hero-visible #cp-float{visibility:visible!important;opacity:1!important;pointer-events:auto!important}
+ .compare-page.pc-form-in-view #cp-float{visibility:hidden!important;opacity:0!important;pointer-events:none!important}
+}
