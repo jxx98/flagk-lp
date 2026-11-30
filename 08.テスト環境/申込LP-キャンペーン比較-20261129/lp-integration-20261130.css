@@ -45,8 +45,8 @@ body.direction-plain #cp-float,body.direction-plain #cp-mfloat,body.direction-pl
 .cb-heading{margin-bottom: 27px; text-align: center;}
 .cb-heading p{font-size: 13px; font-weight: 700; line-height: 1.6; margin: 0px 0px 7px; color: rgb(83, 108, 92);}
 .cb-heading h2{display: flex; align-items: baseline; justify-content: center; gap: 8px; font-size: 25px; line-height: 1.4; margin: 0px; font-weight: 800; letter-spacing: 0px;}
-.cb-heading h2 > strong{font-family: Arial, "Noto Sans JP", sans-serif; font-size: 44px; color: rgb(8, 115, 67);}
-.cb-heading h2 > strong > span{font-family: "Noto Sans JP", sans-serif; font-size: 22px; margin-left: 5px;}
+.cb-heading h2 > strong{font-family:Arial, "Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,-apple-system,BlinkMacSystemFont,sans-serif; font-size: 44px; color: rgb(8, 115, 67);}
+.cb-heading h2 > strong > span{font-family:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,-apple-system,BlinkMacSystemFont,sans-serif; font-size: 22px; margin-left: 5px;}
 .cb-grid{display: grid; grid-template-columns: minmax(0px, 1.5fr) minmax(0px, 1fr); gap: 26px;}
 .cb-fees,.cb-promotion{background: rgb(255, 255, 255); border: 1px solid rgb(220, 231, 223); border-radius: 12px; padding: 22px; min-width: 0px;}
 .cb-grid h3{display: flex; align-items: baseline; gap: 9px; font-size: 18px; font-weight: 800; line-height: 1.5; color: rgb(24, 62, 46); margin: 0px 0px 19px;}
@@ -233,7 +233,7 @@ body.direction-plain #hero .hv2-h1 .hv2-h1-keyword{font-size:18px}
 .hero-usual{display:flex;flex-direction:column;align-items:flex-start;gap:1px;color:#e7ece7;line-height:1.25}
 .hero-usual>small{font-size:12px;font-weight:500}
 .hero-usual>s{font:700 34px/1.3 Arial,sans-serif;text-decoration-thickness:2px;text-decoration-color:#e7ece7;white-space:nowrap}
-.hero-usual>s>small{font-family:'Noto Sans JP',sans-serif;font-size:17px;margin-left:2px}
+.hero-usual>s>small{font-family:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,-apple-system,BlinkMacSystemFont,sans-serif;font-size:17px;margin-left:2px}
 .hero-price-arrow{font-size:30px;color:#fff}
 .hero-zero{display:flex;align-items:baseline;gap:5px;font:800 96px/1.05 Arial,sans-serif;color:#ffd600;letter-spacing:-.035em}
 .hero-zero>small{font:700 36px/1.2 'Noto Sans JP',sans-serif;letter-spacing:0}
@@ -342,3 +342,11 @@ body.direction-plain #hero .hv2-circles{display:none}
  #campaign-breakdown .cb-heading::before{left:-7px}
  #campaign-breakdown .cb-heading::after{right:-7px}
 }
+
+/* Static weight faces avoid variable-font rendering issues in restricted browsers. */
+@font-face{font-family:"Noto Sans JP";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/noto-sans-jp-static-400-20261130.woff2") format("woff2")}
+@font-face{font-family:"Noto Sans JP";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/noto-sans-jp-static-500-20261130.woff2") format("woff2")}
+@font-face{font-family:"Noto Sans JP";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/noto-sans-jp-static-700-20261130.woff2") format("woff2")}
+@font-face{font-family:"Noto Sans JP";font-style:normal;font-weight:800;font-display:swap;src:url("fonts/noto-sans-jp-static-800-20261130.woff2") format("woff2")}
+@font-face{font-family:"Noto Sans JP";font-style:normal;font-weight:900;font-display:swap;src:url("fonts/noto-sans-jp-static-900-20261130.woff2") format("woff2")}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
