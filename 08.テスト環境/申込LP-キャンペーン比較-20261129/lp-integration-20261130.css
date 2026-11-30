@@ -1,0 +1,226 @@
+/* Integrated from hero-balance.css; obsolete trial selectors removed. */
+@media (min-width: 1150px) {body.direction-plain #hero .hv2-inner{width: calc(100% - 96px); max-width: 1344px; grid-template-columns: minmax(0px, 1fr) 400px; gap: 40px; padding: 32px 0px 34px; align-items: start;}
+body.direction-plain #hero .hv2-left{min-width: 0px;}
+body.direction-plain #hero .hv2-h1{font-size: 31px; line-height: 1.3; margin-bottom: 10px;}
+body.direction-plain #hero .hv2-callout{font-size: 13px; line-height: 1.7; margin-bottom: 20px;}
+.direction-plain #hero .hv2-form-panel{height: calc(100dvh - 145px); max-height: 760px; min-height: 500px;}
+.direction-plain:has(.cookie-banner.cookie-show) #hero .hv2-form-panel{height: calc(100dvh - 215px); min-height: 430px;}
+.direction-plain #hero .old-hero-form-intro{padding: 20px 24px 14px;}
+.direction-plain #pc-form-title{font-size: 22px; line-height: 1.5;}}
+@media (min-width: 1150px) and (max-width: 1250px) {body.direction-plain #hero .hv2-inner{width: calc(100% - 64px); grid-template-columns: minmax(0px, 1fr) 360px; gap: 28px;}}
+@media (min-width: 1150px) {body.direction-plain #hero .hv2-callout{margin-bottom: 14px;}
+.direction-plain #hero .hv2-form-panel:not(:has(input[type="radio"]:checked)){height: auto; min-height: 0px;}}
+@media (min-width: 1150px) and (max-height: 820px) {body.direction-plain #hero .hv2-inner{padding-top: 24px;}}
+body.direction-plain #hero.hv2{position: relative; display: block; height: auto; min-height: 0px;}
+body.direction-plain #hero > .hv2-picture{position: absolute; inset: 0px; width: 100%; height: 100%; overflow: hidden;}
+body.direction-plain #hero > .hv2-picture > img{display: block; width: 100%; height: 100%; object-fit: cover;}
+body.direction-plain #hero > .hv2-overlay{position: absolute; inset: 0px; width: 100%; height: 100%;}
+body.direction-plain #hero > .hv2-inner{position: relative; height: auto; min-height: 0px;}
+
+/* Integrated from hero-colors.css; obsolete trial selectors removed. */
+body.direction-plain #hero .hv2-overlay{background: linear-gradient(105deg, rgba(3, 22, 16, 0.91), rgba(5, 26, 19, 0.77) 48%, rgba(4, 19, 14, 0.57));}
+.direction-plain #hero .hv2-form-panel{border-radius: 12px; box-shadow: rgba(0, 0, 0, 0.133) 0px 8px 26px;}
+.direction-plain #pc-form-title{color: rgb(24, 62, 46);}
+.direction-plain #hero .old-hero-submit-dock{background: rgb(245, 248, 245); border-top: 1px solid rgb(220, 229, 223);}
+.direction-plain #hero-submit-btn:not(:disabled){background: rgb(255, 214, 0); color: rgb(23, 59, 41); box-shadow: rgb(194, 163, 0) 0px 3px 0px;}
+.direction-plain #hero-submit-btn:disabled{background: rgb(244, 233, 169); color: rgb(112, 104, 63); box-shadow: none; opacity: 1;}
+.direction-plain .consultation-option:has(input:checked){background: rgb(234, 245, 238); border-color: rgb(10, 136, 80);}
+.direction-plain .float-cta,.direction-plain .mobile-deal-cta{background: rgb(255, 214, 0); color: rgb(23, 59, 41); box-shadow: none; border-radius: 6px;}
+.direction-plain .campaign-float,.direction-plain .mb-bar.deal-mobile-bar{background: rgb(241, 247, 243); border-color: rgb(183, 207, 192); mask: none; border-radius: 8px !important;}
+.direction-plain .float-deadline{background: rgb(22, 75, 54);}
+.direction-plain .float-bonus,.direction-plain .mobile-deal-cta::before{border-color: rgb(183, 207, 192);}
+.direction-plain .mobile-deal-top b{color: rgb(22, 75, 54);}
+
+/* Integrated from hero-rebuild.css; obsolete trial selectors removed. */
+@media (min-width: 1150px) {body.direction-plain #hero .hv2-inner{grid-template-columns: minmax(0px, 1fr) 400px; gap: 48px; padding: 34px 0px;}
+body.direction-plain #hero .hv2-h1{font-size: 34px; line-height: 1.3; margin-bottom: 0px;}}
+body.direction-plain #cp-float,body.direction-plain #cp-mfloat,body.direction-plain .mb-bar.deal-mobile-bar{display: none !important; visibility: hidden !important; pointer-events: none !important;}
+
+/* Integrated from hero-impact.css; obsolete trial selectors removed. */
+
+
+/* Integrated from campaign-breakdown.css; obsolete trial selectors removed. */
+.campaign-breakdown{background: rgb(245, 248, 245); color: rgb(24, 62, 46); padding: 46px 24px; scroll-margin-top: 95px;}
+.cb-inner{max-width: 1120px; margin: 0px auto;}
+.cb-heading{margin-bottom: 27px; text-align: center;}
+.cb-heading p{font-size: 13px; font-weight: 700; line-height: 1.6; margin: 0px 0px 7px; color: rgb(83, 108, 92);}
+.cb-heading h2{display: flex; align-items: baseline; justify-content: center; gap: 8px; font-size: 25px; line-height: 1.4; margin: 0px; font-weight: 800; letter-spacing: 0px;}
+.cb-heading h2 > strong{font-family: Arial, "Noto Sans JP", sans-serif; font-size: 44px; color: rgb(8, 115, 67);}
+.cb-heading h2 > strong > span{font-family: "Noto Sans JP", sans-serif; font-size: 22px; margin-left: 5px;}
+.cb-grid{display: grid; grid-template-columns: minmax(0px, 1.5fr) minmax(0px, 1fr); gap: 26px;}
+.cb-fees,.cb-promotion{background: rgb(255, 255, 255); border: 1px solid rgb(220, 231, 223); border-radius: 12px; padding: 22px; min-width: 0px;}
+.cb-grid h3{display: flex; align-items: baseline; gap: 9px; font-size: 18px; font-weight: 800; line-height: 1.5; color: rgb(24, 62, 46); margin: 0px 0px 19px;}
+.cb-grid h3 > span{font: 700 16px / 1.4 Arial, sans-serif; color: rgb(80, 130, 101);}
+.cb-fees table{width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 14px; line-height: 1.6;}
+.cb-fees th,.cb-fees td{padding: 12px 10px; border-bottom: 1px solid rgb(220, 231, 223); vertical-align: middle;}
+.cb-fees th:first-child{width: 46%; text-align: left; font-weight: 700;}
+.cb-fees th:nth-child(2),.cb-fees td:nth-child(2){width: 27%; text-align: right; color: rgb(113, 128, 120);}
+.cb-fees th:last-child,.cb-fees td:last-child{width: 27%; text-align: center; background: rgb(234, 245, 238);}
+.cb-fees thead th{font-size: 11px; font-weight: 700; padding-block: 8px;}
+.cb-fees thead th:last-child{background: rgb(22, 75, 54); color: rgb(255, 255, 255);}
+.cb-fees tbody strong{font-size: 20px; color: rgb(8, 115, 67);}
+.cb-fees tfoot th,.cb-fees tfoot td{border-top: 2px solid rgb(22, 75, 54); border-bottom: 0px;}
+.cb-fees tfoot td:last-child{background: rgb(22, 75, 54); color: rgb(255, 255, 255);}
+.cb-fees tfoot strong{font: 800 33px / 1.1 Arial, sans-serif;}
+.cb-fees tfoot strong span{font: 700 18px / 1.2 "Noto Sans JP", sans-serif; margin-left: 4px;}
+.cb-perk{display: flex; justify-content: space-between; align-items: baseline; gap: 12px; background: rgb(241, 247, 243); padding: 17px 15px; border-radius: 7px; margin-bottom: 12px;}
+.cb-perk > span{font-size: 14px; font-weight: 700;}
+.cb-perk > strong{font: 800 31px / 1.2 Arial, sans-serif; color: rgb(8, 115, 67); white-space: nowrap;}
+.cb-perk small{font: 700 14px / 1.4 "Noto Sans JP", sans-serif; margin-left: 3px;}
+.cb-promotion > p{font-size: 12px; line-height: 1.7; margin: 15px 0px 0px; color: rgb(83, 108, 92);}
+.cb-note{margin: 18px 0px 0px; font-size: 11px; line-height: 1.8; color: rgb(97, 116, 103);}
+.cb-cta{display: flex; align-items: center; justify-content: center; gap: 20px; width: min(400px, 100%); margin: 24px auto 0px; padding: 15px 18px; border-radius: 8px; background: rgb(255, 214, 0); color: rgb(23, 59, 41); font-weight: 800; font-size: 17px; line-height: 1.6; text-decoration: none; box-shadow: rgb(184, 156, 0) 0px 3px 0px;}
+@media (max-width: 899px) {.campaign-breakdown{padding: 30px 18px; scroll-margin-top: 80px;}
+.cb-heading{margin-bottom: 20px;}
+.cb-heading p{font-size: 11px;}
+.cb-heading h2{font-size: 16px; gap: 5px; flex-wrap: wrap;}
+.cb-heading h2 > strong{font-size: 32px;}
+.cb-heading h2 > strong > span{font-size: 16px; margin-left: 3px;}
+.cb-grid{grid-template-columns: 1fr; gap: 16px;}
+.cb-fees,.cb-promotion{padding: 16px 12px; border-radius: 10px;}
+.cb-grid h3{font-size: 15px; gap: 7px; margin-bottom: 15px;}
+.cb-grid h3 > span{font-size: 13px;}
+.cb-fees table{font-size: 11px;}
+.cb-fees th,.cb-fees td{padding: 10px 5px;}
+.cb-fees th:first-child{width: 45%;}
+.cb-fees th:nth-child(2),.cb-fees td:nth-child(2){width: 28%;}
+.cb-fees th:last-child,.cb-fees td:last-child{width: 27%;}
+.cb-fees thead th{font-size: 10px;}
+.cb-fees tbody strong{font-size: 17px;}
+.cb-fees tfoot strong{font-size: 28px;}
+.cb-perk{padding: 13px 12px;}
+.cb-perk > span{font-size: 12px;}
+.cb-perk > strong{font-size: 28px;}
+.cb-perk small{font-size: 12px;}
+.cb-promotion > p{font-size: 11px;}
+.cb-note{font-size: 10px; line-height: 1.8;}
+.cb-cta{font-size: 16px; margin-top: 20px;}}
+
+/* Integrated from hero-original-restored.css; obsolete trial selectors removed. */
+body.direction-plain #hero .hv2-left{max-width: 760px;}
+body.direction-plain #hero .hv2-tag{display: flex; margin: 0px 0px 12px; font-size: 14px;}
+body.direction-plain #hero .hv2-tag-text{font-size: 14px;}
+body.direction-plain #hero .hv2-ue-logo{height: 32px; width: auto; margin-bottom: 14px;}
+body.direction-plain #hero .hv2-h1{font-size: 40px; line-height: 1.15; margin: 0px 0px 16px; letter-spacing: 0.01em;}
+body.direction-plain #hero .hv2-h1 .hv2-h1-keyword{display: block; font-size: 21px; line-height: 1.4; margin-bottom: 4px; color: rgb(255, 255, 255);}
+body.direction-plain #hero .hv2-callout{font-size: 14px; line-height: 1.8; margin: 0px 0px 18px; color: rgb(255, 255, 255);}
+body.direction-plain #hero .hv2-callout em{font-size: 15px; color: rgb(255, 214, 0); border-color: rgb(255, 214, 0);}
+body.direction-plain #hero .hv2-circles{display: flex; justify-content: flex-start; gap: 16px; margin: 0px 0px 18px;}
+body.direction-plain #hero .hv2-circle{width: 116px; height: 116px; padding-top: 10px; flex-shrink: 0; background: rgb(255, 214, 0); text-shadow: none; box-shadow: rgba(0, 0, 0, 0.2) 0px 3px 10px;}
+body.direction-plain #hero .hv2-circle-icon{width: 66px; height: 46px; max-height: 46px; object-fit: contain;}
+body.direction-plain #hero .hv2-circle-label{font-size: 12px; bottom: 33px; line-height: 1.3;}
+body.direction-plain #hero .hv2-circle-num{font-size: 23px; bottom: 9px; line-height: 1.2;}
+.hero-perk-ticket{position: relative; background: rgb(22, 75, 54); color: rgb(255, 255, 255); border-radius: 9px; width: 100%; max-width: 680px; box-shadow: rgba(0, 0, 0, 0.133) 0px 4px 15px; text-shadow: none; mask: radial-gradient(circle at 0px 63%, rgba(0, 0, 0, 0) 10px, rgb(0, 0, 0) 10.7px) left center / 51% 100% no-repeat, radial-gradient(circle at 100% 63%, rgba(0, 0, 0, 0) 10px, rgb(0, 0, 0) 10.7px) right center / 51% 100% no-repeat;}
+.hpt-main{display: flex; align-items: baseline; justify-content: center; gap: 11px; padding: 14px 20px 12px;}
+.hpt-main > span{font-size: 13px; font-weight: 700;}
+#hero .hpt-main h2{font-size: 20px; font-weight: 800; line-height: 1.4; margin: 0px; color: rgb(255, 255, 255); letter-spacing: 0px;}
+.hpt-main > strong{font: 800 43px / 1.15 Arial, sans-serif; color: rgb(255, 214, 0); white-space: nowrap;}
+.hpt-main > strong > span{font: 700 22px / 1.2 "Noto Sans JP", sans-serif; margin-left: 4px;}
+.hpt-breakdown{font-size: 13px; line-height: 1.7; padding: 11px 20px 14px; text-align: center; border-top: 1px dashed rgba(255, 255, 255, 0.4); color: rgb(255, 255, 255); margin: 0px 16px !important;}
+.hpt-breakdown b{font-size: 14px;}
+.hpt-breakdown > span{margin-inline: 10px; color: rgb(197, 217, 205);}
+.hpt-note{max-width: 680px; color: rgb(218, 229, 222); font-size: 10px; line-height: 1.7; margin: 7px 0px 0px; text-align: right;}
+.hpt-note a{color: inherit; text-decoration: underline; margin-left: 9px;}
+@media (max-width: 899px) {body.direction-plain #hero .hv2-left{max-width: 570px; margin-inline: auto;}
+body.direction-plain #hero .hv2-tag{margin-bottom: 12px;}
+body.direction-plain #hero .hv2-tag-text{font-size: 12px;}
+body.direction-plain #hero .hv2-ue-logo{height: 28px; margin-bottom: 16px;}
+body.direction-plain #hero .hv2-h1{font-size: 32px; line-height: 1.2; margin-bottom: 15px;}
+body.direction-plain #hero .hv2-h1 .hv2-h1-keyword{font-size: 18px; margin-bottom: 5px;}
+body.direction-plain #hero .hv2-callout{font-size: 11px; line-height: 1.9; margin-bottom: 17px;}
+body.direction-plain #hero .hv2-callout em{font-size: 12px;}
+body.direction-plain #hero .hv2-circles{gap: 8px; justify-content: space-between; margin-bottom: 17px;}
+body.direction-plain #hero .hv2-circle{width: calc(33.3333% - 5.33333px); height: auto; aspect-ratio: 1 / 1; padding-top: 8px;}
+body.direction-plain #hero .hv2-circle-icon{width: 58%; height: 40%; max-height: 42px;}
+body.direction-plain #hero .hv2-circle-label{font-size: 10px; bottom: 29%; line-height: 1.25;}
+body.direction-plain #hero .hv2-circle-num{font-size: 20px; bottom: 9%;}
+.hpt-main{gap: 7px; padding: 13px 12px 11px;}
+.hpt-main > span{font-size: 10px;}
+#hero .hpt-main h2{font-size: 15px;}
+.hpt-main > strong{font-size: 33px;}
+.hpt-main > strong > span{font-size: 17px; margin-left: 2px;}
+.hpt-breakdown{font-size: 9px; padding: 10px 2px 12px; white-space: nowrap; margin-inline: 13px !important;}
+.hpt-breakdown b{font-size: 11px;}
+.hpt-breakdown > span{margin-inline: 4px;}
+.hero-perk-ticket{mask: radial-gradient(circle at 0px 63%, rgba(0, 0, 0, 0) 8px, rgb(0, 0, 0) 8.7px) left center / 51% 100% no-repeat, radial-gradient(circle at 100% 63%, rgba(0, 0, 0, 0) 8px, rgb(0, 0, 0) 8.7px) right center / 51% 100% no-repeat;}}
+@media (max-width: 359px) {body.direction-plain #hero .hv2-h1{font-size: 29px;}
+.hpt-main > strong{font-size: 29px;}
+.hpt-breakdown{font-size: 8px;}
+.hpt-breakdown b{font-size: 10px;}}
+
+/* Integrated from review-refinements.css; obsolete trial selectors removed. */
+body.direction-plain #hero .hv2-circle{justify-content: center; padding: 9px 4px; gap: 3px;}
+body.direction-plain #hero .hv2-circle-icon{width: 46px; height: 46px; max-height: none; flex: 0 0 auto; margin: 0px 0px 2px;}
+body.direction-plain #hero .hv2-circle-label,body.direction-plain #hero .hv2-circle-num{position: static; width: auto; margin: 0px; line-height: 1.15;}
+body.direction-plain #hero .hv2-circle-label{font-size: 12px;}
+body.direction-plain #hero .hv2-circle-num{font-size: 23px;}
+.hero-perk-ticket{background: rgb(255, 255, 255); color: rgb(34, 34, 34);}
+#hero .hpt-main h2{color: rgb(34, 34, 34);}
+.hpt-main > strong{color: rgb(34, 34, 34); background: linear-gradient(transparent 73%, rgb(255, 214, 0) 73%, rgb(255, 214, 0) 94%, transparent 94%);}
+.hpt-breakdown{color: rgb(51, 51, 51); border-color: rgb(199, 199, 199);}
+.hpt-breakdown > span{color: rgb(119, 119, 119);}
+.campaign-breakdown{background: rgb(255, 255, 255); color: rgb(34, 34, 34);}
+.cb-heading p,.cb-promotion > p{color: rgb(85, 85, 85);}
+.cb-heading h2 > strong{color: rgb(34, 34, 34);}
+.cb-fees,.cb-promotion{border-color: rgb(222, 222, 222); color: rgb(34, 34, 34);}
+.cb-grid h3{color: rgb(34, 34, 34);}
+.cb-grid h3 > span{color: rgb(119, 119, 119);}
+.cb-fees th,.cb-fees td{border-color: rgb(221, 221, 221);}
+.cb-fees th:nth-child(2),.cb-fees td:nth-child(2){color: rgb(119, 119, 119);}
+.cb-fees th:last-child,.cb-fees td:last-child{background: rgb(255, 249, 214);}
+.cb-fees thead th:last-child,.cb-fees tfoot td:last-child{background: rgb(255, 214, 0); color: rgb(34, 34, 34);}
+.cb-fees tbody strong{color: rgb(34, 34, 34);}
+.cb-fees tfoot th,.cb-fees tfoot td{border-top-color: rgb(85, 85, 85);}
+.cb-perk{background: rgb(246, 246, 246); border-left: 3px solid rgb(255, 214, 0);}
+.cb-perk > strong{color: rgb(34, 34, 34);}
+.cb-note{color: rgb(102, 102, 102);}
+.cb-promotion > p,.cb-heading p{font-size: 14px; line-height: 1.8;}
+.cb-note{font-size: 12px; line-height: 1.8;}
+.cb-cta{position: relative; overflow: visible; color: rgb(34, 34, 34); gap: 0px;}
+.cb-cta{width: min(440px, 100%); margin-top: 32px;}
+.button-free-badge{position: absolute; top: -14px; right: 22px; padding: 4px 12px; background: rgb(4, 140, 76); color: rgb(255, 255, 255); border-radius: 999px; font-size: 12px; font-weight: 800; line-height: 1.35; box-shadow: rgba(0, 0, 0, 0.133) 0px 2px 5px;}
+.button-free-badge::after{position: absolute; right: 14px; bottom: -4px; width: 8px; height: 8px; background: rgb(4, 140, 76); content: ""; transform: rotate(45deg);}
+@media (max-width: 899px) {body.direction-plain #hero .hv2-circles{justify-content: flex-start; gap: 10px;}
+body.direction-plain #hero .hv2-circle{width: calc(33.3333% - 6.66667px); max-width: 136px; height: auto; aspect-ratio: 1 / 1; padding: 10px 3px; gap: 3px;}
+body.direction-plain #hero .hv2-circle-icon{width: clamp(35px, 10vw, 48px); height: clamp(35px, 10vw, 48px); margin-bottom: 2px;}
+body.direction-plain #hero .hv2-circle-label{font-size: clamp(10px, 2.6vw, 12px);}
+body.direction-plain #hero .hv2-circle-num{font-size: clamp(20px, 5vw, 24px);}
+.cb-promotion > p,.cb-heading p{font-size: 13px;}
+.cb-perk > span,.cb-fees table{font-size: 13px;}
+.cb-fees thead th{font-size: 11px;}
+.cb-note{font-size: 11px;}
+.cb-cta{font-size: 16px;}
+.button-free-badge{font-size: 11px;}}
+@media (max-width: 359px) {.cb-fees table{font-size: 12px;}
+.cb-cta{font-size: 14px;}}
+.cb-promotion > p,.cb-heading p,.cb-perk > span{font-size: 15px;}
+.fl-step-desc,.rs-desc,.support-mobile-lead,.uq-lead,.ac-lead,.cs-card-desc,.cs-cta-sub,.ng-lead,.ng-services p,.fc-sub,.fc-card-desc{font-size: 15px;}
+@media (max-width: 899px) {.cb-promotion > p,.cb-heading p,.cb-perk > span{font-size: 15px;}}
+#hero .hv2-cta{display: flex; background: rgb(0, 124, 67); border: 2px solid rgb(6, 193, 103); color: rgb(255, 255, 255); border-radius: 14px; padding: 14px 16px; gap: 12px; box-shadow: rgba(6, 193, 103, 0.35) 0px 2px 14px; margin-top: 24px;}
+#hero .hv2-cta-title{font-size: 16px; color: rgb(255, 255, 255); white-space: normal;}
+#hero .hv2-cta-icon-wrap,#hero .hv2-cta-icon-wrap img{width: 52px; height: 52px; flex-shrink: 0; object-fit: contain;}
+#hero .hv2-cta-arrow{color: rgb(255, 255, 255);}
+.cb-cta .button-free-badge{left: 18px; right: auto;}
+.cb-cta .button-free-badge::after{left: 18px; right: auto;}
+.cb-cta .deadline-gift-badge{display: flex; align-items: center; gap: 5px; top: -20px; background: rgb(255, 255, 255); color: rgb(34, 34, 34); border: 1px solid rgb(221, 221, 221); border-radius: 7px; padding: 4px 11px 4px 7px; line-height: 1.5; font-size: 12px;}
+.cb-cta .deadline-gift-badge img{width: 26px; height: 22px; object-fit: contain;}
+.cb-cta .deadline-gift-badge::after{background: rgb(255, 255, 255); border-right: 1px solid rgb(221, 221, 221); border-bottom: 1px solid rgb(221, 221, 221); bottom: -5px;}
+@media (min-width: 900px) {#hero .hv2-cta{display: none;}}
+@media (max-width: 359px) {#hero .hv2-cta-title{font-size: 14px;}
+#hero .hv2-cta{gap: 8px; padding-inline: 12px;}}
+.ng-services .ng-step-number{background: transparent;}
+#faq .fq-item,#faq details,#faq summary{border-color: rgb(216, 216, 216);}
+.cb-cta .deadline-gift-badge{left: 50%; right: auto; transform: translateX(-50%); top: -29px;}
+.cb-cta .deadline-gift-badge::after{left: calc(50% - 4px); right: auto;}
+.cb-cta{margin-top: 44px;}
+#mobile-cf-form > .f-submit-wrap{margin-top: 24px;}
+.cb-cta .deadline-gift-badge{left: auto; right: 18px; transform: none;}
+/* Explicit support scope, matching the existing intake policy. */
+.support-scope-note{max-width:880px;margin:14px auto 0;color:#5a655d;font-size:13px;line-height:1.9;text-align:left}.cmp-lead{line-height:1.9}
+
+/* Latest review: free setup and promotion should read as one offer. */
+.hero-free-heading{color:#fff;font-size:18px;line-height:1.6;margin:4px 0 12px;font-weight:700}.hero-free-heading strong{color:#ffd600;font-weight:800}.hpt-breakdown{display:grid;grid-template-columns:minmax(0,1fr) 14px minmax(0,1fr);align-items:center;gap:8px;white-space:normal}.hpt-breakdown .hpt-perk-item{display:flex;align-items:baseline;justify-content:center;gap:7px;color:#333;font-size:13px;line-height:1.6;margin:0}.hpt-breakdown .hpt-perk-item b{font-size:15px;white-space:nowrap}.hpt-breakdown .hpt-plus{margin:0;color:#777}.hpt-note{margin-bottom:0}@media(max-width:899px){.hero-free-heading{font-size:15px;margin:0 0 10px}.hpt-breakdown .hpt-perk-item{display:block;font-size:11px}.hpt-breakdown .hpt-perk-item b{display:block;font-size:14px}.hpt-breakdown{padding-block:9px 11px;gap:4px}body.direction-plain{padding-bottom:0}.direction-plain .cookie-banner{bottom:0!important}}
+
+/* Match the LP body copy across desktop and mobile. */
+body.direction-plain #hero .hv2-callout,body.direction-plain #hero .hv2-callout em{font-size:15px;line-height:1.85}
+
