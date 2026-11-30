@@ -264,6 +264,11 @@ body.direction-plain #hero .hv2-circle-icon{width:40px;height:40px;margin:0 0 3p
 body.direction-plain #hero .hv2-circle-label{font-size:12px;color:#222}
 body.direction-plain #hero .hv2-circle-num{font-size:25px;color:#222}
 @media(max-width:899px){body.direction-plain #hero .hv2-circles{margin:12px 0 16px}body.direction-plain #hero .hv2-circle{padding:11px 4px;gap:3px}body.direction-plain #hero .hv2-circle-icon{width:35px;height:35px;margin-bottom:2px}body.direction-plain #hero .hv2-circle-label{font-size:11px}body.direction-plain #hero .hv2-circle-num{font-size:23px}}
+/* Match the hero action to the campaign yellow, with a green present. */
+#hero .hv2-cta{background:#ffd600;border-color:#ffd600;color:#173b29;box-shadow:0 3px 0 #b89c00}
+#hero .hv2-cta .hv2-cta-title,#hero .hv2-cta .hv2-cta-arrow{color:#173b29}
+#hero .hv2-cta:hover{background:#f2cb00;border-color:#f2cb00}
+#hero .hv2-cta .hv2-cta-icon-wrap img{filter:none}
 
 /* Compact the desktop promotion ticket; retain the 15px support copy. */
 @media(min-width:900px){
