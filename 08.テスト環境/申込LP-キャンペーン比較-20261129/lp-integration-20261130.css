@@ -254,3 +254,20 @@ body.direction-plain #hero .hv2-callout{margin:15px 0 0}
 }
 @media(max-width:359px){.hero-price-line{gap:13px}.hero-usual>s{font-size:27px}.hero-zero{font-size:73px}.hero-zero>small{font-size:27px}}
 
+.hero-zero-group{display:flex;flex-direction:column;align-items:flex-start;gap:0}.hero-limited{font-size:15px;font-weight:700;line-height:1.25;color:#ffd600}@media(max-width:899px){.hero-limited{font-size:13px}}
+
+/* Compact the desktop promotion ticket; retain the 15px support copy. */
+@media(min-width:900px){
+ .hero-perk-ticket{max-width:600px}
+ .hpt-main{gap:9px;padding:9px 16px}
+ .hpt-main>span{font-size:12px}
+ #hero .hpt-main h2{font-size:16px}
+ .hpt-main>strong{font-size:36px}
+ .hpt-main>strong>span{font-size:18px}
+ .hpt-breakdown{padding:7px 2px 9px}
+ .hpt-breakdown .hpt-perk-item{gap:5px;font-size:12px}
+ .hpt-breakdown .hpt-perk-item b{font-size:13px}
+ .hpt-note{max-width:600px;margin-top:5px}
+ body.direction-plain #hero .hv2-callout{max-width:600px;margin-top:10px}
+}
+
