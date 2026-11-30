@@ -344,9 +344,9 @@ body.direction-plain #hero .hv2-circles{display:none}
 }
 
 /* Static weight faces avoid variable-font rendering issues in restricted browsers. */
-@font-face{font-family:"Noto Sans JP";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/noto-sans-jp-static-400-20261130.woff2") format("woff2")}
-@font-face{font-family:"Noto Sans JP";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/noto-sans-jp-static-500-20261130.woff2") format("woff2")}
-@font-face{font-family:"Noto Sans JP";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/noto-sans-jp-static-700-20261130.woff2") format("woff2")}
-@font-face{font-family:"Noto Sans JP";font-style:normal;font-weight:800;font-display:swap;src:url("fonts/noto-sans-jp-static-800-20261130.woff2") format("woff2")}
-@font-face{font-family:"Noto Sans JP";font-style:normal;font-weight:900;font-display:swap;src:url("fonts/noto-sans-jp-static-900-20261130.woff2") format("woff2")}
+@font-face{font-family:"Noto Sans JP";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/noto-sans-jp-static-400-20261130.woff2?v=static-2") format("woff2")}
+@font-face{font-family:"Noto Sans JP";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/noto-sans-jp-static-500-20261130.woff2?v=static-2") format("woff2")}
+@font-face{font-family:"Noto Sans JP";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/noto-sans-jp-static-700-20261130.woff2?v=static-2") format("woff2")}
+@font-face{font-family:"Noto Sans JP";font-style:normal;font-weight:800;font-display:swap;src:url("fonts/noto-sans-jp-static-800-20261130.woff2?v=static-2") format("woff2")}
+@font-face{font-family:"Noto Sans JP";font-style:normal;font-weight:900;font-display:swap;src:url("fonts/noto-sans-jp-static-900-20261130.woff2?v=static-2") format("woff2")}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
