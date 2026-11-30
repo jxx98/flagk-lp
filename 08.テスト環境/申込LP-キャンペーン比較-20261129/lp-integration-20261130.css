@@ -330,3 +330,15 @@ body.direction-plain #hero .hv2-circles{display:none}
  #hero .hero-perk-ticket{order:2}
  #hero .hv2-cta{order:3}
 }
+
+/* Lightweight party-popper decoration around the benefit headline. */
+#campaign-breakdown .cb-heading{position:relative;isolation:isolate;padding:18px 52px 8px}
+#campaign-breakdown .cb-heading::before,#campaign-breakdown .cb-heading::after{content:"";position:absolute;top:-12px;width:76px;height:100px;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20120%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M8%20108%2020%2076%2043%2099Z%22%20fill%3D%22%23ffd600%22%2F%3E%3Cpath%20d%3D%22m14%2092%2018%209M19%2080l20%2015%22%20stroke%3D%22%23e5b900%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M29%2075C24%2054%2048%2059%2038%2040M46%2082c24-2%2011-20%2031-25%22%20stroke%3D%22%2306c167%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22m36%2063%2022-25M52%2088l24-7%22%20stroke%3D%22%23ffd600%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22m17%2035%205%208M67%2017l-4%209M85%2043l8%204%22%20stroke%3D%22%2306c167%22%20stroke-width%3D%225%22%2F%3E%3Cpath%20d%3D%22m45%2012%207%206M81%20102l8-4M8%2061l7-3%22%20stroke%3D%22%23ffd600%22%20stroke-width%3D%225%22%2F%3E%3Ccircle%20cx%3D%2278%22%20cy%3D%2232%22%20r%3D%223%22%20fill%3D%22%23ffd600%22%2F%3E%3Ccircle%20cx%3D%2255%22%20cy%3D%22106%22%20r%3D%223%22%20fill%3D%22%2306c167%22%2F%3E%3Ccircle%20cx%3D%2231%22%20cy%3D%2224%22%20r%3D%222.5%22%20fill%3D%22%2306c167%22%2F%3E%3C%2Fsvg%3E");background-repeat:no-repeat;background-size:contain;pointer-events:none;z-index:-1}
+#campaign-breakdown .cb-heading::before{left:-12px}
+#campaign-breakdown .cb-heading::after{right:-12px;transform:scaleX(-1)}
+@media(max-width:899px){
+ #campaign-breakdown .cb-heading{padding:24px 0 8px}
+ #campaign-breakdown .cb-heading::before,#campaign-breakdown .cb-heading::after{top:-12px;width:38px;height:48px}
+ #campaign-breakdown .cb-heading::before{left:-7px}
+ #campaign-breakdown .cb-heading::after{right:-7px}
+}
