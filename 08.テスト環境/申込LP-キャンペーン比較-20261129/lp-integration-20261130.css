@@ -318,3 +318,15 @@ body.direction-plain #hero .hv2-circles{display:none}
 #campaign-breakdown .cb-fees tfoot td:last-child{background:#06c167;color:#111}
 #campaign-breakdown .cb-perk{border-left-color:#06c167}
 #campaign-breakdown .cb-perk>strong{color:#007c43}
+
+/* Desktop: one-line free benefits and service explanation before the ticket. */
+@media(min-width:900px){
+ body.direction-plain #hero .hv2-left{display:flex;flex-direction:column;min-width:0}
+ #hero .hv2-left>.hv2-ue-logo{align-self:flex-start}
+ #hero .hero-mobile-free-copy{white-space:nowrap;font-size:clamp(12px,1.18vw,17px)}
+ #hero .hero-mobile-free-copy br{display:none}
+ #hero .hero-mobile-free-copy strong{font-size:clamp(20px,1.88vw,27px)}
+ body.direction-plain #hero .hv2-callout{order:1;margin:0 0 14px}
+ #hero .hero-perk-ticket{order:2}
+ #hero .hv2-cta{order:3}
+}
