@@ -256,6 +256,15 @@ body.direction-plain #hero .hv2-callout{margin:15px 0 0}
 
 .hero-zero-group{display:flex;flex-direction:column;align-items:flex-start;gap:0}.hero-limited{font-size:15px;font-weight:700;line-height:1.25;color:#ffd600}@media(max-width:899px){.hero-limited{font-size:13px}}
 
+/* The offer items form one simple strip, without circular backgrounds. */
+body.direction-plain #hero .hv2-circles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;width:100%;max-width:600px;background:#fff;border-top:3px solid #ffd600;margin:14px 0 18px}
+body.direction-plain #hero .hv2-circle{width:auto;max-width:none;height:auto;aspect-ratio:auto;flex-shrink:1;border-radius:0;background:transparent;box-shadow:none;padding:12px 8px;gap:4px;justify-content:center;color:#222}
+body.direction-plain #hero .hv2-circle+.hv2-circle{border-left:1px solid #dedede}
+body.direction-plain #hero .hv2-circle-icon{width:40px;height:40px;margin:0 0 3px}
+body.direction-plain #hero .hv2-circle-label{font-size:12px;color:#222}
+body.direction-plain #hero .hv2-circle-num{font-size:25px;color:#222}
+@media(max-width:899px){body.direction-plain #hero .hv2-circles{margin:12px 0 16px}body.direction-plain #hero .hv2-circle{padding:11px 4px;gap:3px}body.direction-plain #hero .hv2-circle-icon{width:35px;height:35px;margin-bottom:2px}body.direction-plain #hero .hv2-circle-label{font-size:11px}body.direction-plain #hero .hv2-circle-num{font-size:23px}}
+
 /* Compact the desktop promotion ticket; retain the 15px support copy. */
 @media(min-width:900px){
  .hero-perk-ticket{max-width:600px}
