@@ -302,3 +302,19 @@ body.direction-plain #hero .hv2-circle-num{font-size:25px;color:#222}
  #hero .hero-mobile-free-copy strong{font-size:27px;font-weight:900;line-height:1.2;color:#ffd600;margin-left:5px;white-space:nowrap}
 }
 @media(max-width:359px){#hero .hero-mobile-free-copy{font-size:16px}#hero .hero-mobile-free-copy strong{font-size:25px}}
+
+/* Shared hero copy and selective Uber Eats green accents. */
+body.direction-plain #hero .hv2-circles{display:none}
+@media(min-width:900px){
+ #hero .hero-mobile-free-copy{display:block;color:#fff;font-size:17px;font-weight:700;line-height:1.8;letter-spacing:.01em;margin:12px 0 17px;text-shadow:none}
+ #hero .hero-mobile-free-copy strong{font-size:27px;font-weight:900;line-height:1.2;color:#ffd600;margin-left:5px;white-space:nowrap}
+}
+#campaign-breakdown .cb-heading p{color:#007c43}
+#campaign-breakdown .cb-heading h2>strong{color:#007c43}
+#campaign-breakdown .cb-grid h3>span{color:#007c43}
+#campaign-breakdown .cb-fees thead th:last-child{background:#06c167;color:#111}
+#campaign-breakdown .cb-fees tbody td:last-child{background:#eefaf4}
+#campaign-breakdown .cb-fees tbody strong{color:#007c43}
+#campaign-breakdown .cb-fees tfoot td:last-child{background:#06c167;color:#111}
+#campaign-breakdown .cb-perk{border-left-color:#06c167}
+#campaign-breakdown .cb-perk>strong{color:#007c43}
