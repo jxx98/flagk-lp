@@ -293,3 +293,12 @@ body.direction-plain #hero .hv2-circle-num{font-size:25px;color:#222}
  body.direction-plain #hero .hv2-circle-num{font-size:22px}
 }
 
+
+/* Mobile-only copy study on the latest final test. */
+.hero-mobile-free-copy{display:none}
+@media(max-width:899px){
+ body.direction-plain #hero .hv2-circles{display:none}
+ #hero .hero-mobile-free-copy{display:block;color:#fff;font-size:17px;font-weight:700;line-height:1.95;letter-spacing:.01em;margin:12px 0 17px;text-shadow:none}
+ #hero .hero-mobile-free-copy strong{font-size:27px;font-weight:900;line-height:1.2;color:#ffd600;margin-left:5px;white-space:nowrap}
+}
+@media(max-width:359px){#hero .hero-mobile-free-copy{font-size:16px}#hero .hero-mobile-free-copy strong{font-size:25px}}
