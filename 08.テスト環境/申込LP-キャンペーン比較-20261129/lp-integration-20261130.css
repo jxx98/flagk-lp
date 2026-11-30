@@ -284,4 +284,12 @@ body.direction-plain #hero .hv2-circle-num{font-size:25px;color:#222}
  .hpt-note{max-width:600px;margin-top:5px}
  body.direction-plain #hero .hv2-callout{max-width:600px;margin-top:10px}
 }
+/* Further desktop reduction requested for the three free-item panels. */
+@media(min-width:900px){
+ body.direction-plain #hero .hv2-circles{max-width:520px;margin-top:10px;margin-bottom:14px}
+ body.direction-plain #hero .hv2-circle{padding:8px 6px;gap:3px}
+ body.direction-plain #hero .hv2-circle-icon{width:32px;height:32px;margin-bottom:2px}
+ body.direction-plain #hero .hv2-circle-label{font-size:11px}
+ body.direction-plain #hero .hv2-circle-num{font-size:22px}
+}
 
