@@ -1,0 +1,592 @@
+#rewards-production{display:none!important}
+@media(min-width:701px){#main #rewards{display:none!important}#main #rewards-production{display:block!important}
+#benefits-production{padding-top:80px}
+@media(max-width:700px){#benefits-production{padding-top:60px}
+}
+@media(max-width:700px){#benefits-production .merit-card-diagram,#benefits-production .merit-intro,#benefits-production .merit-terms-note{display:none}
+}
+@media(max-width:700px){#business-model-production>.section-heading{display:block;margin-bottom:24px}
+#business-model-production>.model-note,#business-model-production>.revenue-steps,#business-model-production>.section-heading>.model-lead{display:none}
+#business-model-production .mobile-problem-solutions{display:grid;gap:16px}
+#business-model-production .mobile-solution-card{background:#fff;color:#172a3b;border-radius:5px;overflow:hidden;border-top:3px solid #06c167}
+#business-model-production .mobile-concern{margin:0;background:#e4edf7;padding:12px 18px;color:#315e95;font-size:14px!important;line-height:1.7!important;font-weight:700}
+#business-model-production .mobile-solution-answer h3{margin:0 0 10px;color:#234e85}
+#business-model-production .mobile-solution-answer>p{margin:0;color:#34444f}
+#business-model-production .mobile-reward-summary{margin-top:6px;padding:20px 0 0;border-top:1px solid #a8bfd8;color:#fff}
+#business-model-production .mobile-reward-summary>h3{color:#fff;font-size:20px!important;margin:0 0 12px}
+#business-model-production .mobile-reward-summary>p{color:#fff;margin:0}
+#business-model-production .mobile-reward-summary>.mobile-reward-note{font-size:13px!important;line-height:1.8!important;color:#d2dfec;margin-top:10px}
+}
+@media(max-width:700px){#business-model-production .mobile-concern{font-size:var(--text-label)!important}
+#business-model-production .mobile-reward-summary>h3{font-size:var(--text-subheading)!important}
+#business-model-production .mobile-reward-summary>.mobile-reward-note{font-size:var(--text-note)!important}
+}
+#reward-heading-production{margin:0 0 20px;font-size:clamp(30px,3.3vw,44px)!important;line-height:1.5;color:#234e85}
+#reward-heading-production>span{display:block}
+#benefits-production.conversion-benefit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;align-items:center;background:#eef4fb;padding-top:56px;padding-bottom:48px}
+#benefits-production.conversion-benefit>.benefits-contact{grid-column:1/-1;margin-top:0}
+@media(max-width:700px){#reward-heading-production{font-size:clamp(27px,7.5vw,34px)!important;margin-bottom:14px}
+#benefits-production.conversion-benefit{grid-template-columns:1fr;gap:22px;padding-top:36px;padding-bottom:32px}
+#business-model-production .mobile-problem-solutions{display:none}
+#business-model-production>.section-heading>.model-lead,#business-model-production>.model-note{display:block}
+#business-model-production>.revenue-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+#business-model-production .revenue-steps>li{padding:16px 12px;border-top-width:3px}
+#business-model-production .revenue-steps>li::after{display:none}
+#business-model-production .revenue-steps h3{font-size:16px!important;margin:0;line-height:1.7}
+#business-model-production .revenue-steps>li>p{display:none}
+#business-model-production .model-step-top{margin-bottom:10px;flex-wrap:wrap}
+#business-model-production>.model-note{margin-top:16px}
+}
+#rewards-production.reward-overview{background:#fff}
+#rewards-production .reward-eyebrow{padding:0 0 0 12px;border-left:4px solid #f7d844;color:#234e85}
+#benefits-production.conversion-benefit{background:#eef4fb}
+@media(max-width:700px){#business-model-production>.revenue-steps{display:none}
+#business-model-production .mobile-role-summary{padding:0;border:0;background:transparent}
+#business-model-production #mobile-role-heading{display:none}
+#business-model-production .mobile-role-summary dt{color:#d2dfec}
+#business-model-production .mobile-role-summary dd{color:#fff}
+#business-model-production .mobile-role-summary dl>div:last-child dd{color:#fff}
+#business-model-production .mobile-role-summary dl>div:first-child::after{color:#d2dfec}
+#business-model-production .mobile-role-reward{margin:20px 0 0;padding-top:16px;border-top:1px solid #829fc2;color:#fff}
+}
+#rewards-production .reward-points{padding:4px 22px;background:#eef4fb;border:1px solid #cad9e9;border-top:3px solid #4c78b6;border-radius:6px}
+#rewards-production .reward-points>div:last-child{border-bottom:0}
+@media(max-width:700px){#rewards-production .reward-points{padding:4px 18px;margin-top:4px}
+}
+#rewards-production.reward-overview{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 40px}
+#rewards-production>#benefits-production.conversion-benefit{display:block;grid-column:2;grid-row:1;padding:0;background:transparent}
+#rewards-production>.reward-copy{grid-column:1;grid-row:1}
+#rewards-production>.reward-points{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;padding:4px 22px;gap:24px}
+#rewards-production>.reward-points>div{border-bottom:0}
+#rewards-production>.benefits-contact{grid-column:1/-1;margin:0;text-align:center}
+@media(max-width:700px){#rewards-production.reward-overview{grid-template-columns:1fr;gap:20px}
+#rewards-production>.reward-copy{grid-column:1;grid-row:1}
+#rewards-production>#benefits-production.conversion-benefit{grid-column:1;grid-row:2}
+#rewards-production>.reward-points{grid-column:1;grid-row:3;grid-template-columns:1fr;gap:0;padding:4px 18px}
+#rewards-production>.reward-points>div+div{border-top:1px solid #d6e1e8}
+#rewards-production>.benefits-contact{grid-column:1;grid-row:4}
+}
+#rewards-production .reward-points dt{font-weight:400}
+@media(min-width:701px){#rewards-production>.reward-points{grid-template-columns:1fr;gap:0;max-width:880px;width:100%;justify-self:center}
+#rewards-production>.reward-points>div+div{border-top:1px solid #cad9e9}
+}
+#rewards-production>.reward-points{background:transparent;border:0;padding:0;gap:12px}
+#rewards-production>.reward-points>div{background:#fff;border:1px solid #dce6e0;border-left:3px solid #06c167;border-radius:5px;padding:18px 22px}
+#rewards-production>.reward-points>div+div{border-top:1px solid #dce6e0}
+#rewards-production .reward-points dt{color:#172a3b}
+#business-model-production .model-step-illustration{display:block;width:88px;height:88px;object-fit:contain;align-self:center;margin:14px auto 0}
+#business-model-production .revenue-steps>li::after{display:none}
+@media(min-width:701px){#business-model-production .revenue-steps h3{font-size:18px!important}
+}
+@media(max-width:700px){#rewards-production>.reward-points>div{padding:15px 18px}
+}
+#rewards-production>.reward-points{justify-self:start;max-width:800px;gap:10px}
+#rewards-production>.reward-points>div{padding:12px 16px}
+#rewards-production .reward-points dt{font-size:16px;line-height:1.6}
+#rewards-production .reward-points dd{font-size:13px;line-height:1.75;margin-top:5px}
+@media(max-width:700px){#rewards-production .reward-points dt{font-size:15px}
+}
+@media(min-width:701px){#business-model-production .revenue-steps{margin-top:44px;row-gap:40px}
+#business-model-production .revenue-steps>li{padding-top:24px;min-height:160px}
+#business-model-production .model-step-illustration{position:absolute;right:-10px;top:-22px;width:64px;height:64px;margin:0}
+#business-model-production .revenue-steps h3{margin-bottom:0}
+}
+#rewards-production.reward-overview{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 40px;padding-block:40px}
+#rewards-production>.reward-copy{grid-column:1;grid-row:1;min-width:0}
+#rewards-production>#benefits-production.conversion-benefit{grid-column:2;grid-row:1;max-width:none;width:100%}
+#rewards-production>.reward-points{grid-column:1/-1;grid-row:2}
+#rewards-production>.benefits-contact{grid-column:1/-1;grid-row:3}
+#business-model-production{padding-block:44px}
+@media(max-width:700px){#rewards-production.reward-overview{grid-template-columns:1fr;gap:18px;padding-block:28px 32px}
+#rewards-production>.reward-copy{grid-column:1;grid-row:1}
+#rewards-production>#benefits-production.conversion-benefit{grid-column:1;grid-row:2}
+#rewards-production>.reward-points{grid-column:1;grid-row:3}
+#rewards-production>.benefits-contact{grid-column:1;grid-row:4}
+#business-model-production{padding-block:30px}
+}
+@media(max-width:700px){#main>#rewards-production{padding-top:44px}
+}
+@media(max-width:700px){#business-model-production .mobile-revenue-flow{list-style:none;padding:0;margin:0;display:grid;gap:20px}
+#business-model-production .mobile-revenue-flow>li{position:relative;display:grid;grid-template-columns:28px minmax(0,1fr) 60px;gap:10px;align-items:start;padding:0 0 20px;border-bottom:1px solid #779bc6}
+#business-model-production .mobile-revenue-flow>li:last-child{padding-bottom:0;border-bottom:0}
+#business-model-production .mobile-flow-number{color:#fff;font:700 20px/1.4 Arial,sans-serif;padding-top:1px}
+#business-model-production .mobile-flow-body{min-width:0}
+#business-model-production .mobile-flow-owner{margin:0 0 5px;color:#dce9f6;font-size:12px!important;line-height:1.5!important;font-weight:500}
+#business-model-production .mobile-flow-body h3{margin:0 0 8px;font-size:17px!important;line-height:1.65!important;color:#fff}
+#business-model-production .mobile-flow-body>p:not(.mobile-flow-owner){margin:0;color:#fff;font-size:13px!important;line-height:1.8!important}
+#business-model-production .mobile-revenue-flow>li>img{display:block;width:60px;height:52px;object-fit:cover;border-radius:4px;margin-top:4px}
+#business-model-production .mobile-revenue-flow>li>img.mobile-flow-payment{object-fit:contain;background:transparent}
+}
+@media(max-width:700px){#business-model-production .mobile-revenue-flow>li{column-gap:10px;row-gap:4px}
+#business-model-production .mobile-flow-body{display:contents}
+#business-model-production .mobile-flow-number{grid-column:1;grid-row:1/4}
+#business-model-production .mobile-flow-owner{grid-column:2;grid-row:1;margin-bottom:0}
+#business-model-production .mobile-flow-body h3{grid-column:2;grid-row:2;margin-bottom:4px}
+#business-model-production .mobile-flow-body>p:not(.mobile-flow-owner){grid-column:2/-1;grid-row:3}
+#business-model-production .mobile-revenue-flow>li>img{grid-column:3;grid-row:1/3}
+}
+#business-model-production .mobile-revenue-flow>li>img.mobile-flow-payment{object-fit:cover}
+#rewards-production>.reward-points{justify-self:center;width:100%;max-width:800px;text-align:center;margin:8px auto 0}
+#rewards-production>.reward-points>div{padding:0;border:0;border-radius:0;background:transparent}
+#rewards-production .reward-points dt{font-size:18px;line-height:1.7;font-weight:400}
+#rewards-production .reward-points dd{max-width:48em;margin:8px auto 0;font-size:14px;line-height:1.8}
+#rewards-production>.benefits-contact{margin-top:0}
+@media(max-width:700px){#rewards-production>.reward-points{margin-top:8px}
+#rewards-production .reward-points dt{font-size:16px}
+#rewards-production .reward-points dd{font-size:13px;margin-top:8px}
+}
+#rewards-production>.benefits-contact>.button{position:relative;justify-content:center;text-align:center;padding-inline:52px}
+#rewards-production>.benefits-contact>.button>.button-icon{position:absolute;right:18px;top:50%;transform:translateY(-50%);margin:0}
+@media(min-width:701px){#rewards-production>.reward-points{max-width:none;margin-top:4px}
+#rewards-production .reward-points dt{font-size:16px;line-height:1.8}
+#rewards-production .consultation-break{display:none}
+#rewards-production .consultation-break::after{content:" "}
+}
+#rewards-production .reward-stepup-intro{margin:12px 0 0;color:#17633e;font-size:14px;font-weight:600;line-height:1.8}
+@media(max-width:700px){#rewards-production .reward-stepup-intro{font-size:13px;margin-top:10px}
+}
+#rewards-production .consultation-audience{display:inline-block;white-space:nowrap;margin-inline:0 .35em}
+#rewards-production .consultation-key{font-weight:700;color:#17633e;text-decoration:underline;text-decoration-color:#7fc79f;text-decoration-thickness:2px;text-underline-offset:4px}
+#rewards-production .product-explainer{display:grid;grid-template-columns:180px minmax(0,1fr);align-items:center;gap:16px;margin-top:24px}
+#rewards-production .product-scene{position:relative;margin:0;min-width:0;height:152px;background:#eef5fc;border-radius:12px;overflow:hidden}
+#rewards-production .product-scene-caption{position:absolute;left:0;right:0;top:12px;text-align:center;font-size:11px;font-weight:600;color:#234e85;line-height:1.5}
+#rewards-production .product-store{position:absolute;left:1px;bottom:4px;width:150px;height:100px;object-fit:contain}
+#rewards-production .product-courier{position:absolute;right:3px;bottom:8px;width:58px;height:43px;object-fit:contain;background:#eef5fc;border-radius:4px}
+#rewards-production .product-description p{margin:0;color:#34444f;font-size:14px;line-height:1.9}
+#rewards-production .product-sales-options{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0}
+#rewards-production .product-sales-options li{font-size:12px;line-height:1.6;font-weight:600;color:#17633e;background:#edf8f2;padding:6px 10px;border-radius:3px}
+#rewards-production .product-sales-options li::before{content:"✓";margin-right:5px;color:#008548}
+#rewards-production .reward-proof-note{margin:16px 0 0;font-size:13px;line-height:1.85;color:#34444f}
+@media(max-width:1100px){#rewards-production .product-explainer{grid-template-columns:140px minmax(0,1fr);gap:12px}
+#rewards-production .product-scene{height:128px}
+#rewards-production .product-store{width:122px;height:81px}
+#rewards-production .product-courier{width:48px;height:36px}
+}
+@media(max-width:700px){#rewards-production .product-explainer{grid-template-columns:128px minmax(0,1fr);gap:14px;margin-top:18px}
+#rewards-production .product-description p{font-size:13px;line-height:1.85}
+#rewards-production .product-scene{height:128px}
+#rewards-production .product-scene-caption{font-size:10px;top:12px}
+#rewards-production .product-sales-options{gap:6px;margin-top:12px}
+#rewards-production .product-sales-options li{font-size:11px;padding:5px 8px}
+#rewards-production .reward-proof-note{margin-top:12px;font-size:13px;line-height:1.8}
+}
+@media(max-width:360px){#rewards-production .product-explainer{grid-template-columns:110px minmax(0,1fr);gap:10px}
+#rewards-production .product-scene{height:124px}
+#rewards-production .product-store{width:106px;height:71px}
+#rewards-production .product-courier{width:42px;height:31px}
+#rewards-production .product-scene-caption{font-size:9px}
+}
+#rewards-production .product-model{position:absolute;left:3px;bottom:3px;width:calc(100% - 6px);height:calc(100% - 34px);object-fit:contain}
+#rewards-production>.reward-heading-group{grid-column:1/-1;grid-row:1;min-width:0}
+#rewards-production>.reward-copy{grid-column:1;grid-row:2}
+#rewards-production>#benefits-production.conversion-benefit{grid-column:2;grid-row:2}
+#rewards-production>.reward-points{grid-column:1/-1;grid-row:3}
+#rewards-production>.benefits-contact{grid-column:1/-1;grid-row:4}
+@media(min-width:1001px){#rewards-production.reward-overview{gap:28px 32px;align-items:start}
+#rewards-production .reward-heading-group{text-align:center;margin-bottom:4px}
+#rewards-production .reward-eyebrow{display:inline-block;margin:0 0 14px}
+#main #rewards-production #reward-heading-production{margin:0;font-size:34px!important;line-height:1.5!important}
+#rewards-production #reward-heading-production>span{display:inline}
+#rewards-production #reward-heading-production>span+span{margin-left:.35em}
+#rewards-production .product-explainer{grid-template-columns:clamp(150px,16vw,220px) minmax(0,1fr);min-height:300px;padding:22px;gap:18px;margin-top:0;border:1px solid #d5e2df;border-radius:6px;background:#f6f9fd}
+#rewards-production .product-scene{height:210px;background:transparent}
+#rewards-production .product-model{left:0;bottom:0;width:100%;height:calc(100% - 30px)}
+#rewards-production .product-description p{font-size:15px;line-height:1.9}
+#rewards-production .product-desktop-break{display:none}
+#rewards-production .product-sales-options{margin-top:16px;justify-content:center}
+#rewards-production .conversion-comparison{min-height:300px}
+#rewards-production .reward-proof-note{margin-top:16px}
+}
+@media(min-width:701px) and (max-width:1000px){#rewards-production .product-explainer{margin-top:0}
+#rewards-production .reward-heading-group{text-align:left}
+#main #rewards-production #reward-heading-production{font-size:30px!important}
+#rewards-production #reward-heading-production>span{display:inline}
+#rewards-production #reward-heading-production>span+span{margin-left:.35em}
+}
+@media(max-width:700px){#rewards-production>.reward-heading-group{grid-column:1;grid-row:1}
+#rewards-production>.reward-copy{grid-column:1;grid-row:2}
+#rewards-production>#benefits-production.conversion-benefit{grid-column:1;grid-row:3}
+#rewards-production>.reward-points{grid-column:1;grid-row:4}
+#rewards-production>.benefits-contact{grid-column:1;grid-row:5}
+#rewards-production .product-explainer{margin-top:0}
+}
+#rewards-production .product-name{white-space:nowrap}
+#rewards-production.audience-rewards{gap:24px 32px;align-items:start}
+#rewards-production.audience-rewards .reward-copy{padding:24px;border:1px solid #d5e2df;border-radius:6px;background:#f6f9fd}
+#rewards-production.audience-rewards .audience-job{display:grid;grid-template-columns:minmax(0,1fr) 168px;gap:16px;align-items:center}
+#rewards-production.audience-rewards .audience-question{margin:0 0 10px;color:#17633e;font-size:12px;font-weight:600;line-height:1.6}
+#main #rewards-production.audience-rewards .audience-job h3{font-size:22px!important;line-height:1.6!important;margin:0 0 12px;text-wrap:wrap;color:#234e85}
+#rewards-production.audience-rewards .audience-job-copy>p:last-child{font-size:13px;line-height:1.85;color:#34444f;margin:0}
+#rewards-production.audience-rewards .product-scene{height:150px;width:100%;background:transparent}
+#rewards-production.audience-rewards .product-model{height:100%;width:100%;left:0;bottom:0}
+#rewards-production.audience-rewards .product-sales-options{justify-content:flex-start;margin:16px 0 20px}
+#rewards-production.audience-rewards .earning-model{scroll-margin-top:110px;padding-top:20px;border-top:1px solid #cbdbe8}
+#rewards-production.audience-rewards .earning-route{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;padding:0;gap:0}
+#rewards-production.audience-rewards .earning-route li{position:relative;text-align:center;padding:0 8px;min-width:0}
+#rewards-production.audience-rewards .earning-route li+li{border-left:1px solid #cbdbe8}
+#rewards-production.audience-rewards .earning-owner{display:block;color:#17633e;font-size:11px;line-height:1.5;margin-bottom:8px}
+#rewards-production.audience-rewards .earning-route strong{display:block;font-size:13px;font-weight:600;line-height:1.7;color:#172a3b}
+#rewards-production.audience-rewards .earning-condition{font-size:11px;line-height:1.7;color:#56636e;margin:16px 0 0;text-align:center}
+#rewards-production.audience-rewards .conversion-comparison{min-height:0}
+#rewards-production.audience-rewards .conversion-metric-name{display:block;margin-top:12px;font-size:12px;color:#56636e;font-weight:400}
+#rewards-production.audience-rewards .reward-proof-note{margin-top:14px;font-size:13px;line-height:1.8}
+#rewards-production.audience-rewards .reward-points{margin-top:0}
+@media(min-width:701px) and (max-width:1100px){#rewards-production.audience-rewards .audience-job{grid-template-columns:minmax(0,1fr) 110px;gap:10px}
+#main #rewards-production.audience-rewards .audience-job h3{font-size:19px!important}
+#rewards-production.audience-rewards .reward-copy{padding:18px}
+#rewards-production.audience-rewards .earning-route li{padding-inline:4px}
+#rewards-production.audience-rewards .earning-route strong{font-size:12px}
+}
+@media(max-width:700px){#rewards-production.audience-rewards{gap:20px}
+#rewards-production.audience-rewards .reward-copy{padding:18px 14px}
+#rewards-production.audience-rewards .audience-job{grid-template-columns:minmax(0,1fr) 112px;gap:10px}
+#main #rewards-production.audience-rewards .audience-job h3{font-size:18px!important;line-height:1.65!important;margin-bottom:10px}
+#rewards-production.audience-rewards .product-scene{height:120px}
+#rewards-production.audience-rewards .audience-job-copy>p:last-child{font-size:12px;line-height:1.8}
+#rewards-production.audience-rewards .product-sales-options{margin:14px 0 16px;gap:5px}
+#rewards-production.audience-rewards .product-sales-options li{font-size:10px;padding:4px 6px}
+#rewards-production.audience-rewards .earning-model{padding-top:16px}
+#rewards-production.audience-rewards .earning-route li{padding-inline:4px}
+#rewards-production.audience-rewards .earning-route strong{font-size:12px}
+#rewards-production.audience-rewards .earning-condition{font-size:10px;margin-top:14px}
+#rewards-production.audience-rewards .conversion-benefit>.audience-question{margin-bottom:10px}
+#rewards-production.audience-rewards .conversion-metric-name{margin-top:8px}
+#rewards-production.audience-rewards .reward-proof-note{font-size:12px;line-height:1.8}
+}
+@media(max-width:360px){#rewards-production.audience-rewards .audience-job{grid-template-columns:minmax(0,1fr) 90px;gap:8px}
+#main #rewards-production.audience-rewards .audience-job h3{font-size:16px!important}
+#rewards-production.audience-rewards .earning-route strong{font-size:11px}
+#rewards-production.audience-rewards .product-sales-options li{font-size:9px;padding:4px 5px}
+}
+#rewards-production.audience-rewards .audience-job-description{grid-column:1/-1;font-size:14px;line-height:1.85;margin:0;color:#34444f}
+#rewards-production.audience-rewards .reward-copy{min-height:0}
+#main #rewards-production.audience-rewards .earning-condition{font-size:11px;margin-bottom:0}
+@media(max-width:700px){#rewards-production.audience-rewards .product-scene{height:90px}
+#rewards-production.audience-rewards .audience-job-description{font-size:14px}
+#rewards-production.audience-rewards .reward-copy{padding:18px 14px}
+#main #rewards-production.audience-rewards .earning-condition{font-size:11px}
+}
+#rewards-production.product-revenue-overview{gap:28px 32px}
+#rewards-production.product-revenue-overview>.reward-heading-group{grid-column:1/-1;grid-row:1}
+#rewards-production.product-revenue-overview>.product-opportunity{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;align-items:center;background:#f0f6fc;border:1px solid #d7e3f0;border-radius:8px;padding:22px 32px}
+#rewards-production.product-revenue-overview .product-opportunity-visual img{display:block;width:100%;height:auto}
+#main #rewards-production.product-revenue-overview .product-opportunity h3{font-size:24px!important;line-height:1.5!important;margin:0 0 10px;color:#234e85}
+#rewards-production.product-revenue-overview .product-opportunity-copy>p:not(.audience-question){font-size:15px;line-height:1.85;margin:0;max-width:48em;color:#34444f}
+#rewards-production.product-revenue-overview .product-sales-options{margin:14px 0 0;gap:8px;justify-content:flex-start}
+#rewards-production.product-revenue-overview .product-sales-options li{font-size:12px;padding:5px 9px;background:#fff;color:#17633e}
+#rewards-production.product-revenue-overview>.reward-copy{grid-column:1;grid-row:3;background:#fff;padding:24px;align-self:stretch}
+#rewards-production.product-revenue-overview>#benefits-production{grid-column:2;grid-row:3}
+#rewards-production.product-revenue-overview>.reward-points{grid-column:1/-1;grid-row:4}
+#rewards-production.product-revenue-overview>.benefits-contact{grid-column:1/-1;grid-row:5}
+#main #rewards-production.product-revenue-overview .revenue-heading{font-size:24px!important;line-height:1.65!important;margin:0 0 22px;color:#234e85}
+#rewards-production.product-revenue-overview .revenue-heading em{font-style:normal;color:#008749;font-size:19px;border-bottom:3px solid #f6df46;padding-bottom:2px}
+#rewards-production.product-revenue-overview .earning-model{padding:0;border:0}
+#rewards-production.product-revenue-overview .earning-owner{font-size:12px}
+#rewards-production.product-revenue-overview .earning-route strong{font-size:13px}
+#rewards-production.product-revenue-overview .revenue-stepup{background:#f4f9f6;padding:16px;margin-top:22px;border-radius:5px}
+#rewards-production.product-revenue-overview .revenue-stepup-label{font-size:12px;line-height:1.6;color:#17633e;margin:0 0 10px}
+#rewards-production.product-revenue-overview .revenue-stepup ul{display:flex;gap:6px;list-style:none;margin:0 0 10px;padding:0;align-items:center}
+#rewards-production.product-revenue-overview .revenue-stepup li{flex:1;border-bottom:3px solid #88b8a2;text-align:center;font-size:12px;line-height:1.6;padding:4px 0 6px;color:#17633e;font-weight:600}
+#rewards-production.product-revenue-overview .revenue-stepup li:nth-child(2){border-color:#42a979}
+#rewards-production.product-revenue-overview .revenue-stepup li:nth-child(3){border-color:#008749}
+#rewards-production.product-revenue-overview .revenue-stepup>p:last-child{font-size:13px;line-height:1.8;margin:0;color:#34444f}
+#rewards-production.product-revenue-overview .revenue-condition{font-size:11px;line-height:1.8;color:#56636e;margin:14px 0 0}
+#rewards-production.product-revenue-overview .conversion-benefit>.audience-question{margin-bottom:10px}
+#rewards-production.product-revenue-overview .reward-proof-note{font-size:14px;line-height:1.8}
+@media(max-width:1000px) and (min-width:701px){#rewards-production.product-revenue-overview>.product-opportunity{grid-template-columns:180px minmax(0,1fr);padding:20px;gap:20px}
+#main #rewards-production.product-revenue-overview .revenue-heading{font-size:20px!important}
+#rewards-production.product-revenue-overview .revenue-heading em{font-size:16px}
+}
+@media(max-width:700px){#rewards-production.product-revenue-overview{gap:22px}
+#rewards-production.product-revenue-overview>.product-opportunity{grid-column:1;grid-row:2;grid-template-columns:minmax(0,1fr) 64px;gap:12px;padding:16px 14px;align-items:start}
+#rewards-production.product-revenue-overview .product-opportunity-visual{grid-column:2;grid-row:1;align-self:center}
+#rewards-production.product-revenue-overview .product-opportunity-copy{display:contents}
+#rewards-production.product-revenue-overview .product-opportunity-copy>.audience-question{grid-column:1;grid-row:1;margin:0;align-self:center;font-size:11px}
+#main #rewards-production.product-revenue-overview .product-opportunity h3{grid-column:1/-1;grid-row:2;font-size:18px!important;line-height:1.6!important;margin:0}
+#rewards-production.product-revenue-overview .product-opportunity-visual{grid-row:1}
+#rewards-production.product-revenue-overview .product-opportunity-copy>p:not(.audience-question){grid-column:1/-1;font-size:14px}
+#rewards-production.product-revenue-overview .product-sales-options{grid-column:1/-1;margin:0;gap:6px}
+#rewards-production.product-revenue-overview .product-sales-options li{font-size:11px;padding:5px 7px}
+#rewards-production.product-revenue-overview>.reward-copy{grid-column:1;grid-row:3;padding:18px 14px}
+#rewards-production.product-revenue-overview>#benefits-production{grid-column:1;grid-row:4}
+#rewards-production.product-revenue-overview>.reward-points{grid-column:1;grid-row:5}
+#rewards-production.product-revenue-overview>.benefits-contact{grid-column:1;grid-row:6}
+#main #rewards-production.product-revenue-overview .revenue-heading{font-size:21px!important;line-height:1.65!important;margin-bottom:20px}
+#rewards-production.product-revenue-overview .revenue-heading em{font-size:16px}
+#rewards-production.product-revenue-overview .earning-route strong{font-size:12px}
+#rewards-production.product-revenue-overview .revenue-stepup{padding:12px;margin-top:18px}
+#rewards-production.product-revenue-overview .revenue-stepup li{font-size:11px}
+#rewards-production.product-revenue-overview .revenue-stepup>p:last-child{font-size:13px}
+#rewards-production.product-revenue-overview .reward-proof-note{font-size:14px}
+}
+@media(max-width:360px){#rewards-production.product-revenue-overview>.product-opportunity{grid-template-columns:minmax(0,1fr) 56px;gap:10px}
+#main #rewards-production.product-revenue-overview .product-opportunity h3{font-size:16px!important}
+#rewards-production.product-revenue-overview .product-sales-options li{font-size:10px;padding-inline:5px}
+#rewards-production.product-revenue-overview .revenue-heading em{font-size:14px}
+#rewards-production.product-revenue-overview .earning-route strong{font-size:11px}
+}
+#rewards-production.product-revenue-overview .revenue-expansion{background:#f4f9f6;border-left:3px solid #00b96b;padding:14px 16px;margin:24px 0 0;font-size:14px;line-height:1.85;color:#34444f}
+@media(max-width:700px){#rewards-production.product-revenue-overview .revenue-expansion{font-size:14px;padding:12px;margin-top:20px}
+}
+#rewards-production.visual-first{gap:24px 32px}
+#rewards-production.visual-first>.product-opportunity{padding:16px 24px;grid-template-columns:140px minmax(0,1fr);gap:24px}
+#main #rewards-production.visual-first .product-opportunity h3{font-size:22px!important;margin:0 0 12px}
+#rewards-production.visual-first .product-sales-options{margin:0}
+#rewards-production.visual-first>.reward-copy{padding:0;border:0;border-radius:0;background:transparent}
+#main #rewards-production.visual-first .visual-block-heading{font-size:19px!important;line-height:1.6!important;color:#234e85;margin:0 0 16px}
+#rewards-production.visual-first .visual-handoff{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+#rewards-production.visual-first .visual-handoff>li{padding:0;border:0}
+#rewards-production.visual-first .visual-handoff img{display:block;width:100%;height:130px;object-fit:cover;border-radius:6px;margin-bottom:10px}
+#rewards-production.visual-first .visual-handoff .earning-owner{font-size:13px;margin-bottom:6px}
+#rewards-production.visual-first .visual-handoff strong{font-size:17px;line-height:1.6}
+#rewards-production.visual-first .earning-return{background:#eaf6ef;border-top:3px solid #00b96b;text-align:center;padding:12px;margin:18px 0 0}
+#rewards-production.visual-first .earning-return>span{display:block;font-size:11px;color:#34444f;line-height:1.6}
+#rewards-production.visual-first .earning-return>strong{display:block;font-size:18px;color:#008548;line-height:1.7}
+#rewards-production.visual-first .proof-keywords{display:flex;gap:8px;justify-content:center;list-style:none;padding:0;margin:12px 0 0}
+#rewards-production.visual-first .proof-keywords li{font-size:12px;color:#17633e;border-bottom:2px solid #a4d6bc;line-height:1.6;padding-bottom:3px}
+#rewards-production.visual-first>.reward-expansion-brief{grid-column:1/-1;grid-row:4;text-align:center;border-top:1px solid #d7e3f0;padding-top:20px}
+#rewards-production.visual-first .reward-expansion-brief>span{display:block;font-size:13px;line-height:1.7;color:#34444f}
+#rewards-production.visual-first .reward-expansion-brief>strong{font-size:20px;line-height:1.7;color:#008548}
+#rewards-production.visual-first>.benefits-contact{grid-column:1/-1;grid-row:5;margin:0}
+#rewards-production.visual-first .consultation-caption{font-size:12px;line-height:1.7;color:#34444f;margin:10px 0 0;text-align:center}
+@media(max-width:700px){#rewards-production.visual-first{gap:22px}
+#rewards-production.visual-first>.product-opportunity{padding:14px;grid-template-columns:76px minmax(0,1fr);gap:12px;align-items:center}
+#rewards-production.visual-first .product-opportunity-visual{grid-column:1;grid-row:1/4}
+#rewards-production.visual-first .product-opportunity-copy>.audience-question{grid-column:2;grid-row:1;font-size:10px;margin:0}
+#main #rewards-production.visual-first .product-opportunity h3{grid-column:2;grid-row:2;font-size:17px!important;line-height:1.6!important;margin:0}
+#rewards-production.visual-first .product-sales-options{grid-column:1/-1;grid-row:4;gap:6px;margin-top:2px;justify-content:center}
+#rewards-production.visual-first .product-sales-options li{font-size:10px;padding:4px 6px}
+#rewards-production.visual-first>.reward-copy{grid-row:3}
+#main #rewards-production.visual-first .visual-block-heading{font-size:18px!important;text-align:center;margin:0 0 14px}
+#rewards-production.visual-first .visual-handoff{gap:16px}
+#rewards-production.visual-first .visual-handoff img{height:92px;margin-bottom:8px}
+#rewards-production.visual-first .visual-handoff .earning-owner{font-size:12px}
+#rewards-production.visual-first .visual-handoff strong{font-size:15px}
+#rewards-production.visual-first .earning-return{margin-top:14px;padding:10px}
+#rewards-production.visual-first .earning-return>strong{font-size:17px}
+#rewards-production.visual-first>#benefits-production{grid-row:4}
+#rewards-production.visual-first .conversion-comparison{padding:18px}
+#rewards-production.visual-first .conversion-comparison figcaption{font-size:17px;line-height:1.5}
+#rewards-production.visual-first .conversion-comparison dl{margin-top:18px}
+#rewards-production.visual-first .conversion-comparison dl>div+div{margin-top:18px}
+#rewards-production.visual-first .conversion-difference{padding-top:14px;margin-top:16px;font-size:13px;line-height:1.8}
+#rewards-production.visual-first .proof-keywords{gap:8px}
+#rewards-production.visual-first .proof-keywords li{font-size:11px}
+#rewards-production.visual-first>.reward-expansion-brief{grid-row:5;padding-top:18px}
+#rewards-production.visual-first .reward-expansion-brief>span{font-size:12px}
+#rewards-production.visual-first .reward-expansion-brief>strong{font-size:16px}
+#rewards-production.visual-first>.benefits-contact{grid-row:6}
+#rewards-production.visual-first .consultation-caption{font-size:11px}
+}
+@media(max-width:360px){#rewards-production.visual-first>.product-opportunity{grid-template-columns:60px minmax(0,1fr);gap:10px}
+#main #rewards-production.visual-first .product-opportunity h3{font-size:16px!important}
+#main #rewards-production.visual-first .visual-block-heading{font-size:16px!important}
+#rewards-production.visual-first .visual-handoff strong{font-size:14px}
+#rewards-production.visual-first .proof-keywords{gap:5px}
+#rewards-production.visual-first .proof-keywords li{font-size:10px}
+#rewards-production.visual-first .reward-expansion-brief>strong{font-size:14px}
+}
+#rewards-production.visual-first>.benefits-contact{display:flex;flex-direction:column;align-items:center;gap:0}
+#rewards-production.visual-first>.benefits-contact .button{flex:none}
+@media(max-width:700px){#rewards-production.visual-first>.benefits-contact{display:block}
+#rewards-production.visual-first>.benefits-contact .button{width:100%}
+}
+#rewards-production.visual-first>.product-service-scene{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 32px;padding:22px 28px;align-items:center}
+#rewards-production.visual-first .product-service-scene>.audience-question{grid-column:1;grid-row:1;margin:0;font-size:12px}
+#main #rewards-production.visual-first .product-service-scene>h3{grid-column:1;grid-row:2;font-size:22px!important;margin:0;line-height:1.6!important}
+#rewards-production.visual-first .product-service-visual{grid-column:2;grid-row:1/5;display:flex;align-items:center;justify-content:center;gap:14px;margin:0}
+#rewards-production.visual-first .product-service-visual img{display:block;width:170px;height:auto}
+#rewards-production.visual-first .product-service-visual figcaption{color:#234e85;line-height:1.7;white-space:nowrap}
+#rewards-production.visual-first .product-service-visual figcaption>span{display:block;font-size:14px}
+#rewards-production.visual-first .product-service-visual figcaption>strong{display:block;font-size:22px;font-weight:700;color:#008548}
+#rewards-production.visual-first .product-service-job{grid-column:1;grid-row:3;font-size:14px!important;line-height:1.8!important;color:#34444f;margin:4px 0 6px}
+#rewards-production.visual-first .product-service-scene .product-sales-options{grid-column:1;grid-row:4;justify-content:flex-start;margin:0}
+#rewards-production.visual-first .conversion-average dt{font-size:13px!important;font-weight:400!important;color:#65717e}
+#rewards-production.visual-first .conversion-average .conversion-value>strong{font-size:28px!important;line-height:1!important;font-weight:500!important;color:#65717e}
+#rewards-production.visual-first .conversion-average .conversion-value>span{font-size:15px!important;color:#65717e}
+#rewards-production.visual-first .conversion-average .conversion-bar,#rewards-production.visual-first .conversion-average .conversion-bar>span{height:6px!important}
+#rewards-production.visual-first .conversion-average .conversion-bar{background:#edf0f4}
+#rewards-production.visual-first .conversion-average .conversion-bar>span{background:#a4b3c5}
+@media(max-width:700px){#rewards-production.visual-first>.product-service-scene{grid-template-columns:minmax(0,1fr);gap:10px;padding:18px 14px}
+#rewards-production.visual-first .product-service-scene>.audience-question{grid-column:1;grid-row:1;font-size:11px}
+#main #rewards-production.visual-first .product-service-scene>h3{grid-column:1;grid-row:2;font-size:18px!important;line-height:1.6!important}
+#rewards-production.visual-first .product-service-visual{grid-column:1;grid-row:3;gap:14px;justify-content:center;margin:0}
+#rewards-production.visual-first .product-service-visual img{width:124px}
+#rewards-production.visual-first .product-service-visual figcaption>span{font-size:12px}
+#rewards-production.visual-first .product-service-visual figcaption>strong{font-size:19px}
+#rewards-production.visual-first .product-service-job{grid-column:1;grid-row:4;text-align:center;font-size:13px!important;margin:0}
+#rewards-production.visual-first .product-service-scene .product-sales-options{grid-column:1;grid-row:5;justify-content:center;margin-top:2px;gap:6px}
+#rewards-production.visual-first .conversion-average .conversion-value>strong{font-size:25px!important}
+#rewards-production.visual-first .conversion-average .conversion-value>span{font-size:13px!important}
+}
+@media(max-width:360px){#main #rewards-production.visual-first .product-service-scene>h3{font-size:16px!important}
+#rewards-production.visual-first .product-service-visual img{width:105px}
+#rewards-production.visual-first .product-service-visual figcaption>strong{font-size:17px}
+#rewards-production.visual-first .product-service-job{font-size:12px!important}
+}
+#rewards-production.visual-first .agency-product .product-service-visual img{width:142px;height:105px;object-fit:cover;border-radius:6px}
+#rewards-production.visual-first .agency-product .product-service-visual figcaption{display:flex;flex-direction:column;gap:10px}
+#rewards-production.visual-first .agency-product .product-service-visual figcaption>span{font-size:16px;font-weight:600;line-height:1.6;color:#17633e}
+#rewards-production.visual-first .agency-product .product-service-visual figcaption>span::before{content:"✓";margin-right:6px;color:#008548}
+@media(max-width:700px){#rewards-production.visual-first .agency-product .product-service-visual{gap:14px;margin:4px 0}
+#rewards-production.visual-first .agency-product .product-service-visual img{width:104px;height:84px}
+#rewards-production.visual-first .agency-product .product-service-visual figcaption{gap:10px}
+#rewards-production.visual-first .agency-product .product-service-visual figcaption>span{font-size:13px}
+#rewards-production.visual-first .agency-product .product-service-job{font-size:13px!important}
+}
+@media(max-width:360px){#rewards-production.visual-first .agency-product .product-service-visual{gap:10px}
+#rewards-production.visual-first .agency-product .product-service-visual img{width:82px;height:76px}
+#rewards-production.visual-first .agency-product .product-service-visual figcaption>span{font-size:12px}
+#rewards-production.visual-first .agency-product .product-service-job{font-size:12px!important}
+}
+@media(min-width:1001px){#rewards-production.visual-first>.agency-product{grid-template-columns:190px minmax(0,1fr) 245px;gap:8px 28px;padding:24px;align-items:center}
+#rewards-production.visual-first .agency-product>.audience-question{grid-column:2;grid-row:1;align-self:end}
+#main #rewards-production.visual-first .agency-product>h3{grid-column:2;grid-row:2;font-size:22px!important}
+#rewards-production.visual-first .agency-product .product-service-job{grid-column:2;grid-row:3;margin:0;align-self:start}
+#rewards-production.visual-first .agency-product .product-service-visual{display:contents}
+#rewards-production.visual-first .agency-product .product-service-visual img{grid-column:1;grid-row:1/4;width:190px;height:142px;object-fit:cover}
+#rewards-production.visual-first .agency-product .product-service-visual figcaption{grid-column:3;grid-row:1/4;gap:14px;padding-left:24px;border-left:1px solid #c8d9eb;white-space:normal}
+#rewards-production.visual-first .agency-product .product-service-visual figcaption>span{font-size:14px}
+#rewards-production.visual-first>.reward-copy{border:1px solid #d5e2df;border-radius:6px;padding:24px;align-self:stretch}
+#main #rewards-production.visual-first .visual-block-heading{font-size:18px!important;margin:0 0 20px}
+#rewards-production.visual-first .visual-handoff img{height:120px}
+#rewards-production.visual-first>#benefits-production{align-self:stretch;display:flex;align-items:stretch;min-height:0}
+#rewards-production.visual-first .conversion-comparison{width:100%;box-sizing:border-box;display:flex;flex-direction:column;align-self:stretch;padding:24px;margin:0}
+#rewards-production.visual-first .conversion-comparison figcaption{font-size:18px;line-height:1.6;margin:0 0 20px}
+#rewards-production.visual-first .conversion-comparison dl{flex:1;display:flex;flex-direction:column;justify-content:center;gap:24px;margin:0}
+#rewards-production.visual-first .conversion-comparison dl>div+div{margin-top:0}
+#rewards-production.visual-first .conversion-difference{margin-top:20px;padding-top:18px}
+#rewards-production.visual-first .earning-return{margin-top:18px;padding:10px}
+}
+@media(min-width:1001px) and (max-width:1200px){#rewards-production.visual-first>.agency-product{grid-template-columns:155px minmax(0,1fr) 205px;gap:8px 20px}
+#rewards-production.visual-first .agency-product .product-service-visual img{width:155px;height:132px}
+#rewards-production.visual-first .agency-product .product-service-visual figcaption{padding-left:16px}
+#main #rewards-production.visual-first .agency-product>h3{font-size:20px!important}
+#rewards-production.visual-first>.reward-copy,#rewards-production.visual-first .conversion-comparison{padding:20px}
+}
+#rewards-production.visual-first>.reward-heading-group{text-align:left}
+#rewards-production.visual-first .reward-eyebrow{margin-left:0}
+#rewards-production.visual-first .visual-handoff{gap:16px}
+#rewards-production.visual-first .visual-handoff>li{padding:16px 12px;background:#f0f5fc;border:1px solid #d4e0ef;border-radius:6px;box-sizing:border-box}
+#rewards-production.visual-first .visual-handoff>li+li{background:#edf8f2;border:1px solid #c9e7d8}
+#rewards-production.visual-first .visual-handoff img{width:68px;height:68px;object-fit:contain;margin:0 auto 10px;border-radius:0}
+#rewards-production.visual-first .visual-handoff .earning-owner{font-size:14px;font-weight:600;margin-bottom:8px}
+#rewards-production.visual-first .visual-handoff>li:first-child .earning-owner{color:#234e85}
+#rewards-production.visual-first .visual-handoff>li:first-child strong{color:#234e85}
+#rewards-production.visual-first .visual-handoff>li:nth-child(2) strong{color:#17633e}
+#rewards-production.visual-first .consultation-caption{margin:0 0 14px}
+@media(max-width:700px){#rewards-production.visual-first .visual-handoff>li{padding:14px 8px}
+#rewards-production.visual-first .visual-handoff img{width:56px;height:56px;margin-bottom:8px}
+#rewards-production.visual-first .visual-handoff .earning-owner{font-size:13px}
+#rewards-production.visual-first .consultation-caption{margin:0 0 12px}
+}
+#rewards-production.revenue-story{display:block}
+#rewards-production.revenue-story .reward-heading-group{text-align:left;margin:0 0 28px}
+#rewards-production.revenue-story #reward-heading-production{margin:0 0 16px}
+#rewards-production.revenue-story .revenue-story-lead{font-size:15px!important;line-height:1.9!important;color:#34444f;margin:0;max-width:none}
+#rewards-production.revenue-story .revenue-story-panel{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:28px;background:#f2f7fc;border:1px solid #d5e2ef;border-radius:8px;padding:28px}
+#rewards-production.revenue-story #reward-intro-production{min-width:0}
+#main #rewards-production.revenue-story .visual-block-heading{font-size:21px!important;line-height:1.6!important;margin:0 0 22px;color:#234e85}
+#rewards-production.revenue-story .revenue-journey{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0;padding:0}
+#rewards-production.revenue-story .revenue-journey>li{position:relative;min-width:0;border-top:3px solid #7b9fc8;background:#fff;padding:14px 10px;text-align:left;border-radius:3px}
+#rewards-production.revenue-story .revenue-journey>li:nth-child(2){border-color:#36ad78}
+#rewards-production.revenue-story .revenue-journey>li:nth-child(3){border-color:#e6ce32;background:#fffdf1}
+#rewards-production.revenue-story .journey-number{position:absolute;top:12px;right:10px;font:600 13px/1.5 Arial,sans-serif;color:#71869f}
+#rewards-production.revenue-story .revenue-journey img{display:block;width:56px;height:56px;object-fit:contain;margin:0 0 12px}
+#rewards-production.revenue-story .earning-owner{display:block;font-size:12px;color:#315e95;margin-bottom:8px}
+#rewards-production.revenue-story .revenue-journey strong{display:block;font-size:15px;line-height:1.7;color:#172a3b}
+#rewards-production.revenue-story .revenue-journey p{font-size:11px!important;line-height:1.8!important;color:#56636e;margin:10px 0 0}
+#rewards-production.revenue-story #benefits-production.conversion-benefit{display:block;background:transparent;padding:0;min-width:0;width:auto;max-width:none}
+#rewards-production.revenue-story .conversion-comparison{padding:20px;margin:0;min-height:0;background:#fff;border:1px solid #d5e2df;border-radius:6px}
+#rewards-production.revenue-story .conversion-comparison figcaption{font-size:16px;color:#234e85;line-height:1.6;margin:0 0 20px}
+#rewards-production.revenue-story .conversion-comparison dl{margin:0}
+#rewards-production.revenue-story .conversion-comparison dl>div+div{margin-top:22px}
+#rewards-production.revenue-story .conversion-average dt{font-size:12px!important;color:#65717e;font-weight:400}
+#rewards-production.revenue-story .conversion-average .conversion-value>strong{font-size:25px!important;color:#65717e;font-weight:500}
+#rewards-production.revenue-story .conversion-average .conversion-value>span{font-size:13px!important;color:#65717e}
+#rewards-production.revenue-story .conversion-average .conversion-bar,#rewards-production.revenue-story .conversion-average .conversion-bar>span{height:6px!important}
+#rewards-production.revenue-story .conversion-average .conversion-bar>span{background:#a4b3c5}
+#rewards-production.revenue-story .conversion-flagk .conversion-value>strong{font-size:48px!important}
+#rewards-production.revenue-story .conversion-difference{margin:18px 0 0;padding-top:14px;font-size:12px!important;line-height:1.9!important;text-align:center}
+#rewards-production.revenue-story .reward-expansion-brief{text-align:center;padding-top:22px;margin-top:22px;border-top:1px solid #d7e3f0}
+#rewards-production.revenue-story .reward-expansion-brief>span{display:block;color:#34444f;font-size:13px;line-height:1.7}
+#rewards-production.revenue-story .reward-expansion-brief>strong{display:block;color:#008548;font-size:19px;line-height:1.7}
+#rewards-production.revenue-story .benefits-contact{display:flex;flex-direction:column;align-items:center;margin-top:24px}
+#rewards-production.revenue-story .consultation-caption{text-align:center;font-size:13px!important;line-height:1.8!important;color:#34444f;margin:0 0 14px}
+@media(min-width:701px) and (max-width:1100px){#rewards-production.revenue-story .revenue-story-panel{grid-template-columns:1fr;gap:22px;padding:22px}
+#rewards-production.revenue-story .conversion-comparison{max-width:none}
+#rewards-production.revenue-story .conversion-comparison dl{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:end}
+#rewards-production.revenue-story .conversion-comparison dl>div+div{margin-top:0}
+}
+@media(max-width:700px){#rewards-production.revenue-story .reward-heading-group{margin-bottom:22px}
+#rewards-production.revenue-story .revenue-story-lead{font-size:14px!important}
+#rewards-production.revenue-story .revenue-story-panel{grid-template-columns:1fr;gap:20px;padding:16px 14px}
+#main #rewards-production.revenue-story .visual-block-heading{font-size:18px!important;margin-bottom:16px}
+#rewards-production.revenue-story .revenue-journey{grid-template-columns:1fr;gap:12px}
+#rewards-production.revenue-story .revenue-journey>li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;padding:14px 12px;border-top:0;border-left:3px solid #7b9fc8}
+#rewards-production.revenue-story .revenue-journey img{width:52px;height:52px;margin:0;align-self:center}
+#rewards-production.revenue-story .journey-number{font-size:11px;top:10px;right:10px}
+#rewards-production.revenue-story .earning-owner{font-size:11px;margin-bottom:5px}
+#rewards-production.revenue-story .revenue-journey strong{font-size:15px;line-height:1.7}
+#rewards-production.revenue-story .revenue-journey p{font-size:11px!important;margin-top:6px}
+#rewards-production.revenue-story .conversion-comparison{padding:16px}
+#rewards-production.revenue-story .conversion-comparison figcaption{margin-bottom:14px}
+#rewards-production.revenue-story .conversion-comparison dl>div+div{margin-top:16px}
+#rewards-production.revenue-story .conversion-difference{margin-top:14px;padding-top:12px}
+#rewards-production.revenue-story .reward-expansion-brief{margin-top:20px;padding-top:18px}
+#rewards-production.revenue-story .reward-expansion-brief>span{font-size:12px}
+#rewards-production.revenue-story .reward-expansion-brief>strong{font-size:16px}
+#rewards-production.revenue-story .benefits-contact{display:block;margin-top:20px}
+#rewards-production.revenue-story .consultation-caption{font-size:12px!important;margin-bottom:12px}
+#rewards-production.revenue-story .benefits-contact .button{width:100%}
+}
+@media(max-width:360px){#main #rewards-production.revenue-story .visual-block-heading{font-size:16px!important}
+#rewards-production.revenue-story .revenue-journey>li{grid-template-columns:42px minmax(0,1fr);padding:12px 10px;gap:10px}
+#rewards-production.revenue-story .revenue-journey img{width:42px;height:42px}
+#rewards-production.revenue-story .revenue-journey strong{font-size:14px}
+#rewards-production.revenue-story .reward-expansion-brief>strong{font-size:14px}
+}
+#rewards-production.revenue-story #business-model-production{padding:0;margin:0;min-height:0;background:transparent;border:0;display:block}
+@media(min-width:1001px){#rewards-production.revenue-story .reward-expansion-brief{max-width:960px;box-sizing:border-box;margin:28px auto 0;padding:28px 28px 0;border:0;border-radius:10px 10px 0 0;background:#eff5fc}
+#rewards-production.revenue-story .reward-expansion-brief>span{font-size:15px;line-height:1.7;margin-bottom:8px}
+#rewards-production.revenue-story .reward-expansion-brief>strong{font-size:clamp(24px,2.2vw,30px);line-height:1.7;color:#234e85}
+#rewards-production.revenue-story .reward-unit-emphasis{display:inline-block;color:#008548;margin-left:.2em;background:linear-gradient(transparent 72%,#f7df46 72%,#f7df46 94%,transparent 94%)}
+#rewards-production.revenue-story .benefits-contact{max-width:960px;box-sizing:border-box;margin:0 auto;padding:22px 28px 32px;border-radius:0 0 10px 10px;background:#eff5fc}
+#rewards-production.revenue-story .consultation-caption{font-size:15px!important;margin-bottom:16px}
+#rewards-production.revenue-story .benefits-contact .button{min-width:390px;min-height:66px;box-sizing:border-box;padding:20px 28px;font-size:16px!important}
+}
+@media(min-width:1001px){#rewards-production.revenue-story .reward-expansion-brief,#rewards-production.revenue-story .benefits-contact{background:transparent;border-radius:0}
+}
+#rewards-production .agency-offer{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 28px;margin:28px 0 0;border-top:1px solid #d5e2ef;border-bottom:1px solid #d5e2ef;text-align:left}
+#rewards-production .agency-offer-product{display:flex;align-items:center;gap:24px;min-width:0}
+#rewards-production .agency-offer-product>img{display:block;width:120px;height:auto;flex-shrink:0}
+#rewards-production .agency-offer-product span{font-size:13px;line-height:1.7;color:#17633e}
+#main #rewards-production .agency-offer h3{font-size:23px!important;line-height:1.5!important;margin:4px 0 6px;color:#234e85}
+#rewards-production .agency-offer p{font-size:15px!important;line-height:1.8!important;margin:0;color:#34444f}
+#rewards-production .agency-offer-uses{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+#rewards-production .agency-offer-uses li{font-size:13px;line-height:1.6;color:#17633e;background:#eaf6ef;padding:8px 12px}
+#rewards-production .conversion-metric-label{display:block;font-size:13px;line-height:1.6;font-weight:500;color:#56636e;margin-top:10px}
+@media(max-width:1000px){#rewards-production .agency-offer{align-items:flex-start;flex-direction:column;gap:16px}
+}
+@media(max-width:700px){#rewards-production .agency-offer{padding:20px 0;gap:16px;margin-top:24px}
+#rewards-production .agency-offer-product{gap:14px;align-items:center}
+#rewards-production .agency-offer-product>img{width:80px}
+#rewards-production .agency-offer-product span{font-size:11px}
+#main #rewards-production .agency-offer h3{font-size:17px!important;line-height:1.6!important;margin:3px 0 5px}
+#rewards-production .agency-offer p{font-size:13px!important}
+#rewards-production .agency-offer-uses{gap:6px}
+#rewards-production .agency-offer-uses li{font-size:12px;padding:7px 9px}
+}
+@media(max-width:360px){#rewards-production .agency-offer-product{gap:10px}
+#rewards-production .agency-offer-product>img{width:65px}
+#main #rewards-production .agency-offer h3{font-size:15px!important}
+#rewards-production .agency-offer p{font-size:12px!important}
+}
+@media(max-width:700px){#rewards-production .agency-offer-product{display:grid;grid-template-columns:80px minmax(0,1fr);gap:10px 14px;width:100%}
+#rewards-production .agency-offer-product>div{display:contents}
+#rewards-production .agency-offer-product>img{grid-area:1/1;width:80px}
+#rewards-production .agency-offer-product>div>span{grid-area:1/2}
+#main #rewards-production .agency-offer-product h3,#rewards-production .agency-offer-product p{grid-column:1/-1;margin:0!important}
+}
+
+}

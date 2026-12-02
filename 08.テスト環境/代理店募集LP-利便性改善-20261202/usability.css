@@ -1,0 +1,106 @@
+.section-shortcuts{display:none}
+.hero-description-brief{display:none}
+#main #partnership .partnership-single-line{color:#234e85}
+#main #partnership .partnership-heading-accent{color:#008548}
+#main #rewards.compact-overview{display:block}
+#main #rewards.compact-overview .reward-heading-group{margin-bottom:24px}
+#main #rewards.compact-overview .revenue-story-panel{display:block;padding:0;background:transparent;border:0;box-shadow:none}
+#main #rewards.compact-overview .reward-terms{margin:24px 0}
+#main #rewards.compact-overview .conversion-benefit{margin:24px 0 0}
+#main #rewards.compact-overview .conversion-comparison{max-width:none}
+#main #rewards.compact-overview .benefits-contact{margin-top:24px}
+@media(max-width:700px){
+  #main #rewards.compact-overview{padding-top:28px;padding-bottom:32px}
+  #main #rewards.compact-overview .reward-heading-group{margin-bottom:18px}
+  #main #rewards.compact-overview #reward-heading{font-size:24px!important;line-height:1.5!important}
+  #main #rewards.compact-overview #reward-intro .visual-block-heading{font-size:16px!important;line-height:1.6!important;margin:0 0 12px}
+  #main #rewards.compact-overview .revenue-journey{display:grid;grid-template-columns:1fr;gap:8px;margin:0}
+  #main #rewards.compact-overview .revenue-journey>li{display:grid;grid-template-columns:32px minmax(0,1fr);align-items:center;gap:12px;padding:12px;min-height:0;height:auto}
+  #main #rewards.compact-overview .revenue-journey>li::after{display:none}
+  #main #rewards.compact-overview .revenue-journey .journey-number{display:none}
+  #main #rewards.compact-overview .revenue-journey>li>img{display:block;width:32px;height:32px;margin:0}
+  #main #rewards.compact-overview .revenue-journey .earning-owner{display:block;margin:0 0 4px;font-size:14px!important;line-height:1.5!important}
+  #main #rewards.compact-overview .revenue-journey strong{display:block;font-size:16px!important;line-height:1.65!important;margin:0}
+  #main #rewards.compact-overview .reward-terms{margin:18px 0;padding:18px}
+  #main #rewards.compact-overview .conversion-benefit{margin-top:18px}
+  #main #rewards.compact-overview .benefits-contact{margin-top:20px}
+}
+#main #rewards.revenue-story .conversion-comparison dl{display:grid;grid-template-columns:1fr;gap:20px}
+#main #rewards.revenue-story .conversion-comparison dl>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 12px;align-items:center;margin:0;padding:0}
+#main #rewards.revenue-story .conversion-comparison dt{grid-area:1/1;font-size:16px!important;line-height:1.6!important}
+#main #rewards.revenue-story .conversion-comparison dd{display:contents}
+#main #rewards.revenue-story .conversion-value{grid-area:1/2;position:static;justify-self:end}
+#main #rewards.revenue-story .conversion-average .conversion-value>strong{font-size:32px!important}
+#main #rewards.revenue-story .conversion-flagk .conversion-value>strong{font-size:44px!important}
+#main #rewards.revenue-story .conversion-bar{grid-column:1/-1;width:100%;height:12px!important;margin:0}
+#main #rewards.revenue-story .conversion-average .conversion-bar>span{background:#71849a}
+#main #rewards.revenue-story .conversion-flagk .conversion-bar>span{background:#008548}
+#main #rewards.revenue-story .conversion-difference{font-size:14px!important;line-height:1.8!important}
+#partner-form .field-error{display:block;margin-top:6px;color:#a52828;font-size:14px!important;line-height:1.6}
+#partner-form .field-error[hidden]{display:none}
+#partner-form [aria-invalid=true]{border-color:#a52828;outline:1px solid #a52828}
+#main #rewards .reward-terms .reward-terms-note{margin:0;font-size:16px!important;line-height:1.8!important;color:#34444f}
+#reward-conditions{scroll-margin-top:calc(var(--header-height) + 24px)}
+#rewards .reward-terms{grid-column:1/-1;width:100%;padding:28px 32px;background:#eef4fb;border:1px solid #c8d9eb;border-left:4px solid #008548;border-radius:4px;text-align:left}
+#main #rewards .reward-terms h3{margin:0 0 12px;font-size:24px!important;line-height:1.5!important;color:#234e85}
+#main #rewards .reward-terms .reward-terms-lead{margin:0 0 20px;font-size:17px!important;line-height:1.85!important;font-weight:700;color:#172a3b}
+@media(max-width:700px){
+  #rewards .reward-terms{padding:22px 18px}
+  #main #rewards .reward-terms h3{font-size:22px!important}
+  #main #rewards .reward-terms .reward-terms-lead{font-size:16px!important;margin-bottom:10px}
+  #main #rewards .reward-terms .reward-terms-note{display:block;margin:0;font-size:14px!important;line-height:1.8!important;color:#34444f}
+  #main #top .hero-description-full{display:none}
+  #main #top .hero-description-brief{display:block;text-align:center}
+  #main #top .hero-description-brief>span{display:block}
+}
+#preview-confirmation{padding:16px;border-left:4px solid #008548;background:#eaf6ef;color:#175739}
+@media(max-width:1180px){
+  .section-shortcuts{display:block;margin:0;padding:16px max(20px,calc((100vw - 900px)/2));background:#f3f6fa;border-bottom:1px solid #c8d6e5;white-space:normal}
+  .section-menu-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding:0;margin:0;list-style:none}
+  .section-menu-links li+li{border-left:1px solid #c8d6e5}
+  #main .section-shortcuts a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:10px 8px;color:#234e85;font-size:15px;font-weight:700;line-height:1.5;text-align:center;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+  .section-shortcuts a:hover{background:#e4edf7}
+}
+@media(max-width:700px){
+  #main #top.hero-full-photo .hero-description{display:block;max-width:36em;margin:16px auto 22px;font-size:16px!important;line-height:1.85!important;text-align:left;text-wrap:wrap}
+  #main #top.hero-full-photo .hero-mobile-copy{margin-bottom:0}
+  #top.hero-full-photo .hero-inner{padding-bottom:28px}
+  .section-shortcuts{padding:14px 20px}
+  .section-menu-links{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .section-menu-links li+li{border-left:0}
+  .section-menu-links li:nth-child(even){border-left:1px solid #c8d6e5}
+  .section-menu-links li:nth-child(n+3){border-top:1px solid #c8d6e5}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* 募集対象・仕事内容・相談の順に判断材料をまとめる */
+#main #rewards.compact-overview .reward-heading-group{margin-bottom:18px}
+#main #rewards .offer-introduction{max-width:42em;margin:12px 0 0;color:#34444f;font-size:16px!important;line-height:1.8!important;text-align:left}
+#offer-fit,#eligibility-faq{scroll-margin-top:calc(var(--header-height) + 24px)}
+#main #rewards .offer-fit{display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px;margin:0 0 20px;padding:16px 20px;background:#f3f7fa;border-left:4px solid #4c78b6;border-radius:4px}
+.offer-fit-target{display:flex;align-items:center;gap:10px}
+.offer-fit-target>span{padding:3px 8px;background:#234e85;color:#fff;font-size:14px;line-height:1.6}
+.offer-fit-target>strong{color:#234e85;font-size:18px}
+#main #rewards .offer-fit>p{margin:0;font-size:14px!important;line-height:1.7!important;color:#34444f}
+#main .offer-fit>a{display:inline-flex;align-items:center;min-height:44px;margin-left:auto;font-size:14px;font-weight:700;color:#234e85;text-decoration:underline;text-underline-offset:4px}
+#main #partnership{background:#f3f7fa;border-top:1px solid #dce6ef;border-bottom:1px solid #dce6ef}
+#main #partnership .support-tools-title{margin-top:0}
+#main #partnership .support-tools article{background:#fff;border:1px solid #d4e0ec;border-radius:6px}
+#main #partnership #stepup{margin-top:32px;padding-top:28px;border-top:1px solid #c8d6e5}
+#main #flow{background:#f4f8f5}
+#main #contact .consult-outline{max-width:900px;margin:0 auto 24px;padding:22px 24px;background:#eef4fb;border-top:3px solid #008548;border-radius:4px;text-align:left}
+#main #contact .consult-outline h3{margin:0 0 14px;color:#234e85;font-size:18px!important;line-height:1.6!important}
+.consult-outline ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.consult-outline li{padding:10px 12px;background:#fff;border:1px solid #d5e2ef;border-radius:4px;color:#234e85;font-size:16px;font-weight:700;text-align:center;line-height:1.6}
+#main #contact .consult-outline>p{margin:14px 0 0;font-size:14px!important;line-height:1.8!important;color:#34444f}
+@media(max-width:700px){
+  #main #rewards.compact-overview .reward-heading-group{margin-bottom:14px}
+  #main #rewards .offer-introduction{margin-top:10px}
+  #main #rewards .offer-fit{gap:8px 12px;padding:12px 14px;margin-bottom:14px}
+  #main #rewards .offer-fit>p{flex-basis:100%}
+  #main .offer-fit>a{margin:0;min-height:36px}
+  #main #partnership #stepup{margin-top:24px;padding-top:24px}
+  #main #contact .consult-outline{padding:18px 16px;margin-bottom:20px}
+  .consult-outline ul{gap:6px}
+  .consult-outline li{padding:8px 5px;font-size:14px}
+}
