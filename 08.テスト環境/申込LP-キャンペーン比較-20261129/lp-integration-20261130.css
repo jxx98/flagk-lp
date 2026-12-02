@@ -351,3 +351,15 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
  body.direction-plain #cp-mfloat.cp-mfloat-input-focus{opacity:0!important;visibility:hidden!important;pointer-events:none!important}
  body.direction-plain{padding-bottom:calc(var(--mobile-action-bar-bottom) + var(--mobile-action-bar-height) + 20vw + 44px)}
 }
+
+/* Preview: larger service heading and one-line free-benefit copy. */
+body.direction-plain #hero .hv2-h1{font-size:40px;line-height:1.15}
+body.direction-plain #hero .hv2-h1 .hv2-h1-keyword{font-size:22px}
+#hero .hero-mobile-free-copy{white-space:nowrap}
+#hero .hero-mobile-free-copy br{display:none}
+@media(max-width:899px){
+ body.direction-plain #hero .hv2-h1{font-size:clamp(32px,9.2vw,40px);line-height:1.15}
+ body.direction-plain #hero .hv2-h1 .hv2-h1-keyword{font-size:clamp(18px,4.8vw,21px)}
+ #hero .hero-mobile-free-copy{font-size:clamp(12.5px,3.8vw,17px);line-height:1.7;letter-spacing:0}
+ #hero .hero-mobile-free-copy strong{font-size:clamp(18px,5.4vw,24px);margin-left:3px}
+}
