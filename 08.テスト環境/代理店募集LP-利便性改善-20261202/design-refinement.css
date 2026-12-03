@@ -309,3 +309,6 @@
 #main #rewards-production .reward-scope-note{margin:18px 0 0;font-size:16px!important;line-height:1.8!important;color:#34444f;font-weight:600}
 #main #rewards-production .reward-trigger-note{margin:0 0 10px;font-size:15px!important;line-height:1.8!important;color:#34444f;text-align:center}
 @media(max-width:700px){#main #partnership .support-benefits{grid-template-columns:1fr;gap:0}#main #rewards .work-route-heading{margin-bottom:18px}#main #rewards .stepup-clear>li{padding:12px 8px}}
+
+#main #rewards .stepup-clear>li p{display:block!important}
+
