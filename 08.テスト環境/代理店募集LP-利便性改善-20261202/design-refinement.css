@@ -290,3 +290,22 @@
  #main #rewards .desktop-reward-expansion .expansion-title strong{color:#008548;background:linear-gradient(transparent 72%,#f7e344 72%);font-size:inherit!important;font-weight:700;white-space:nowrap}
  #main #rewards .desktop-reward-expansion .expansion-caption{margin:28px 0 0;color:#34444f;font-size:18px!important;font-weight:400;line-height:1.8!important}
 }
+
+/* 報酬を軸に、担当範囲の説明を前半へ集約 */
+#main #rewards .stepup-clear{list-style:none;display:flex;align-items:flex-end;gap:8px;margin:0;padding:0}
+#main #rewards .stepup-clear>li{flex:1;min-width:0;margin:0;padding:14px 10px;border:1px solid #c8d6e8;border-top:3px solid #4775b7;border-bottom:4px solid #4775b7;background:#f1f5fb;min-height:216px;box-sizing:border-box}
+#main #rewards .stepup-clear>li:nth-child(2){min-height:242px;background:#fff9df;border-color:#e5d88f;border-top-color:#d5b431;border-bottom-color:#d5b431}
+#main #rewards .stepup-clear>li:nth-child(3){min-height:268px;background:#edf7f1;border-color:#bbd9c9;border-top-color:#008548;border-bottom-color:#008548}
+#main #rewards .stepup-number{display:block;margin:0 0 12px;font-size:11px;color:#305d99;font-weight:700;white-space:nowrap}
+#main #rewards .stepup-number b{font-size:24px}
+#main #rewards .stepup-clear>li:nth-child(2) .stepup-number{color:#806600}
+#main #rewards .stepup-clear>li:nth-child(3) .stepup-number{color:#007b43}
+#main #rewards .stepup-clear h4{font-size:16px!important;line-height:1.65!important;margin:0 0 10px;color:#34444f;font-weight:600}
+#main #rewards .stepup-clear p{font-size:14px!important;line-height:1.8!important;margin:0;color:#475763}
+#main #rewards .stepup-note{font-size:12px!important;line-height:1.8!important;margin:14px 0 0;color:#56636e}
+#main #rewards .reward-scope-note{font-size:16px!important;font-weight:600;color:#34444f;line-height:1.8!important;margin:20px 0 8px}
+#main #rewards .role-handoff-note{font-size:14px!important;line-height:1.8!important;color:#56636e;margin:0}
+#main #partnership .support-benefits{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+#main #rewards-production .reward-scope-note{margin:18px 0 0;font-size:16px!important;line-height:1.8!important;color:#34444f;font-weight:600}
+#main #rewards-production .reward-trigger-note{margin:0 0 10px;font-size:15px!important;line-height:1.8!important;color:#34444f;text-align:center}
+@media(max-width:700px){#main #partnership .support-benefits{grid-template-columns:1fr;gap:0}#main #rewards .work-route-heading{margin-bottom:18px}#main #rewards .stepup-clear>li{padding:12px 8px}}
