@@ -280,3 +280,29 @@ body{color:var(--ink)}.green-text{color:#06c167}.blue-text{color:#1976b8}.button
 .product-reasons.product-reasons-visual>div:nth-child(n) .reason-keyword{color:var(--green)}
 .product-illustration [stroke]:not([stroke="none"]){stroke:var(--green)}
 .product-illustration text{fill:var(--ink)}
+/* Start the phone alongside the two-line sales-focus message */
+.hero-message{display:contents}
+.hero-message h1{grid-column:1/-1;grid-row:1}
+.hero-message .hero-subtitle{grid-column:1;grid-row:2;margin-top:0;align-self:start}
+.hero-message .hero-services{grid-column:1;grid-row:3;justify-self:center;margin-top:0}
+.hero-message .hero-description{grid-column:1;grid-row:4;margin-top:0}
+.hero-device{grid-column:2;grid-row:2/5;align-self:start;justify-content:flex-start}
+@media(max-width:700px){
+.hero-message .hero-subtitle{grid-column:1;grid-row:2;font-size:17px}
+.hero-message .hero-services{grid-column:1;grid-row:3}
+.hero-message .hero-description{grid-column:1/-1;grid-row:4}
+.hero-device{grid-column:2;grid-row:2/4;align-self:start}
+}
+@media(max-width:359px){.hero-message .hero-subtitle{font-size:14px}}
+/* Three square service tiles, kept in one horizontal row */
+.hero-message .hero-description{grid-column:1/-1;grid-row:4}
+.hero-message .hero-services{grid-column:1/-1;grid-row:5;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;width:100%;max-width:440px;margin:0 auto}
+.hero-message .hero-services li{display:flex;flex-direction:column;justify-content:center;align-items:center;aspect-ratio:1;min-width:0;min-height:0;width:100%;padding:12px 5px;border-radius:0;gap:12px;text-align:center;font-size:16px}
+.hero-message .hero-services svg{width:34px;height:34px}
+.hero-device{grid-row:2/4}
+@media(max-width:700px){
+.hero-message .hero-services{grid-column:1/-1;grid-row:5;max-width:360px;gap:10px;width:100%}
+.hero-message .hero-services li{min-width:0;min-height:0;padding:8px 3px;gap:9px;font-size:13px}
+.hero-message .hero-services svg{width:30px;height:30px}
+}
+@media(max-width:359px){.hero-message .hero-services{gap:8px}.hero-message .hero-services li{font-size:12px;gap:8px}.hero-message .hero-services svg{width:27px;height:27px}}
