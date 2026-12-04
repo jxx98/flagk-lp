@@ -87,3 +87,7 @@
 /* The sticky action hides at the footer, so no extra reserved space is needed */
 .site-footer{padding-bottom:22px}
 @media(max-width:700px){.site-footer{padding-bottom:calc(22px + env(safe-area-inset-bottom))}}
+
+/* Backoffice value precedes revenue; sales enablement follows the model */
+.sales-support-section{padding-top:0;padding-bottom:56px;background:#fff}.sales-support-section .sales-tools{margin-top:0}
+@media(max-width:700px){.sales-support-section{padding-bottom:44px}}
