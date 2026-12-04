@@ -218,3 +218,6 @@ body{color:var(--ink)}.green-text{color:#007f43}.blue-text{color:#1976b8}.button
 @media(max-width:700px){.hero::before{background:#0cbf5a}.hero h1{font-size:clamp(29px,8.8vw,36px);line-height:1.35}.hero h1>.hero-impact{margin-top:5px}.hero-impact b{font-size:1.65em}.hero-presentation{max-width:400px;grid-template-columns:minmax(0,1fr) 106px}.hero-description{color:#103f27}}
 @media(max-width:359px){.hero-presentation{grid-template-columns:minmax(0,1fr) 94px}.hero h1{font-size:29px}}
 .footer-brand img{background:#fff;border-radius:4px;padding:4px;object-fit:contain}
+
+/* Match the existing Uber Eats logo asset and official brand green */
+:root{--uber-green:#06c167}.hero::before{background:var(--uber-green)}.scope-interior{fill:#e8f8ef}.scope-track-sales{stroke:var(--uber-green)}.scope-sales{background:var(--uber-green);border-color:var(--uber-green);color:#10291c}.scope-sales .scope-order,.scope-sales small{color:#10291c}.scope-legend span:first-child::before{background:var(--uber-green)}
