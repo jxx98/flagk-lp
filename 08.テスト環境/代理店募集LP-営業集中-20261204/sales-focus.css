@@ -306,3 +306,13 @@ body{color:var(--ink)}.green-text{color:#06c167}.blue-text{color:#1976b8}.button
 .hero-message .hero-services svg{width:30px;height:30px}
 }
 @media(max-width:359px){.hero-message .hero-services{gap:8px}.hero-message .hero-services li{font-size:12px;gap:8px}.hero-message .hero-services svg{width:27px;height:27px}}
+/* Layer the phone into the hero background, behind the message and tiles */
+.hero-presentation{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr)}
+.hero-message .hero-subtitle{grid-column:1;grid-row:2;justify-self:center}
+.hero-message .hero-description{grid-column:1;grid-row:3;position:relative;z-index:1}
+.hero-message .hero-services{grid-column:1;grid-row:4;position:relative;z-index:1}
+.hero-message h1,.hero-message .hero-subtitle{position:relative;z-index:1}
+.hero-device{position:absolute;grid-column:1;grid-row:2/5;right:-30px;top:-15px;width:250px;min-height:0;height:auto;opacity:.4;z-index:0;pointer-events:none}
+.hero-phone-render{width:100%;height:auto;max-width:none}
+@media(max-width:700px){.hero-presentation{grid-template-columns:minmax(0,1fr)}.hero-device{grid-column:1;grid-row:2/5;right:-28px;top:-8px;width:160px;min-height:0}.hero-message .hero-subtitle{grid-column:1;grid-row:2;font-size:17px}.hero-message .hero-description{grid-column:1;grid-row:3}.hero-message .hero-services{grid-column:1;grid-row:4}}
+@media(max-width:359px){.hero-device{right:-18px;width:140px}.hero-message .hero-subtitle{font-size:16px}}
