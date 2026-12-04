@@ -395,3 +395,10 @@ body{color:var(--ink)}.green-text{color:#06c167}.blue-text{color:#1976b8}.button
 @media(max-width:700px){.hero-device{top:-65px;width:100px}.hero-message .hero-services{width:calc(100% - 16px);margin:0 0 0 auto;justify-self:end}.hero h1>.hero-impact{transform:translateX(-14px)}}
 @media(max-width:480px){.hero-device{top:-40px;width:94px}.hero-message .hero-subtitle{min-height:110px}.hero-message .hero-services{grid-column:1/-1;grid-row:4;width:100%;margin:0;justify-self:center}.hero h1>.hero-impact{transform:translateX(-8px)}}
 @media(max-width:480px){.hero-device{top:-15px}}
+/* A stable mobile illustration anchor, with the message always in front */
+@media(max-width:700px){
+.hero-device{position:absolute;grid-column:auto;grid-row:auto;top:64px;right:0;left:auto;bottom:auto;width:100px;height:150px;min-height:0;margin:0;transform:none;animation:none;transition:none;z-index:0;pointer-events:none}
+.hero-phone-render{display:block;width:100px;height:150px;object-fit:contain;animation:none;transform:none;transition:none}
+.hero-message h1,.hero-message .hero-subtitle,.hero-message .hero-description{position:relative;z-index:1}
+.hero h1>.hero-impact{transform:none}
+}
