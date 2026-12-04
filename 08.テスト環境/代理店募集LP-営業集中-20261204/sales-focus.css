@@ -389,3 +389,9 @@ body{color:var(--ink)}.green-text{color:#06c167}.blue-text{color:#1976b8}.button
 .product-reasons.product-reasons-visual>div:nth-child(3) .product-illustration [stroke]:not([stroke="none"]){stroke:#06c167;stroke-width:3}
 .product-illustration{filter:saturate(1.4);}
 #product .eyebrow{color:#fff;background:#06c167}
+/* Match the annotated hero: raised phone on the right and three tiles below the copy */
+.hero-device{top:-85px;width:160px}
+.hero-message .hero-services{width:calc(100% - 16px);max-width:440px;margin:0 0 0 auto;justify-self:end}
+@media(max-width:700px){.hero-device{top:-65px;width:100px}.hero-message .hero-services{width:calc(100% - 16px);margin:0 0 0 auto;justify-self:end}.hero h1>.hero-impact{transform:translateX(-14px)}}
+@media(max-width:480px){.hero-device{top:-40px;width:94px}.hero-message .hero-subtitle{min-height:110px}.hero-message .hero-services{grid-column:1/-1;grid-row:4;width:100%;margin:0;justify-self:center}.hero h1>.hero-impact{transform:translateX(-8px)}}
+@media(max-width:480px){.hero-device{top:-15px}}
