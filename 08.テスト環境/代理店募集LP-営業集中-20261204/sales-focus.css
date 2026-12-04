@@ -239,8 +239,8 @@ body{color:var(--ink)}.green-text{color:#06c167}.blue-text{color:#1976b8}.button
 @media(max-width:359px){.business-concerns strong{font-size:16px}.business-concerns p{font-size:16px}.onboarding-heading h2{font-size:21px}}
 
 /* Quiet food motifs at the edges; a clear centre for the headline */
-.hero::before{background-color:#06c167;background-image:linear-gradient(90deg,transparent 0%,#06c167 38%,#06c167 62%,transparent 100%),url('assets/food-pattern-20261204.svg');background-size:100% 100%,300px 270px;background-repeat:no-repeat,repeat}
-@media(max-width:700px){.hero::before{background-size:100% 100%,220px 198px;background-image:linear-gradient(90deg,transparent 0%,#06c167 36%,#06c167 64%,transparent 100%),url('assets/food-pattern-20261204.svg')}}
+.hero::before{background-color:#06c167;background-image:linear-gradient(90deg,transparent 0%,#06c167 38%,#06c167 62%,transparent 100%),url('assets/food-pattern-20261204.svg?v=clear');background-size:100% 100%,300px 270px;background-repeat:no-repeat,repeat}
+@media(max-width:700px){.hero::before{background-size:100% 100%,220px 198px;background-image:linear-gradient(90deg,transparent 0%,#06c167 36%,#06c167 64%,transparent 100%),url('assets/food-pattern-20261204.svg?v=clear')}}
 /* Keep the primary-agent headline intact before the supporting portrait */
 @media(max-width:700px){.onboarding-heading{display:contents}.onboarding-heading .eyebrow{grid-column:1/-1;grid-row:1;justify-self:start;margin-bottom:-8px}.onboarding-heading h2{grid-column:1/-1;grid-row:2;font-size:27px;line-height:1.5}.onboarding-heading>p:last-child{grid-column:1;grid-row:3;align-self:center;margin:0;font-size:16px}.onboarding-person{grid-column:2;grid-row:3}.onboarding-person img{height:170px}.onboarding-benefits{grid-row:4}}
 @media(max-width:359px){.onboarding-heading h2{font-size:24px}.onboarding-heading>p:last-child{font-size:15px}}
@@ -316,3 +316,49 @@ body{color:var(--ink)}.green-text{color:#06c167}.blue-text{color:#1976b8}.button
 .hero-phone-render{width:100%;height:auto;max-width:none}
 @media(max-width:700px){.hero-presentation{grid-template-columns:minmax(0,1fr)}.hero-device{grid-column:1;grid-row:2/5;right:-28px;top:-8px;width:160px;min-height:0}.hero-message .hero-subtitle{grid-column:1;grid-row:2;font-size:17px}.hero-message .hero-description{grid-column:1;grid-row:3}.hero-message .hero-services{grid-column:1;grid-row:4}}
 @media(max-width:359px){.hero-device{right:-18px;width:140px}.hero-message .hero-subtitle{font-size:16px}}
+/* Keep the full phone visible as an overlapping accent */
+.hero-device{right:0;top:0;width:180px;opacity:1}
+.hero-message .hero-services li{border-radius:14px}
+@media(max-width:700px){.hero-device{right:0;top:0;width:112px}.hero-message .hero-services li{border-radius:12px}}
+@media(max-width:359px){.hero-device{right:0;width:94px}.hero-message .hero-services li{border-radius:10px}}
+/* A central concerns panel framed by two inward-facing portraits */
+.concerns-scene,.concerns-scene:has(.concern-portrait:not([hidden])){display:grid;grid-template-columns:160px minmax(0,1fr) 160px;gap:16px;align-items:center;max-width:1120px;padding-top:0}
+.concerns-scene:has(.concern-portrait:not([hidden])) .business-concerns{grid-column:2;grid-row:1;width:100%;max-width:none;margin:0;padding:12px 26px;z-index:1}
+.concern-portrait{position:relative;inset:auto;width:100%;height:310px;margin:0;align-self:center}
+.concern-portrait-left{grid-column:1;grid-row:1}.concern-portrait-right{grid-column:3;grid-row:1}
+.concern-portrait-left img{transform:scaleX(-1)}.concern-portrait-right img{transform:none}
+.business-concerns li:last-child{padding-left:0;min-height:0}
+.business-concerns::before,.business-concerns::after{display:none}
+.business-concerns li{position:relative;padding:20px 0 20px 28px}
+.business-concerns li:last-child{padding-left:28px}
+.business-concerns li::before{content:'✓';position:absolute;left:0;top:20px;color:var(--green);font-size:20px;font-weight:800}
+@media(max-width:700px){.concerns-scene,.concerns-scene:has(.concern-portrait:not([hidden])){grid-template-columns:70px minmax(0,1fr) 70px;gap:0;padding:0}.concerns-scene:has(.concern-portrait:not([hidden])) .business-concerns{padding:4px 15px;border-radius:16px}.concern-portrait{position:relative;inset:auto;width:78px;height:200px;align-self:center}.concern-portrait-left{margin-left:-8px}.business-concerns strong{font-size:15px}.business-concerns p{font-size:14px}.business-concerns li,.business-concerns li:last-child{padding:18px 0 18px 20px}.business-concerns li::before{font-size:16px;top:18px}}
+@media(max-width:480px){.concerns-scene,.concerns-scene:has(.concern-portrait:not([hidden])){grid-template-columns:38px minmax(0,1fr) 38px}.concern-portrait{width:64px;height:160px;z-index:2}.concern-portrait-left{margin-left:-8px;align-self:end}.concern-portrait-right{margin-left:-18px;align-self:end}.concerns-scene:has(.concern-portrait:not([hidden])) .business-concerns{padding:4px 14px 76px}.business-concerns strong{font-size:15px}.business-concerns p{font-size:14px}}
+/* A connected handoff diagram with restrained accents rather than filled slabs */
+.resource-split{gap:12px;align-items:stretch;grid-template-columns:minmax(0,1fr) 90px minmax(0,1fr)}
+.resource-sales,.resource-office{position:relative;background:#fff;border:1px solid var(--line);border-top:4px solid var(--green);border-radius:12px;padding:28px;text-align:left;display:grid;grid-template-columns:64px minmax(0,1fr);column-gap:16px;align-content:start}
+.resource-office{background:#fff;border-color:var(--line);border-top-color:var(--blue)}
+.resource-split svg{grid-column:1;grid-row:1/4;background:#effaf4;border-radius:50%;padding:10px;width:64px;height:64px;margin:0;align-self:start}
+.resource-office svg{background:#eaf4ff}
+.resource-split h3{grid-column:2;font-size:14px;margin:0 0 8px;font-weight:700}
+.resource-split strong{grid-column:2;font-size:24px;line-height:1.5;color:var(--ink)}
+.resource-split p{grid-column:2;font-size:14px;margin-top:12px;line-height:1.8}
+.resource-handoff{display:flex;flex-direction:column;justify-content:center;align-items:center;font-size:12px}
+.resource-handoff i{width:58px}
+.resource-payoff{background:none;border-top:1px solid var(--line);padding:24px 0 0;margin-top:28px;font-size:17px;color:var(--muted)}
+.resource-payoff span{color:var(--ink);font-size:30px;background:linear-gradient(transparent 72%,#ffe24c 72%);line-height:1.5}
+@media(max-width:700px){.resource-split{grid-template-columns:minmax(0,1fr);gap:0}.resource-sales,.resource-office{padding:22px 20px;grid-template-columns:56px minmax(0,1fr);column-gap:15px}.resource-split svg{width:56px;height:56px;padding:8px}.resource-split h3{font-size:13px}.resource-split strong{font-size:22px}.resource-split p{font-size:14px;margin-top:8px}.resource-handoff{height:60px;flex-direction:row;gap:12px}.resource-handoff i{width:2px}.resource-payoff{padding-top:20px;margin-top:24px;font-size:16px}.resource-payoff span{font-size:26px}}
+/* Green carries the story; yellow signals actions; blue is reserved for contact */
+.scope-flagk{border-color:#06c167;background:#fff}.scope-flagk small,.scope-flagk .scope-order{color:#16834f}
+.scope-track-flagk{stroke:#16834f}.scope-legend span:last-child::before{background:#16834f}
+.scope-interior{fill:#effaf4}.blue-text,.eyebrow.blue-text{color:#06c167}
+.resource-office{border-top-color:#06c167}.resource-office svg{background:#effaf4;stroke:#06c167}
+.resource-payoff{background:none}.resource-payoff span{display:table;width:auto;margin:4px auto 0}
+.concern-portrait-right{height:335px}
+@media(max-width:700px){.concern-portrait-right{height:215px}}
+@media(max-width:480px){.concerns-scene,.concerns-scene:has(.concern-portrait:not([hidden])){grid-template-columns:12px minmax(0,1fr) 12px}.concerns-scene:has(.concern-portrait:not([hidden])) .business-concerns{padding:4px 18px 95px}.concern-portrait-left{margin-left:-5px}.concern-portrait-right{margin-left:-48px;height:170px}}
+.onboarding-benefits dt{font-size:21px;line-height:1.5}.onboarding-benefits dd{font-size:15px;line-height:1.9}
+@media(max-width:700px){.onboarding-benefits dt{font-size:20px}.onboarding-benefits dd{font-size:15px}}
+.onboarding-person img{object-fit:contain;width:100%;height:auto;max-height:260px}.onboarding-person{width:240px}.sales-tools.onboarding-support{grid-template-columns:minmax(0,1fr) 240px}
+@media(max-width:700px){.sales-tools.onboarding-support{grid-template-columns:minmax(0,1fr) 150px}.onboarding-person{width:150px}.onboarding-person img{height:auto;max-height:180px}}
+@media(max-width:480px){.sales-tools.onboarding-support{grid-template-columns:minmax(0,1fr)}.onboarding-person{display:block;grid-column:1;grid-row:2;width:180px;justify-self:center}.onboarding-benefits{grid-row:3}}
