@@ -98,3 +98,8 @@
 /* Reserve the hero image space while a replacement photograph is prepared */
 .hero-placeholder{position:absolute;inset:0;display:grid;place-items:center;background:#f1f6fa;border:1px dashed #a8c1d3;border-radius:20px 20px 70px 20px;color:#55778e;font-size:18px;font-weight:700}
 @media(max-width:700px){.hero-placeholder{border-radius:10px 10px 40px 10px;font-size:16px}.hero-subtitle{font-size:17px}}
+
+/* Explain the product appeal before the division of work */
+.product-opportunity{background:#fff;padding-block:56px}.product-opportunity-inner{display:grid;grid-template-columns:.95fr 1.05fr;gap:60px;align-items:center}.product-opportunity-heading h2{font-size:30px}.product-opportunity-heading>p:last-child{margin-top:20px;color:#617168;font-size:15px;line-height:1.9}.product-reasons{margin:0}.product-reasons>div{padding:20px 0;border-top:1px solid #dce8e1}.product-reasons>div:first-child{padding-top:0;border-top:0}.product-reasons>div:last-child{padding-bottom:0}.product-reasons dt{color:#038248;font-size:18px;font-weight:800;line-height:1.7}.product-reasons dd{margin:8px 0 0;font-size:16px;color:#617168;line-height:1.9}
+@media(max-width:899px){.product-opportunity-inner{gap:32px}.product-opportunity-heading h2{font-size:26px}}
+@media(max-width:700px){.product-opportunity{padding-block:40px}.product-opportunity-inner{grid-template-columns:minmax(0,1fr);gap:28px}.product-opportunity-heading h2{font-size:26px}.product-opportunity-heading>p:last-child{margin-top:15px;font-size:16px}.product-opportunity-heading>p:last-child br{display:none}.product-reasons dt{font-size:18px}.product-reasons dd{font-size:16px}.product-reasons>div{padding:18px 0}}
