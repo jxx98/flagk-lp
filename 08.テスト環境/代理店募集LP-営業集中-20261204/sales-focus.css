@@ -239,8 +239,8 @@ body{color:var(--ink)}.green-text{color:#06c167}.blue-text{color:#1976b8}.button
 @media(max-width:359px){.business-concerns strong{font-size:16px}.business-concerns p{font-size:16px}.onboarding-heading h2{font-size:21px}}
 
 /* Quiet food motifs at the edges; a clear centre for the headline */
-.hero::before{background-color:#06c167;background-image:linear-gradient(90deg,transparent 0%,#06c167 38%,#06c167 62%,transparent 100%),url('assets/food-pattern-20261204.svg?v=clear');background-size:100% 100%,300px 270px;background-repeat:no-repeat,repeat}
-@media(max-width:700px){.hero::before{background-size:100% 100%,220px 198px;background-image:linear-gradient(90deg,transparent 0%,#06c167 36%,#06c167 64%,transparent 100%),url('assets/food-pattern-20261204.svg?v=clear')}}
+.hero::before{background-color:#06c167;background-image:linear-gradient(90deg,transparent 0%,#06c167 38%,#06c167 62%,transparent 100%),url('assets/food-pattern-20261204.svg?v=bold');background-size:100% 100%,300px 270px;background-repeat:no-repeat,repeat}
+@media(max-width:700px){.hero::before{background-size:100% 100%,220px 198px;background-image:linear-gradient(90deg,transparent 0%,#06c167 36%,#06c167 64%,transparent 100%),url('assets/food-pattern-20261204.svg?v=bold')}}
 /* Keep the primary-agent headline intact before the supporting portrait */
 @media(max-width:700px){.onboarding-heading{display:contents}.onboarding-heading .eyebrow{grid-column:1/-1;grid-row:1;justify-self:start;margin-bottom:-8px}.onboarding-heading h2{grid-column:1/-1;grid-row:2;font-size:27px;line-height:1.5}.onboarding-heading>p:last-child{grid-column:1;grid-row:3;align-self:center;margin:0;font-size:16px}.onboarding-person{grid-column:2;grid-row:3}.onboarding-person img{height:170px}.onboarding-benefits{grid-row:4}}
 @media(max-width:359px){.onboarding-heading h2{font-size:24px}.onboarding-heading>p:last-child{font-size:15px}}
@@ -362,3 +362,15 @@ body{color:var(--ink)}.green-text{color:#06c167}.blue-text{color:#1976b8}.button
 .onboarding-person img{object-fit:contain;width:100%;height:auto;max-height:260px}.onboarding-person{width:240px}.sales-tools.onboarding-support{grid-template-columns:minmax(0,1fr) 240px}
 @media(max-width:700px){.sales-tools.onboarding-support{grid-template-columns:minmax(0,1fr) 150px}.onboarding-person{width:150px}.onboarding-person img{height:auto;max-height:180px}}
 @media(max-width:480px){.sales-tools.onboarding-support{grid-template-columns:minmax(0,1fr)}.onboarding-person{display:block;grid-column:1;grid-row:2;width:180px;justify-self:center}.onboarding-benefits{grid-row:3}}
+/* Reserve the phone's footprint so it never obscures copy or tiles */
+.hero-presentation{grid-template-columns:minmax(0,1fr) 180px;column-gap:28px}
+.hero-message .hero-subtitle{grid-column:1;grid-row:2}
+.hero-message .hero-description{grid-column:1;grid-row:3}
+.hero-message .hero-services{grid-column:1;grid-row:4}
+.hero-device{grid-column:2;grid-row:2/5;right:0;top:0;width:180px}
+@media(max-width:700px){.hero-presentation{grid-template-columns:minmax(0,1fr) 112px;column-gap:18px}.hero-message .hero-subtitle{grid-column:1;grid-row:2}.hero-message .hero-services{grid-column:1;grid-row:3;gap:8px}.hero-message .hero-services li{font-size:12px;padding:7px 2px;gap:6px}.hero-message .hero-services svg{width:26px;height:26px}.hero-message .hero-description{grid-column:1/-1;grid-row:4}.hero-device{grid-column:2;grid-row:2/4;width:112px}}
+@media(max-width:480px){.hero-presentation{grid-template-columns:minmax(0,1fr) 100px;column-gap:12px}.hero-message .hero-subtitle{min-height:150px;font-size:16px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}.hero-message .hero-subtitle br{display:none}.hero-message .hero-services{grid-column:1/-1;grid-row:4;gap:10px}.hero-message .hero-services li{font-size:13px;padding:8px 3px;gap:9px}.hero-message .hero-services svg{width:30px;height:30px}.hero-message .hero-description{grid-column:1/-1;grid-row:3}.hero-device{grid-column:2;grid-row:2;width:100px}}
+@media(max-width:359px){.hero-presentation{grid-template-columns:minmax(0,1fr) 94px}.hero-device{width:94px}.hero-message .hero-subtitle{font-size:14px;min-height:145px}.hero-message .hero-services li{font-size:12px}}
+.concerns-section .section-heading h2 .concerns-want{color:#06c167;font-weight:800;font-size:1.14em;display:inline-block}
+/* Preserve the meaningful green / blue division of responsibility */
+.scope-flagk{border-color:#1976b8;background:#fff}.scope-flagk small,.scope-flagk .scope-order{color:#1976b8}.scope-track-flagk{stroke:#1976b8}.scope-legend span:last-child::before{background:#1976b8}
