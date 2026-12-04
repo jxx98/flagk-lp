@@ -374,3 +374,18 @@ body{color:var(--ink)}.green-text{color:#06c167}.blue-text{color:#1976b8}.button
 .concerns-section .section-heading h2 .concerns-want{color:#06c167;font-weight:800;font-size:1.14em;display:inline-block}
 /* Preserve the meaningful green / blue division of responsibility */
 .scope-flagk{border-color:#1976b8;background:#fff}.scope-flagk small,.scope-flagk .scope-order{color:#1976b8}.scope-track-flagk{stroke:#1976b8}.scope-legend span:last-child::before{background:#1976b8}
+/* Connect the two roles with a broad, softly graded handoff arrow */
+.resource-sales{background:linear-gradient(110deg,#fff 45%,#effaf4)}
+.resource-office{background:linear-gradient(110deg,#eaf4ff,#fff 60%);border-top-color:#1976b8}
+.resource-office svg{background:#eaf4ff;stroke:#1976b8}
+.resource-handoff{position:relative;isolation:isolate;min-height:100px}
+.resource-handoff i{display:none}
+.resource-handoff::before{content:'';position:absolute;z-index:-1;left:-12px;right:-12px;top:50%;height:82px;transform:translateY(-50%);background:linear-gradient(90deg,#d6f5e4,#d7ebfb);clip-path:polygon(0 18%,65% 18%,65% 0,100% 50%,65% 100%,65% 82%,0 82%)}
+.resource-handoff span{font-size:12px;color:#172c21}
+@media(max-width:700px){.resource-sales{background:linear-gradient(#fff 45%,#effaf4)}.resource-office{background:linear-gradient(#eaf4ff,#fff 65%)}.resource-handoff{height:80px;min-height:80px;margin:0;display:flex;align-items:center;justify-content:center}.resource-handoff::before{left:50%;right:auto;top:-1px;width:165px;height:82px;transform:translateX(-50%);background:linear-gradient(#d6f5e4,#d7ebfb);clip-path:polygon(18% 0,82% 0,82% 63%,100% 63%,50% 100%,0 63%,18% 63%)}.resource-handoff span{margin-top:-14px;font-size:13px}}
+.product-section .eyebrow{color:#fff;background:#06c167}
+.product-reasons.product-reasons-visual>div:nth-child(1) .product-illustration [stroke]:not([stroke="none"]){stroke:#06c167;stroke-width:3}
+.product-reasons.product-reasons-visual>div:nth-child(2) .product-illustration [stroke]:not([stroke="none"]){stroke:#1976b8;stroke-width:3}
+.product-reasons.product-reasons-visual>div:nth-child(3) .product-illustration [stroke]:not([stroke="none"]){stroke:#06c167;stroke-width:3}
+.product-illustration{filter:saturate(1.4);}
+#product .eyebrow{color:#fff;background:#06c167}
