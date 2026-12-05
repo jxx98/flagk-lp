@@ -735,3 +735,15 @@ html,body{overflow-x:clip}
 .hero-message .hero-subtitle strong::before{left:5px;transform:rotate(-22deg)}
 .hero-message .hero-subtitle strong::after{right:5px;transform:rotate(22deg)}
 @media(max-width:700px){.hero-message .hero-subtitle strong{padding-inline:20px;font-size:clamp(16px,4.8vw,20px);line-height:1.85}.hero-message .hero-subtitle strong::before,.hero-message .hero-subtitle strong::after{top:6px;bottom:6px;width:2px}.hero-message .hero-subtitle strong::before{left:4px}.hero-message .hero-subtitle strong::after{right:4px}}
+
+.hero-mobile-mascot{display:none}
+@media(max-width:700px){
+ .hero .hero-cta-group{position:relative;margin-top:64px}
+ .hero-mobile-mascot{display:block;position:absolute;left:2px;top:-65px;width:100px;height:67px;margin:0;z-index:1;pointer-events:none}
+ .hero-mobile-mascot img{display:block;width:100%;height:100%;object-fit:contain}
+}
+
+@media(max-width:700px){
+ #concerns .concerns-heading{align-items:end;margin-bottom:-1px}
+ #concerns .concerns-heading h2{padding-bottom:16px}
+}
