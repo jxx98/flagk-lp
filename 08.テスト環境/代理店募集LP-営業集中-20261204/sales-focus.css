@@ -792,3 +792,6 @@ html,body{overflow-x:clip}
  .hero-message .hero-subtitle strong{font-size:24px}
 }
 @media(min-width:701px) and (max-width:899px){.hero h1{font-size:48px}.hero-message .hero-subtitle strong{font-size:23px}}
+
+/* Keep the desktop navigation adjacent to the consultation action. */
+@media(min-width:1200px){.site-header nav{margin-left:auto;margin-right:0}.site-header .header-cta{margin-left:12px;flex:none}}
