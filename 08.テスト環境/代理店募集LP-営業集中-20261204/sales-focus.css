@@ -860,3 +860,6 @@ html,body{overflow-x:clip}
 
 /* Remove the pale divider immediately above the why section. */
 #support.backoffice-package{border-bottom:0}
+
+/* Let the consultation panel flow into the FAQ without a divider. */
+#faq.faq-section{border-top:0}
