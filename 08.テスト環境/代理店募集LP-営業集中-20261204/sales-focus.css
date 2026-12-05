@@ -689,3 +689,26 @@ html,body{overflow-x:clip}
 @media(max-width:700px){.hero h1>.hero-headline-lead{display:inline-block;white-space:nowrap;font-size:clamp(21px,6.2vw,26px)}}
 
 .hero-subtitle-detail{font-size:.85em}
+
+/* Small portraits introduce the concern question without a separate image block. */
+#concerns .concerns-heading h2 .concerns-emphasis{color:#1976b8}
+.concerns-heading-person{display:none}
+@media(max-width:999px){
+ #concerns .concerns-pair{display:none}
+ #concerns .concerns-heading{display:grid;grid-template-columns:80px minmax(0,1fr) 80px;align-items:center;gap:10px;max-width:760px;padding:0;min-height:0;margin-bottom:28px}
+ #concerns .concerns-heading h2{font-size:26px;line-height:1.8;margin:0;text-align:center;min-width:0}
+ .concerns-heading-person{display:block;position:relative;width:80px;aspect-ratio:500/667;margin:0;overflow:hidden;isolation:isolate}
+ .concerns-heading-person img{position:absolute;top:0;width:200%;height:auto;max-width:none}
+ .concerns-heading-man img{left:0}.concerns-heading-woman img{right:0}
+ .concerns-heading-woman{clip-path:inset(0 0 0 8%)}
+}
+@media(max-width:700px){
+ #concerns .concerns-heading{grid-template-columns:62px minmax(0,1fr) 62px;gap:6px;margin-bottom:24px}
+ #concerns .concerns-heading h2{font-size:20px;line-height:1.9;letter-spacing:0}
+ .concerns-heading-person{width:62px}
+}
+@media(max-width:359px){
+ #concerns .concerns-heading{grid-template-columns:46px minmax(0,1fr) 46px;gap:5px}
+ #concerns .concerns-heading h2{font-size:17px}
+ .concerns-heading-person{width:46px}
+}
