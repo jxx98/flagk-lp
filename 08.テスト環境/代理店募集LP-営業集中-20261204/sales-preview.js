@@ -60,3 +60,18 @@
  });
  addEventListener('resize',()=>{if(innerWidth>=1200&&!menu.hidden)close(false);});
 })();
+
+// Carry the clicked CTA's topic into the message while keeping the visitor's own text.
+(() => {
+ const message=document.querySelector('#partner-form textarea[name="message"]');
+ if(!message)return;
+ let lastAutofill=null;
+ document.addEventListener('click',event=>{
+  const link=event.target instanceof Element?event.target.closest('a[data-consultation][href="#contact"]'):null;
+  if(!link)return;
+  if(message.value.trim()!==''&&message.value!==lastAutofill)return;
+  message.value=link.dataset.consultation;
+  lastAutofill=message.value;
+  message.dispatchEvent(new Event('input',{bubbles:true}));
+ });
+})();
