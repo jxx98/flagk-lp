@@ -402,3 +402,8 @@ body{color:var(--ink)}.green-text{color:#06c167}.blue-text{color:#1976b8}.button
 .hero-message h1,.hero-message .hero-subtitle,.hero-message .hero-description{position:relative;z-index:1}
 .hero h1>.hero-impact{transform:none}
 }
+/* Lead with the commercial benefits directly beneath the focus message */
+.hero-message .hero-services{grid-row:3;margin-top:0}
+.hero-message .hero-description{grid-row:4;margin-top:0}
+@media(max-width:700px){.hero-message .hero-subtitle{min-height:0}.hero-message .hero-services{grid-row:3}.hero-message .hero-description{grid-row:4}.hero-device{top:32px}}
+@media(max-width:480px){.hero-message .hero-services{grid-column:1/-1;grid-row:3}.hero-message .hero-description{grid-column:1/-1;grid-row:4}}
