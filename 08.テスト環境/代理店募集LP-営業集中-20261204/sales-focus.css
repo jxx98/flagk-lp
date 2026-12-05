@@ -432,3 +432,52 @@ body{color:var(--ink)}.green-text{color:#06c167}.blue-text{color:#1976b8}.button
 @media(max-width:700px){.hero::before{top:0}#concerns .business-concerns{padding:2px 20px}#concerns .business-concerns li,#concerns .business-concerns li:last-child{padding:20px 0 20px 24px}#concerns .business-concerns strong{font-size:17px}#concerns .business-concerns p{font-size:15px}#concerns .business-concerns li::before{top:20px}#work{padding-top:36px}.scope-promise{margin-top:20px!important;font-size:16px!important}.scope-promise strong{font-size:24px}.backoffice-detail{padding-block:36px}.backoffice-detail .section-heading{margin-bottom:24px}.backoffice-detail .section-heading h2{font-size:26px}.backoffice-tasks{grid-template-columns:minmax(0,1fr);gap:0}.backoffice-tasks>div{display:grid;grid-template-columns:minmax(0,1fr);padding:20px 0;border-top:1px solid var(--line)}.backoffice-tasks dt{display:flex;align-items:baseline;gap:14px;font-size:20px}.backoffice-tasks dt span{display:inline;margin:0;font-size:14px;flex:none}.backoffice-tasks dd{margin:8px 0 0 34px;font-size:15px}.backoffice-result{margin-top:12px;padding-left:18px}.backoffice-result p{font-size:15px}.backoffice-result strong{font-size:24px}}
 @media(max-width:359px){#concerns .business-concerns{padding-inline:16px}#concerns .business-concerns strong{font-size:16px}.backoffice-detail .section-heading h2{font-size:23px}.backoffice-tasks dt{font-size:18px}.backoffice-result strong{font-size:22px}}
 .backoffice-detail .section-heading{max-width:none;margin-left:0;margin-right:0}
+/* Give the commercial benefits clear, coloured illustrations */
+.hero-message .hero-services li{color:#172c21;font-weight:800}
+.hero-message .hero-services svg{width:48px;height:48px;stroke-width:2.4}
+@media(max-width:700px){.hero-message .hero-services svg{width:38px;height:38px}.hero-message .hero-services li{gap:7px}}
+@media(max-width:359px){.hero-message .hero-services svg{width:32px;height:32px}}
+/* Problem panel and an explicit visual transition into the answer */
+#concerns{position:relative;background:#f1f3f2;border-bottom:0;padding-bottom:48px;margin-bottom:0}
+#concerns::after{content:'';position:absolute;left:0;right:0;bottom:-45px;height:46px;background:#f1f3f2;clip-path:polygon(0 0,100% 0,50% 100%);z-index:1}
+#concerns .section-heading h2>span,#concerns .business-concerns strong{color:#172c21}
+#concerns .business-concerns p{color:#283c30}
+#concerns .business-concerns{border-color:#dce7e1;border-radius:26px;padding:12px 32px}
+#concerns .business-concerns li,#concerns .business-concerns li:last-child{border:0;padding:23px 0 23px 32px}
+#concerns .business-concerns li::before{content:'';position:absolute;left:0;top:28px;width:17px;height:17px;border:2px solid #06c167;background:#fff;border-radius:1px}
+#concerns .business-concerns li::after{content:'';position:absolute;left:5px;top:27px;width:14px;height:7px;border-left:3px solid #06c167;border-bottom:3px solid #06c167;transform:rotate(-45deg);background:#fff}
+#work{padding-top:88px}
+#work .scope-layout{display:block}
+#work .scope-copy{text-align:center;max-width:900px;margin:0 auto}
+#work .solution-title{font-size:36px;line-height:1.75}
+#work .solution-title span{color:#06c167;background:linear-gradient(transparent 74%,#ffe24c 74%,#ffe24c 94%,transparent 94%)}
+#work .scope-copy>p{max-width:790px;margin:24px auto 0}
+#work .scope-legend{justify-content:center;margin-top:24px}
+#work .scope-diagram{margin:32px auto 0}
+.scope-interior{fill:#eaf4ff}
+/* A full-width why banner, leading directly into the three reasons */
+#product{padding-top:0}
+#product .why-heading{position:relative;width:100vw;max-width:none;margin:0 0 58px calc(50% - 50vw);padding:36px 24px;background:#06c167;color:#fff;text-align:center}
+#product .why-heading::after{content:'';position:absolute;left:50%;bottom:-26px;transform:translateX(-50%);width:120px;height:27px;background:#06c167;clip-path:polygon(0 0,100% 0,50% 100%)}
+#product .why-kicker{display:table;position:relative;margin:0 auto 8px;font-size:28px;line-height:1.4;font-weight:800;color:#fff}
+#product .why-kicker::before,#product .why-kicker::after{content:'';position:absolute;top:12px;width:18px;height:3px;background:#fff;border-radius:4px}
+#product .why-kicker::before{left:-30px;transform:rotate(30deg)}#product .why-kicker::after{right:-30px;transform:rotate(-30deg)}
+#product .why-heading h2{color:#fff;font-size:36px;line-height:1.55}
+#product .why-heading h2 span{color:#ffe24c}
+#product .why-heading>p:last-child{color:#fff;margin-top:14px;font-size:16px}
+#product .product-illustration{filter:none}
+.growth-volumes{font-size:14px;line-height:1.5}
+@media(max-width:700px){#concerns{padding-bottom:32px}#concerns .business-concerns{padding:12px 22px;border-radius:22px}#concerns .business-concerns li,#concerns .business-concerns li:last-child{padding:20px 0 20px 28px}#concerns .business-concerns li::before{top:25px}#concerns .business-concerns li::after{top:24px}#work{padding-top:76px}#work .solution-title{font-size:27px;line-height:1.8}#work .scope-copy>p{font-size:15px;line-height:1.9;margin-top:22px}#work .scope-diagram{margin-top:24px}#product .why-heading{padding:28px 20px;margin-bottom:46px}#product .why-kicker{font-size:25px}#product .why-heading h2{font-size:29px}#product .why-heading>p:last-child{font-size:14px}.growth-volumes{font-size:12px;line-height:1.5}}
+@media(max-width:359px){#work .solution-title{font-size:24px}#product .why-heading h2{font-size:26px}}
+/* Compact mobile masthead and an accessible page navigation drawer */
+.mobile-menu-toggle{display:none}.mobile-navigation[hidden]{display:none}
+.mobile-navigation{position:fixed;z-index:19;inset:var(--header-height) 0 0}
+.menu-backdrop{position:absolute;inset:0;border:0;background:rgba(23,44,33,.45);width:100%;height:100%;padding:0;cursor:pointer}
+.mobile-menu-panel{position:absolute;right:0;top:0;bottom:0;width:min(420px,calc(100% - 24px));overflow:auto;background:#fff;padding:0 24px 32px;overscroll-behavior:contain}
+.mobile-menu-panel>a:not(.button){display:block;padding:20px 0;color:#172c21;font-size:17px;font-weight:700;line-height:1.6;text-decoration:none;border-bottom:1px solid #e2e8e4}
+.mobile-menu-panel .menu-contact{display:flex;justify-content:center;margin-top:24px;min-height:54px;font-size:17px}
+body.menu-open{overflow:hidden}body.menu-open .mobile-cta{display:none}
+@media(max-width:1199px){.mobile-menu-toggle{position:relative;display:flex;align-items:center;justify-content:center;flex:none;width:42px;height:42px;background:#f1f3f2;border:0;border-radius:50%;padding:0;margin-left:2px}.mobile-menu-toggle span{position:absolute;left:11px;right:11px;height:2px;border-radius:2px;background:#172c21;top:20px}.mobile-menu-toggle span:first-child{top:13px}.mobile-menu-toggle span:last-child{top:27px}.mobile-menu-toggle[aria-expanded="true"] span{transform:rotate(45deg);top:20px}.mobile-menu-toggle[aria-expanded="true"] span:first-child{transform:rotate(-45deg);top:20px}.mobile-menu-toggle[aria-expanded="true"] span:last-child{display:none}}
+@media(max-width:700px){.header-inner{height:68px;gap:8px}.header-service{padding-left:8px;gap:0;flex:1}.header-service>span{display:none}.header-service b{font-size:17px;white-space:nowrap}.header-cta{font-size:14px;padding:9px 18px;min-height:40px;margin-left:auto}.brand img{width:34px;height:34px}.mobile-menu-toggle{width:40px;height:40px}.mobile-menu-toggle span{left:10px;right:10px;top:19px}.mobile-menu-toggle span:first-child{top:12px}.mobile-menu-toggle span:last-child{top:26px}.mobile-menu-toggle[aria-expanded="true"] span,.mobile-menu-toggle[aria-expanded="true"] span:first-child{top:19px}}
+@media(max-width:359px){.header-inner{gap:6px}.header-service b{font-size:15px}.header-cta{font-size:13px;padding-inline:12px}.brand img{width:30px;height:30px}.mobile-menu-toggle{width:36px;height:36px}.mobile-menu-toggle span{left:9px;right:9px;top:17px}.mobile-menu-toggle span:first-child{top:11px}.mobile-menu-toggle span:last-child{top:23px}.mobile-menu-toggle[aria-expanded="true"] span,.mobile-menu-toggle[aria-expanded="true"] span:first-child{top:17px}.mobile-menu-panel{padding-inline:20px}}
+#product{overflow:hidden}#product .product-opportunity-inner{display:block}

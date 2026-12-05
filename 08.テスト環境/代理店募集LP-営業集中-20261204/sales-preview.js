@@ -27,3 +27,36 @@
  if(!figure || matchMedia('(prefers-reduced-motion: reduce)').matches)return;
  if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){figure.classList.add('growth-visible');observer.disconnect();}},{threshold:.3});observer.observe(figure);}
 })();
+// Mobile page navigation: Escape, backdrop and section links all close the drawer.
+(() => {
+ const toggle=document.querySelector('.mobile-menu-toggle');
+ const menu=document.getElementById('mobile-menu');
+ if(!toggle||!menu)return;
+ const main=document.querySelector('main');
+ const footer=document.querySelector('footer');
+ const close=(restore=true)=>{
+  menu.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','メニューを開く');document.body.classList.remove('menu-open');
+  if(main)main.inert=false;if(footer)footer.inert=false;
+  if(restore)toggle.focus();
+ };
+ toggle.addEventListener('click',()=>{
+  if(!menu.hidden){close();return;}
+  menu.hidden=false;toggle.setAttribute('aria-expanded','true');toggle.setAttribute('aria-label','メニューを閉じる');document.body.classList.add('menu-open');
+  if(main)main.inert=true;if(footer)footer.inert=true;
+  menu.querySelector('nav a')?.focus();
+ });
+ menu.querySelector('.menu-backdrop').addEventListener('click',()=>close());
+ menu.querySelectorAll('nav a').forEach(link=>link.addEventListener('click',()=>close(false)));
+ document.querySelector('.header-cta')?.addEventListener('click',()=>{if(!menu.hidden)close(false);});
+ document.addEventListener('keydown',event=>{
+  if(menu.hidden)return;
+  if(event.key==='Escape'){event.preventDefault();close();return;}
+  if(event.key==='Tab'){
+   const focusable=[document.querySelector('.header-cta'),toggle,...menu.querySelectorAll('nav a')].filter(Boolean);
+   const first=focusable[0],last=focusable[focusable.length-1];
+   if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus();}
+   else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus();}
+  }
+ });
+ addEventListener('resize',()=>{if(innerWidth>=1200&&!menu.hidden)close(false);});
+})();
