@@ -828,3 +828,6 @@ html,body{overflow-x:clip}
 @media(max-width:700px){.hero .hero-mobile-mascot{top:-48px}}
 
 #work .scope-copy>.solution-bridge{margin:0 0 10px;color:#008c4b;font-size:14px;font-weight:700;line-height:1.7}
+
+#work .solution-title{line-height:1.6}
+@media(max-width:700px){#work .solution-title{font-size:clamp(20px,6vw,27px)}}
