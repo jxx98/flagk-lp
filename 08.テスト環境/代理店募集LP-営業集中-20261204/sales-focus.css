@@ -831,3 +831,29 @@ html,body{overflow-x:clip}
 
 #work .solution-title{line-height:1.6}
 @media(max-width:700px){#work .solution-title{font-size:clamp(19px,5.8vw,27px)}}
+
+/* Place the back office message below stage 04, within the workflow section. */
+#work .scope-visual{width:100%;max-width:540px;margin:0 auto}
+#work .scope-office-note{margin:4px 0 0;text-align:left;color:#52655b;font-size:14px;font-weight:700;line-height:1.6}
+#work .scope-office-note strong{color:#1976b8;font-size:21px}
+#work .scope-details{margin-top:24px;scroll-margin-top:110px}
+#work .office-details{margin:0 auto}
+@media(min-width:1000px){#work .scope-visual{max-width:480px}}
+@media(max-width:700px){#work .scope-visual{max-width:400px}#work .scope-office-note{font-size:12px;margin-top:2px}#work .scope-office-note strong{font-size:18px}#work .scope-details{margin-top:20px}}
+
+/* Join the hero to the concerns area and reduce the gap before its heading. */
+.hero::before,.hero::after{bottom:0}
+#concerns{padding-top:36px}
+@media(max-width:700px){#concerns{padding-top:24px}}
+
+/* Keep the standalone back office section on desktop; integrate its title on mobile. */
+@media(min-width:701px){#work .scope-office-note{display:none}}
+@media(max-width:700px){
+ #support .desktop-office-content{display:none}
+ #support.backoffice-package{padding:8px 0 32px}
+ #support .office-details{margin-top:0}
+ #work{padding-bottom:12px}
+}
+
+@media(max-width:700px){#support.backoffice-package{border-top:0}}
+@media(min-width:701px){#sales-support::before{top:-1px;height:46px}}
