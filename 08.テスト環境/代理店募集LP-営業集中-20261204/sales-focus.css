@@ -800,3 +800,14 @@ html,body{overflow-x:clip}
  .hero h1{font-size:clamp(32px,9vw,42px);line-height:1.35}
  .hero h1>.hero-headline-lead{font-size:clamp(22px,7vw,32px)}
 }
+
+/* Emphasize the sales promise while keeping the particle at its existing size. */
+.hero-impact b{font-size:1.9em}
+.hero-impact .hero-particle{font-size:1em}
+.hero-impact .hero-action{font-size:1.3em}
+.hero::before{background-color:#00b45f;background-image:linear-gradient(90deg,transparent 0%,#00b45f 36%,#00b45f 64%,transparent 100%),url('assets/food-pattern-20261204.svg?v=bold')}
+@media(max-width:359px){.hero-impact b{font-size:1.75em}.hero-impact .hero-action{font-size:1.15em}}
+
+.hero h1 .hero-impact .hero-particle,.hero h1 .hero-impact .hero-action{color:inherit}
+
+.hero h1>.hero-headline-lead{background:none}
