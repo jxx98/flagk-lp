@@ -769,3 +769,11 @@ html,body{overflow-x:clip}
  .hero .hero-mobile-mascot{left:8px;right:auto;top:-8px;width:90px;height:60px}
  .hero .hero-cta-group .hero-cta{min-height:68px;padding:14px 12px 14px 96px;font-size:clamp(15px,4vw,18px)}
 }
+
+/* The mascot is decorative and never adds width to the button. */
+.hero-cta-group .hero-cta{box-sizing:border-box;min-width:0;max-width:100%}
+@media(max-width:700px){
+ .hero .hero-cta-group{width:min(100%,360px);margin:48px auto 0}
+ .hero .hero-mobile-mascot{left:-4px;right:auto;top:-44px;width:90px;height:60px}
+ .hero .hero-cta-group .hero-cta{width:100%;padding:14px 20px;font-size:clamp(16px,4.4vw,19px)}
+}
