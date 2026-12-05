@@ -863,3 +863,27 @@ html,body{overflow-x:clip}
 
 /* Let the consultation panel flow into the FAQ without a divider. */
 #faq.faq-section{border-top:0}
+
+/* Make the recruitment label and benefit cards easier to read. */
+.hero-product>span{font-size:17px}
+@media(max-width:700px){
+ .hero::before{inset:0;clip-path:none}
+ .hero::after{display:none}
+ .hero-product{width:min(100%,360px);gap:12px}
+ .hero-product img{width:104px;flex:0 0 104px}
+ .hero-product>span{min-width:0;font-size:16px;line-height:1.45;white-space:normal}
+ .hero-message .hero-services{max-width:390px;gap:10px}
+ .hero-message .hero-services li{height:104px;padding:12px 4px;gap:9px;font-size:15px}
+ .hero-message .hero-services svg{width:44px;height:44px}
+ .hero-message .hero-services li:last-child span{white-space:normal}
+}
+@media(max-width:359px){
+ .hero-product{gap:10px;padding-inline:10px}
+ .hero-product img{width:92px;flex-basis:92px}
+ .hero-message .hero-services{gap:8px}
+ .hero-message .hero-services li{font-size:13.5px}
+ .hero-message .hero-services svg{width:40px;height:40px}
+}
+
+.mobile-hero-break{display:none}
+@media(max-width:700px){.mobile-hero-break{display:block}}
