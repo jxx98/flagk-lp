@@ -672,3 +672,18 @@ html,body{overflow-x:clip}
 @media(max-width:700px){#product .why-heading .why-caption{font-size:14px}#product .why-heading .why-intro{max-width:360px;font-size:14px;text-align:left;margin-top:14px}}
 
 @media(min-width:1000px){.concerns-desktop-woman{clip-path:inset(0 0 0 8%)}}
+
+/* On mobile, retain the offer and action while moving explanations below the fold. */
+@media(max-width:700px){
+ .hero .recruit-tag,.hero .hero-offer,.hero .hero-description,.hero .hero-subtitle-lead,.hero .hero-cta-bubble{display:none}
+ .hero{padding-top:24px;padding-bottom:30px}
+ .hero-presentation{margin-top:22px;gap:18px}
+ .hero-message .hero-subtitle{margin:0;line-height:1.5}
+ .hero-subtitle strong{font-size:20px;line-height:1.5}
+ .hero-message .hero-services{margin:0 auto}
+ .hero-cta-group{margin-top:24px}
+ .hero-cta-group .hero-cta{padding-top:14px;padding-bottom:14px;min-height:62px}
+}
+@media(max-width:359px){.hero-subtitle strong{font-size:18px}.hero-presentation{gap:16px}}
+
+@media(max-width:700px){.hero h1>.hero-headline-lead{display:inline-block;white-space:nowrap;font-size:clamp(21px,6.2vw,26px)}}
