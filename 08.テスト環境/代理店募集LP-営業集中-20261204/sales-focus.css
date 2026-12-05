@@ -712,3 +712,11 @@ html,body{overflow-x:clip}
  #concerns .concerns-heading h2{font-size:17px}
  .concerns-heading-person{width:46px}
 }
+
+@media(min-width:1050px){.hero-side-flag{left:0;right:auto;width:240px;height:280px}}
+@media(min-width:1050px) and (max-height:760px){.hero-side-flag{width:220px;height:250px}}
+
+/* Anchor the portraits to the panel baseline and soften their waist crop. */
+@media(min-width:1000px){
+ .concerns-desktop-person{align-self:end;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%)}
+}
