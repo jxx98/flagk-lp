@@ -824,3 +824,5 @@ html,body{overflow-x:clip}
 }
 
 @media(max-width:700px){.hero .hero-mobile-mascot{top:-60px}}
+
+@media(max-width:700px){.hero .hero-mobile-mascot{top:-48px}}
