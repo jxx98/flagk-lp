@@ -407,3 +407,28 @@ body{color:var(--ink)}.green-text{color:#06c167}.blue-text{color:#1976b8}.button
 .hero-message .hero-description{grid-row:4;margin-top:0}
 @media(max-width:700px){.hero-message .hero-subtitle{min-height:0}.hero-message .hero-services{grid-row:3}.hero-message .hero-description{grid-row:4}.hero-device{top:32px}}
 @media(max-width:480px){.hero-message .hero-services{grid-column:1/-1;grid-row:3}.hero-message .hero-description{grid-column:1/-1;grid-row:4}}
+/* Bring the hero canvas directly up to the masthead */
+.hero{margin-top:0}.hero::before{top:0}.hero::after{top:0}
+/* Keep concerns readable without decorative portraits or reserved portrait space */
+#concerns .concerns-scene{display:block;max-width:860px;padding:0}
+#concerns .business-concerns{display:block;grid-column:auto;width:100%;max-width:none;margin:0;padding:4px 28px;border-radius:16px}
+#concerns .business-concerns li,#concerns .business-concerns li:last-child{padding:22px 0 22px 28px;min-height:0}
+#concerns .business-concerns li::before{top:22px}
+#work{padding-top:52px}
+.scope-promise{margin-top:24px!important;color:var(--ink)!important;font-size:18px!important;line-height:1.8}
+.scope-promise strong{display:block;font-size:27px;color:var(--green);font-weight:800}
+/* Explain what can be handed off instead of repeating the responsibility diagram */
+.backoffice-detail{background:#fff;padding-block:56px;border-top:1px solid var(--line)}
+.backoffice-detail .section-heading{max-width:900px;text-align:left;margin-bottom:32px}
+.backoffice-detail .section-heading h2{font-size:34px;line-height:1.55}
+.backoffice-tasks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin:0;padding:0}
+.backoffice-tasks>div{padding-top:20px;border-top:2px solid #1976b8;min-width:0}
+.backoffice-tasks dt{font-size:20px;font-weight:800;color:var(--ink);line-height:1.6}
+.backoffice-tasks dt span{display:block;margin-bottom:12px;font-size:15px;font-weight:700;color:#1976b8}
+.backoffice-tasks dd{margin:12px 0 0;color:var(--muted);font-size:16px;line-height:1.9}
+.backoffice-result{border-left:4px solid var(--green);margin-top:36px;padding:6px 0 6px 24px}
+.backoffice-result p{font-size:16px;color:var(--muted)}
+.backoffice-result strong{display:block;font-size:28px;color:var(--ink);line-height:1.6;margin-top:8px}
+@media(max-width:700px){.hero::before{top:0}#concerns .business-concerns{padding:2px 20px}#concerns .business-concerns li,#concerns .business-concerns li:last-child{padding:20px 0 20px 24px}#concerns .business-concerns strong{font-size:17px}#concerns .business-concerns p{font-size:15px}#concerns .business-concerns li::before{top:20px}#work{padding-top:36px}.scope-promise{margin-top:20px!important;font-size:16px!important}.scope-promise strong{font-size:24px}.backoffice-detail{padding-block:36px}.backoffice-detail .section-heading{margin-bottom:24px}.backoffice-detail .section-heading h2{font-size:26px}.backoffice-tasks{grid-template-columns:minmax(0,1fr);gap:0}.backoffice-tasks>div{display:grid;grid-template-columns:minmax(0,1fr);padding:20px 0;border-top:1px solid var(--line)}.backoffice-tasks dt{display:flex;align-items:baseline;gap:14px;font-size:20px}.backoffice-tasks dt span{display:inline;margin:0;font-size:14px;flex:none}.backoffice-tasks dd{margin:8px 0 0 34px;font-size:15px}.backoffice-result{margin-top:12px;padding-left:18px}.backoffice-result p{font-size:15px}.backoffice-result strong{font-size:24px}}
+@media(max-width:359px){#concerns .business-concerns{padding-inline:16px}#concerns .business-concerns strong{font-size:16px}.backoffice-detail .section-heading h2{font-size:23px}.backoffice-tasks dt{font-size:18px}.backoffice-result strong{font-size:22px}}
+.backoffice-detail .section-heading{max-width:none;margin-left:0;margin-right:0}
