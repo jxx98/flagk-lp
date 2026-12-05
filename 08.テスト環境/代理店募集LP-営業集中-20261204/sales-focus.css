@@ -720,3 +720,5 @@ html,body{overflow-x:clip}
 @media(min-width:1000px){
  .concerns-desktop-person{align-self:end;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%)}
 }
+
+#simulation .simulation-note{display:block;margin-top:8px;font-size:12px;line-height:1.8;color:#52655b;font-weight:500}
