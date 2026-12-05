@@ -857,3 +857,6 @@ html,body{overflow-x:clip}
 
 @media(max-width:700px){#support.backoffice-package{border-top:0}}
 @media(min-width:701px){#sales-support::before{top:-1px;height:46px}}
+
+/* Remove the pale divider immediately above the why section. */
+#support.backoffice-package{border-bottom:0}
