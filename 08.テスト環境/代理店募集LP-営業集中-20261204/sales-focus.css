@@ -795,3 +795,8 @@ html,body{overflow-x:clip}
 
 /* Keep the desktop navigation adjacent to the consultation action. */
 @media(min-width:1200px){.site-header nav{margin-left:auto;margin-right:0}.site-header .header-cta{margin-left:12px;flex:none}}
+
+@media(max-width:700px){
+ .hero h1{font-size:clamp(32px,9vw,42px);line-height:1.35}
+ .hero h1>.hero-headline-lead{font-size:clamp(22px,7vw,32px)}
+}
