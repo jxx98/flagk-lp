@@ -811,3 +811,14 @@ html,body{overflow-x:clip}
 .hero h1 .hero-impact .hero-particle,.hero h1 .hero-impact .hero-action{color:inherit}
 
 .hero h1>.hero-headline-lead{background:none}
+
+/* Enlarge only the absolutely positioned mascot; the CTA geometry stays fixed. */
+@media(min-width:701px){.hero-mobile-mascot{left:-100px;top:-113px;width:240px;height:160px}}
+@media(min-width:701px) and (max-width:1049px){.hero-mobile-mascot{left:-10px;top:-83px;width:160px;height:107px}}
+@media(max-width:700px){.hero .hero-mobile-mascot{left:-14px;top:-66px;width:130px;height:87px}}
+
+@media(min-width:701px){
+ .hero{padding-top:28px;padding-bottom:34px}
+ .hero-copy{gap:16px}
+ .hero-presentation{gap:20px}
+}
