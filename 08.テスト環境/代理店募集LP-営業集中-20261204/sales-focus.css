@@ -687,3 +687,5 @@ html,body{overflow-x:clip}
 @media(max-width:359px){.hero-subtitle strong{font-size:18px}.hero-presentation{gap:16px}}
 
 @media(max-width:700px){.hero h1>.hero-headline-lead{display:inline-block;white-space:nowrap;font-size:clamp(21px,6.2vw,26px)}}
+
+.hero-subtitle-detail{font-size:.85em}
