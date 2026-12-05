@@ -481,3 +481,53 @@ body.menu-open{overflow:hidden}body.menu-open .mobile-cta{display:none}
 @media(max-width:700px){.header-inner{height:68px;gap:8px}.header-service{padding-left:8px;gap:0;flex:1}.header-service>span{display:none}.header-service b{font-size:17px;white-space:nowrap}.header-cta{font-size:14px;padding:9px 18px;min-height:40px;margin-left:auto}.brand img{width:34px;height:34px}.mobile-menu-toggle{width:40px;height:40px}.mobile-menu-toggle span{left:10px;right:10px;top:19px}.mobile-menu-toggle span:first-child{top:12px}.mobile-menu-toggle span:last-child{top:26px}.mobile-menu-toggle[aria-expanded="true"] span,.mobile-menu-toggle[aria-expanded="true"] span:first-child{top:19px}}
 @media(max-width:359px){.header-inner{gap:6px}.header-service b{font-size:15px}.header-cta{font-size:13px;padding-inline:12px}.brand img{width:30px;height:30px}.mobile-menu-toggle{width:36px;height:36px}.mobile-menu-toggle span{left:9px;right:9px;top:17px}.mobile-menu-toggle span:first-child{top:11px}.mobile-menu-toggle span:last-child{top:23px}.mobile-menu-toggle[aria-expanded="true"] span,.mobile-menu-toggle[aria-expanded="true"] span:first-child{top:17px}.mobile-menu-panel{padding-inline:20px}}
 #product{overflow:hidden}#product .product-opportunity-inner{display:block}
+/* A centred message with compact benefit cards, without a phone column */
+.hero-presentation{display:flex;flex-direction:column;align-items:center;gap:22px;max-width:940px;margin:12px auto 0}
+.hero-message{display:contents}
+.hero-message h1{order:1;width:100%;text-align:center}
+.hero h1>.hero-impact{transform:none}
+.hero-message .hero-subtitle{order:2;display:block;align-self:center;min-height:0;width:100%;margin:0;text-align:center;line-height:1.65;color:#172c21}
+.hero-subtitle-lead{display:block;font-size:17px;font-weight:700}
+.hero-subtitle strong{display:block;font-size:26px;font-weight:800;margin-top:3px}
+.hero-subtitle strong em{font-style:normal;padding:0 .06em;background:linear-gradient(transparent 67%,#ffe24c 67%,#ffe24c 93%,transparent 93%)}
+.hero-message .hero-services{order:3;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;max-width:360px;gap:12px;margin:0;align-self:center}
+.hero-message .hero-services li{aspect-ratio:auto;min-width:0;min-height:0;height:88px;padding:10px 5px;gap:7px;font-size:14px}
+.hero-message .hero-services svg{width:36px;height:36px;flex:none}
+.hero-message .hero-description{order:4;width:100%;margin:0;text-align:center}
+@media(max-width:700px){.hero-presentation{display:flex;max-width:460px;gap:18px}.hero-message .hero-subtitle{display:block;min-height:0}.hero-subtitle-lead{font-size:16px}.hero-subtitle strong{font-size:24px}.hero-message .hero-services{width:100%;max-width:300px;gap:10px;margin:0}.hero-message .hero-services li{height:76px;aspect-ratio:auto;padding:8px 3px;font-size:13px;gap:5px}.hero-message .hero-services svg{width:32px;height:32px}.header-service{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:0;line-height:1.35}.header-service b{font-size:16px}.header-service>span{display:block;font-size:11px;font-weight:700;white-space:nowrap}}
+@media(max-width:359px){.hero-presentation{gap:16px}.hero-subtitle-lead{font-size:15px}.hero-subtitle strong{font-size:22px}.hero-message .hero-services{gap:8px}.hero-message .hero-services li{height:72px;font-size:12px}.hero-message .hero-services svg{width:30px;height:30px}.header-service b{font-size:15px}.header-service>span{font-size:10px}}
+.scope-track .scope-direction-arrows path{fill:#fff;stroke:none}
+/* Package the backoffice work as a single service, keeping detail secondary */
+#support.backoffice-package{padding-block:42px}
+#support.backoffice-package .container{max-width:960px}
+#support.backoffice-package .section-heading{text-align:center;margin-bottom:24px}
+#support.backoffice-package .section-heading h2{font-size:32px}
+#support.backoffice-package .section-heading>p:last-child{max-width:720px;margin:16px auto 0;font-size:16px}
+.office-bundle{position:relative;max-width:800px;margin:28px auto 0;padding:32px 24px 22px;border:1px solid #bed8ec;border-radius:16px;background:#f0f7ff;text-align:center}
+.office-bundle-label{position:absolute;left:50%;top:0;transform:translate(-50%,-50%);white-space:nowrap;padding:4px 18px;border-radius:20px;background:#1976b8;color:#fff;font-weight:700;font-size:14px;line-height:1.7}
+.office-bundle ul{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:0;margin:0;list-style:none}
+.office-bundle li{padding:6px 12px;border-radius:6px;background:#fff;color:#172c21;font-size:16px;font-weight:700;line-height:1.6}
+.office-bundle li::before{content:'✓';color:#1976b8;margin-right:7px}
+.office-bundle>p{margin-top:16px;font-size:14px;color:#52655b}
+.office-details{max-width:800px;margin:16px auto 0}
+.office-details>summary{cursor:pointer;text-align:center;font-size:14px;color:#1976b8;list-style:none;padding:6px}
+.office-details>summary::after{content:'＋';display:inline-block;margin-left:9px;font-weight:700}
+.office-details[open]>summary::after{content:'−'}
+.office-details .backoffice-tasks{margin-top:16px}
+@media(max-width:700px){#support.backoffice-package{padding-block:32px}#support.backoffice-package .section-heading h2{font-size:26px}#support.backoffice-package .section-heading>p:last-child{font-size:15px}.office-bundle{padding:27px 14px 18px;margin-top:24px}.office-bundle ul{gap:8px}.office-bundle li{font-size:14px;padding:5px 9px}.office-bundle-label{font-size:13px;padding-inline:14px}.office-bundle>p{font-size:13px;line-height:1.7}}
+/* Reference-style rays extend above the why banner */
+#product{padding-top:28px}
+#product .why-heading{padding-top:40px}
+#product .why-kicker::before,#product .why-kicker::after{display:none}
+.why-rays{position:absolute;top:-26px;left:50%;transform:translateX(-50%);width:176px;height:64px;overflow:visible}
+.reason-awareness .awareness-number{font-family:Arial,Helvetica,sans-serif;font-size:1em;font-weight:700;letter-spacing:-.02em;font-variant-numeric:lining-nums tabular-nums}
+.reason-awareness .awareness-percent{font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:.65em}
+/* Three distinct benefits instead of one long explanatory list */
+.onboarding-benefits{background:none;border:0;border-radius:0;padding:12px 0 0;gap:20px;align-items:stretch}
+.onboarding-benefits>div,.onboarding-benefits>div+div{position:relative;background:#fff;border:0;border-radius:16px;padding:62px 24px 24px;display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.benefit-index{position:absolute;left:20px;top:-12px;display:inline-block;background:#ffe24c;color:#172c21;padding:3px 12px;border-radius:20px;font-size:13px;font-weight:800;line-height:1.7}
+.onboarding-benefits svg{position:absolute;right:20px;top:20px;width:36px;height:36px;fill:none}
+.onboarding-benefits dt{font-size:23px;line-height:1.5;color:#172c21}
+.onboarding-benefits dd{font-size:15px;line-height:1.9;color:#52655b;margin-top:14px;flex:1}
+.benefit-feature{display:inline-block;color:#008c4b;border-bottom:2px solid #b9ebd0;font-size:13px;font-weight:700;margin-top:20px;line-height:1.8}
+@media(max-width:700px){.onboarding-benefits{padding:12px 0 0;gap:28px}.onboarding-benefits>div,.onboarding-benefits>div+div{padding:52px 22px 22px;border:0}.onboarding-benefits dt{font-size:23px}.onboarding-benefits dd{font-size:15px}.onboarding-benefits svg{top:16px;right:20px;width:38px;height:38px}#product .why-heading{padding-top:36px}}
