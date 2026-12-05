@@ -822,3 +822,5 @@ html,body{overflow-x:clip}
  .hero-copy{gap:16px}
  .hero-presentation{gap:20px}
 }
+
+@media(max-width:700px){.hero .hero-mobile-mascot{top:-60px}}
