@@ -887,3 +887,28 @@ html,body{overflow-x:clip}
 
 .mobile-hero-break{display:none}
 @media(max-width:700px){.mobile-hero-break{display:block}}
+
+/* Stronger body typography and a tighter concerns section. */
+body{font-weight:600}
+main p,main dd,main small,.site-footer p{font-weight:600}
+h1,h2,h3,strong,.button{font-weight:800}
+#concerns .concerns-heading h2{font-size:38px;line-height:1.4}
+#concerns .business-concerns li,#concerns .business-concerns li:last-child{padding:14px 0 14px 32px}
+#concerns .business-concerns strong{font-weight:800;line-height:1.45}
+#concerns .business-concerns p{margin-top:4px;line-height:1.6}
+#concerns .business-concerns li::before{top:19px}
+#concerns .business-concerns li::after{top:18px}
+@media(max-width:700px){
+ #concerns .concerns-heading{grid-template-columns:48px minmax(0,1fr) 48px;gap:6px}
+ #concerns .concerns-heading h2{font-size:clamp(20px,6vw,26px);line-height:1.35;padding-bottom:12px}
+ .concerns-heading-person{width:48px}
+ #concerns .business-concerns{padding:10px 22px}
+ #concerns .business-concerns li,#concerns .business-concerns li:last-child{padding:12px 0 12px 28px}
+ #concerns .business-concerns li::before{top:16px}
+ #concerns .business-concerns li::after{top:15px}
+}
+@media(max-width:359px){
+ #concerns .concerns-heading{grid-template-columns:40px minmax(0,1fr) 40px;gap:4px}
+ .concerns-heading-person{width:40px}
+ #concerns .business-concerns{padding-inline:16px}
+}
