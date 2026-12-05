@@ -722,3 +722,16 @@ html,body{overflow-x:clip}
 }
 
 #simulation .simulation-note{display:block;margin-top:8px;font-size:12px;line-height:1.8;color:#52655b;font-weight:500}
+
+/* Balanced rays surround the why word, using short inner and long outer strokes. */
+.why-rays{top:-36px;width:240px;height:129px;pointer-events:none}
+@media(max-width:700px){.why-rays{top:-34px;width:220px;height:118px}}
+
+/* Present the sales/office split as one white, bracketed hero message. */
+.hero-message .hero-subtitle strong{position:relative;display:inline-block;max-width:100%;padding:0 24px;color:#fff;font-size:22px;font-weight:900;line-height:1.8;text-align:center;-webkit-text-stroke:.35px currentColor}
+.hero-message .hero-subtitle strong>br{display:block}
+.hero-message .hero-subtitle-detail{font-size:.9em;color:inherit;font-weight:inherit}
+.hero-message .hero-subtitle strong::before,.hero-message .hero-subtitle strong::after{content:'';position:absolute;top:8px;bottom:8px;width:3px;background:#fff;border-radius:2px}
+.hero-message .hero-subtitle strong::before{left:5px;transform:rotate(-22deg)}
+.hero-message .hero-subtitle strong::after{right:5px;transform:rotate(22deg)}
+@media(max-width:700px){.hero-message .hero-subtitle strong{padding-inline:20px;font-size:clamp(16px,4.8vw,20px);line-height:1.85}.hero-message .hero-subtitle strong::before,.hero-message .hero-subtitle strong::after{top:6px;bottom:6px;width:2px}.hero-message .hero-subtitle strong::before{left:4px}.hero-message .hero-subtitle strong::after{right:4px}}
