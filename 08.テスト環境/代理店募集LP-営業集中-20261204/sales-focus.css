@@ -962,3 +962,9 @@ body.menu-open .site-header{position:fixed;inset:0 0 auto;width:100%}
 .mobile-menu-panel{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 
 body.menu-open{padding-top:var(--header-height)}
+
+/* Center the concern question without the decorative heading portraits. */
+@media(max-width:700px){
+ #concerns .concerns-heading{display:block;max-width:none;margin:0 auto 20px;padding:0;min-height:0}
+ #concerns .concerns-heading h2{padding-bottom:0;text-align:center}
+}
