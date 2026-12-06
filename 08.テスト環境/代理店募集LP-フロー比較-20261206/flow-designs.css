@@ -24,11 +24,34 @@
 .flow-design-b .linear-sales strong{grid-column:3;grid-row:1;font-size:17px;color:#111;line-height:1.6}
 .flow-design-b .linear-sales strong br{display:none}
 .flow-design-b .linear-sales small{position:static;grid-column:3;grid-row:2;justify-self:start;background:#edf9f2;color:#007b40;padding:2px 8px;border-radius:4px;font-size:11px;line-height:1.6}
-.flow-design-b .linear-handoff{align-items:flex-start;padding:2px 0 2px 52px;gap:0;min-height:32px}
-.flow-design-b .linear-handoff::before{display:block;left:13px;right:auto;top:-12px;bottom:-12px;height:auto;width:1px;border:0;background:linear-gradient(#b2dec7,#bdd6e7);z-index:0}
-.flow-design-b .linear-handoff span{font-size:12px;text-align:left;color:#1976b8;padding:0;background:#fff}
-.flow-design-b .linear-handoff i{display:none}
-.flow-design-b .linear-office{position:relative}
+.flow-design-b .linear-sales-group,
+.flow-design-b .linear-office {
+  min-width: 0;
+  padding: clamp(12px, 3vw, 20px);
+  border: 1px solid;
+  border-radius: 12px;
+}
+.flow-design-b .linear-sales-group {
+  grid-column: 1;
+  grid-row: 1;
+  border-color: #a7d9bc;
+  background: #f4fbf6;
+}
+.flow-design-b .linear-office {
+  grid-row: 2;
+  border-color: #b6d4e9;
+  background: #f3f8fc;
+}
+.flow-design-b .linear-group-label,
+.flow-design-b .linear-office > .linear-group-label {
+  margin: 0 0 13px;
+  padding: 0;
+  color: #006f3b;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+.flow-design-b .linear-office > .linear-group-label { color: #1268a7; }
 .flow-design-b .linear-office>p{text-align:left;padding-left:52px;margin:0 0 19px;font-size:12px}
 .flow-design-b .linear-office>p strong{font-size:18px}
 .flow-design-b .linear-office ol{position:relative;gap:20px}
