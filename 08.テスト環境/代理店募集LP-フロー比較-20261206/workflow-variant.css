@@ -44,3 +44,7 @@
 
 /* Keep FAQ questions bold and make the answer prose one weight lighter. */
 #faq .faq-answer p{font-weight:500}
+
+#faq .faq-answer::before{color:#e87500}
+.support-term-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%);white-space:nowrap;border:0}
+.onboarding-benefits>div:first-child dd{margin-top:0}
