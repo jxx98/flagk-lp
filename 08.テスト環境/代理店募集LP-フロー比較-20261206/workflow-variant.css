@@ -41,3 +41,6 @@
 /* Center the process after removing the side role badges. */
 #work .scope-linear{grid-template-columns:minmax(0,1fr);column-gap:0}
 .scope-linear .linear-sales,.scope-linear .linear-handoff,.scope-linear .linear-office{grid-column:1}
+
+/* Keep FAQ questions bold and make the answer prose one weight lighter. */
+#faq .faq-answer p{font-weight:500}
