@@ -37,3 +37,7 @@
  .linear-office li{gap:8px;padding:12px 8px}.linear-office svg{width:23px;height:23px}.linear-office strong{font-size:14px}.linear-office-order{font-size:12px}
  .linear-office>p strong{font-size:17px}
 }
+
+/* Center the process after removing the side role badges. */
+#work .scope-linear{grid-template-columns:minmax(0,1fr);column-gap:0}
+.scope-linear .linear-sales,.scope-linear .linear-handoff,.scope-linear .linear-office{grid-column:1}
