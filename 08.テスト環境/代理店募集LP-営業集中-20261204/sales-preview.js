@@ -34,16 +34,33 @@
  if(!toggle||!menu)return;
  const main=document.querySelector('main');
  const footer=document.querySelector('footer');
+ let lockedScrollY=0;
+ const lockPage=()=>{
+  lockedScrollY=window.scrollY;
+  document.documentElement.classList.add('menu-scroll-locked');
+  document.body.style.top=`-${lockedScrollY}px`;
+  document.body.classList.add('menu-open');
+ };
+ const unlockPage=()=>{
+  document.body.classList.remove('menu-open');
+  document.body.style.removeProperty('top');
+  const root=document.documentElement;
+  const previousBehavior=root.style.scrollBehavior;
+  root.style.scrollBehavior='auto';
+  root.classList.remove('menu-scroll-locked');
+  window.scrollTo(0,lockedScrollY);
+  root.style.scrollBehavior=previousBehavior;
+ };
  const close=(restore=true)=>{
-  menu.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','メニューを開く');document.body.classList.remove('menu-open');
+  menu.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','メニューを開く');unlockPage();
   if(main)main.inert=false;if(footer)footer.inert=false;
-  if(restore)toggle.focus();
+  if(restore)toggle.focus({preventScroll:true});
  };
  toggle.addEventListener('click',()=>{
   if(!menu.hidden){close();return;}
-  menu.hidden=false;toggle.setAttribute('aria-expanded','true');toggle.setAttribute('aria-label','メニューを閉じる');document.body.classList.add('menu-open');
+  menu.hidden=false;toggle.setAttribute('aria-expanded','true');toggle.setAttribute('aria-label','メニューを閉じる');lockPage();
   if(main)main.inert=true;if(footer)footer.inert=true;
-  menu.querySelector('nav a')?.focus();
+  menu.querySelector('nav a')?.focus({preventScroll:true});
  });
  menu.querySelector('.menu-backdrop').addEventListener('click',()=>close());
  menu.querySelectorAll('nav a').forEach(link=>link.addEventListener('click',()=>close(false)));
@@ -73,5 +90,33 @@
   message.value=link.dataset.consultation;
   lastAutofill=message.value;
   message.dispatchEvent(new Event('input',{bubbles:true}));
+ });
+})();
+
+// Keep native details semantics while animating both opening and closing.
+(() => {
+ const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+ document.querySelectorAll('.faq-list details,.office-details').forEach(details=>{
+  const summary=details.querySelector(':scope > summary');
+  if(!summary)return;
+  let animation=null;
+  let expanded=details.open;
+  summary.addEventListener('click',event=>{
+   event.preventDefault();
+   const from=details.getBoundingClientRect().height;
+   expanded=!expanded;
+   if(animation){animation.onfinish=null;animation.cancel();animation=null;}
+   if(reducedMotion.matches||!details.animate){details.open=expanded;details.style.removeProperty('overflow');return;}
+   details.open=true;
+   const border=parseFloat(getComputedStyle(details).borderTopWidth)+parseFloat(getComputedStyle(details).borderBottomWidth);
+   const to=expanded?details.getBoundingClientRect().height:summary.getBoundingClientRect().height+border;
+   details.style.overflow='hidden';
+   animation=details.animate([{height:from+'px'},{height:to+'px'}],{duration:300,easing:'cubic-bezier(.22,1,.36,1)'});
+   animation.onfinish=()=>{
+    details.open=expanded;
+    details.style.removeProperty('overflow');
+    animation=null;
+   };
+  });
  });
 })();

@@ -948,3 +948,17 @@ h1,h2,h3,strong,.button{font-weight:800}
 @media(max-width:700px){#work .solution-title{font-size:clamp(25px,6.3vw,32px);line-height:1.5}}
 @media(max-width:359px){#work .solution-title{font-size:24px}}
 .hero-message .hero-services li:last-child span{font-size:1em;white-space:nowrap}
+
+/* Label each answer consistently, including the multi-step answer. */
+.faq-answer{position:relative;padding:0 40px 26px 43px;font-size:16px;line-height:1.9;color:#111}
+.faq-answer::before{content:'A';position:absolute;left:0;top:0;color:#1976b8;font-family:Arial,sans-serif;font-size:20px;font-weight:700;line-height:1.8}
+.faq-answer>p{margin:0;padding:0;color:#111}
+.faq-answer .start-list{padding:0;margin:0}
+@media(max-width:700px){.faq-answer{padding:0 5px 22px 30px}.faq-answer::before{font-size:19px}}
+/* Lock the document on touch browsers; only the menu panel can scroll. */
+html.menu-scroll-locked{overflow:hidden;overscroll-behavior:none}
+body.menu-open{position:fixed;left:0;right:0;width:100%;overflow:hidden;overscroll-behavior:none}
+body.menu-open .site-header{position:fixed;inset:0 0 auto;width:100%}
+.mobile-menu-panel{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+
+body.menu-open{padding-top:var(--header-height)}
