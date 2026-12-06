@@ -1,0 +1,39 @@
+/* Workflow comparison: only the process diagram differs from the original LP. */
+#work .scope-linear{isolation:isolate;display:grid;grid-template-columns:64px minmax(0,1fr);column-gap:14px;row-gap:16px;align-items:center;max-width:500px;margin-inline:auto}
+.scope-linear svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.linear-role{width:64px;min-height:76px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:2px solid;border-radius:32px;font-weight:700;line-height:1.4;padding:10px 2px}
+.linear-role strong{font-size:16px}.linear-role span{font-size:11px;margin-top:5px}
+.linear-role-sales{grid-column:1;grid-row:1;border-color:#06c167;background:#effaf4;color:#007b40}
+.linear-role-office{grid-column:1;grid-row:3;border-color:#1976b8;background:#eaf4ff;color:#1268a7}
+.linear-sales{grid-column:2;grid-row:1;display:grid;grid-template-columns:1fr 1fr;gap:10px;list-style:none;margin:0;padding:0;position:relative}
+.linear-sales::before{content:'';position:absolute;inset:-7px;border:1px solid #a9e7c7;border-radius:20px;background:#effaf4;z-index:-1}
+.linear-sales li{position:relative;min-width:0;min-height:166px;background:#06c167;color:#fff;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:8px;padding:12px 8px 38px;border-radius:14px;text-align:center;line-height:1.5}
+.linear-order{font-size:12px;line-height:1;font-weight:700;opacity:.95}
+.linear-sales strong{font-size:18px;line-height:1.4;font-weight:800}
+.linear-sales small{position:absolute;bottom:10px;left:7px;right:7px;padding:3px 2px;background:#ffe24c;border-radius:5px;color:#111;font-size:12px;font-weight:800;white-space:nowrap}
+.linear-handoff{grid-column:2;grid-row:2;display:flex;align-items:center;flex-direction:column;gap:7px;position:relative;padding-top:3px}
+.linear-handoff::before{content:'';position:absolute;left:0;right:0;top:15px;border-top:1px dashed #7caccf;z-index:-1}
+.linear-handoff span{padding:1px 10px;background:white;color:#1268a7;font-size:13px;font-weight:800;line-height:1.6;text-align:center}
+.linear-handoff i{width:11px;height:11px;border-right:2px solid #1976b8;border-bottom:2px solid #1976b8;transform:rotate(45deg);margin-top:-3px}
+.linear-office{grid-column:2;grid-row:3;min-width:0}
+.linear-office>p{font-size:12px;line-height:1.6;margin:0 0 10px;color:#111;text-align:center}
+.linear-office>p strong{display:block;color:#1976b8;font-size:19px;font-weight:800}
+.linear-office ol{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.linear-office li{position:relative;display:flex;align-items:center;gap:12px;padding:15px 13px;min-height:64px;background:#eaf4ff;border:1px solid #bed8ec;border-radius:12px;color:#1976b8}
+.linear-office li+li::before{content:'';position:absolute;left:50%;top:-16px;width:9px;height:9px;border-right:2px solid #1976b8;border-bottom:2px solid #1976b8;transform:translateX(-50%) rotate(45deg)}
+.linear-office-order{font-size:13px;font-weight:800;flex:none}
+.linear-office strong{font-size:16px;line-height:1.5;color:#111;font-weight:800}
+@media(max-width:700px){
+ #work .scope-linear{max-width:440px;grid-template-columns:58px minmax(0,1fr);column-gap:12px;margin-top:28px}
+ .linear-role{width:58px;min-height:74px}.linear-role strong{font-size:15px}.linear-role span{font-size:10px}
+ .linear-sales li{min-height:156px;padding:11px 5px 37px;gap:7px}.linear-sales strong{font-size:17px}.linear-sales small{font-size:11px;left:5px;right:5px}
+ .linear-office li{gap:10px;padding:13px 11px}.linear-office strong{font-size:16px}
+}
+@media(max-width:359px){
+ #work .scope-linear{grid-template-columns:44px minmax(0,1fr);column-gap:10px;row-gap:14px}
+ .linear-role{width:44px;min-height:72px;padding-inline:1px;border-radius:24px}.linear-role strong{font-size:13px}.linear-role span{font-size:9px}
+ .linear-sales{gap:8px}.linear-sales li{min-height:150px}.linear-sales strong{font-size:15px}.linear-sales small{font-size:10px;left:3px;right:3px}
+ .linear-handoff span{font-size:11px;padding-inline:5px}
+ .linear-office li{gap:8px;padding:12px 8px}.linear-office svg{width:23px;height:23px}.linear-office strong{font-size:14px}.linear-office-order{font-size:12px}
+ .linear-office>p strong{font-size:17px}
+}
