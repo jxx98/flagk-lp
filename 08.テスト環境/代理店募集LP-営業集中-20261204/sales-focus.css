@@ -936,3 +936,15 @@ h1,h2,h3,strong,.button{font-weight:800}
 
 #product .awareness-source{display:block;margin-top:12px;font-size:11px;font-weight:600;line-height:1.6;color:#111}
 #product .awareness-source a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+
+/* A fine green edge keeps reversed display text clear over the food pattern. */
+.hero h1,.hero h1 span,.hero h1 b,.hero h1 em,
+.hero-message .hero-subtitle strong,.hero-message .hero-subtitle-detail,
+#product .why-kicker,#product .why-heading h2,
+#work .scope-sales strong,#work .scope-sales .scope-order,#work .scope-stage-1>small{
+ -webkit-text-stroke:.45px #008b49;paint-order:stroke fill;
+}
+#work .solution-title{font-size:clamp(32px,3vw,40px);line-height:1.5;margin-top:0}
+@media(max-width:700px){#work .solution-title{font-size:clamp(25px,6.3vw,32px);line-height:1.5}}
+@media(max-width:359px){#work .solution-title{font-size:24px}}
+.hero-message .hero-services li:last-child span{font-size:1em;white-space:nowrap}
