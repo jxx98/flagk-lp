@@ -175,6 +175,41 @@ body.direction-plain #hero .oi-desktop-application .old-hero-submit-dock{backgro
 </style><style id="flagk-yugothic-global">
 html,body,body *,body *::before,body *::after{font-family:"Yu Gothic","YuGothic","游ゴシック体","游ゴシック",sans-serif!important}
 input::placeholder,textarea::placeholder{font-family:"Yu Gothic","YuGothic","游ゴシック体","游ゴシック",sans-serif!important}
+</style><style id="partner-typography-alignment">
+/* Reference: latest recruitment test LP, 2026-12-06 flow comparison. */
+body{font-size:16px;line-height:1.9}
+body :where(section:not(#hero):not(#campaign-breakdown):not(#mobile-form)) p:where(:not([class*="title"]):not([class*="heading"]):not([class*="note"]):not([class*="eyebrow"]):not([class*="caption"]):not([class*="label"]):not([class*="who"]):not([class*="kpi"]):not([class*="num"]):not([class*="open-text"]):not([class*="phase"])),
+body .fl-sub,body .fl-step-desc,body .rs-desc,body .cmp-lead,body .cmp-note-text,body .uq-lead,body .uq-scope p,body .cs-card-desc,body .cs-cta-sub,body .sp-subtitle,body .sp-item-desc,body .ng-lead,body .ng-steps p,body .fc-sub,body .fc-card-desc{font-size:16px!important;line-height:1.9!important}
+body section h2:where(:not(#pc-form-title)){font-size:36px!important;line-height:1.55!important}
+body section h2>span:not([class*="-small"]):not([class*="-sm"]),body section h2>span>span{font-size:inherit!important;line-height:inherit!important}
+body section h3,body .fl-step-title,body .rs-heading,body .cs-card-title,body .sp-col-title,body .fc-card-title{font-size:20px!important;line-height:1.55!important}
+body .fq-title{font-size:34px!important;line-height:1.55!important}
+body .fq-a,body .fq-a p,body .fq-answer,body .fq-answer p,body .fq-item>div,body .fq-item>div p{font-size:16px!important;line-height:1.9!important}
+body .fq-item summary,body .fq-q{font-size:18px!important;line-height:1.65!important}
+body .rs-note-item,body .support-scope-note,body .ac-industry-note,body .ac-kpi-note,body .sp-note,body .ng-notice,body .ng-caption,body .oi-condition,body .oi-detail-note,body .old-hero-form-caption{font-size:12px!important;line-height:1.7!important}
+body .f-lbl,body .f-addr-lbl,body .name-change-field,body .consultation-option{font-size:14px!important;line-height:1.8!important}
+body .f-input,body .f-select,body .f-textarea,body form input:not([type="radio"]):not([type="checkbox"]):not([type="hidden"]),body form select,body form textarea{font-size:16px!important;line-height:1.5!important}
+#hero .oi-hero-support{font-size:16px;line-height:1.9}
+.oi-campaign-support{font-size:16px;line-height:1.9}.oi-details-body{font-size:16px;line-height:1.9}
+#hero .oi-zero>.oi-usual-price{display:flex;flex-direction:column;gap:4px;align-items:flex-start;align-self:center;font-size:30px;line-height:1.2;color:#fff;-webkit-text-stroke:0;text-shadow:none;font-weight:800;letter-spacing:0;margin-right:5px;transform:translateY(9px)}
+#hero .oi-usual-price>small{font-size:13px;line-height:1.5;font-weight:700}
+#hero .oi-usual-price>s{font-size:30px;line-height:1.2;text-decoration-thickness:2px}
+#hero .oi-usual-price>s>small{font-size:15px;margin-left:2px}
+#hero .oi-zero>.oi-usual-arrow{font-size:31px;align-self:center;color:#fff;line-height:1;-webkit-text-stroke:0;text-shadow:none;font-weight:500;transform:translateY(21px);margin:0 9px 0 0}
+#hero .oi-zero>strong{position:relative}
+#hero .oi-zero>strong::before{content:'今だけ';position:absolute;top:0;left:50%;transform:translateX(-50%);font-size:15px;line-height:1.5;letter-spacing:.08em;white-space:nowrap;color:#fff;-webkit-text-stroke:0;text-shadow:none}
+@media(max-width:899px){
+body :where(section:not(#hero):not(#campaign-breakdown):not(#mobile-form)) p:where(:not([class*="title"]):not([class*="heading"]):not([class*="note"]):not([class*="eyebrow"]):not([class*="caption"]):not([class*="label"]):not([class*="who"]):not([class*="kpi"]):not([class*="num"]):not([class*="open-text"]):not([class*="phase"])),
+body .fl-sub,body .fl-step-desc,body .rs-desc,body .cmp-lead,body .cmp-note-text,body .uq-lead,body .uq-scope p,body .cs-card-desc,body .cs-cta-sub,body .sp-subtitle,body .sp-item-desc,body .ng-lead,body .ng-steps p,body .fc-sub,body .fc-card-desc{font-size:14px!important;line-height:1.9!important}
+body section h2:where(:not(#pc-form-title)){font-size:27px!important;line-height:1.5!important}
+body section h3,body .fl-step-title,body .rs-heading,body .cs-card-title,body .sp-col-title,body .fc-card-title{font-size:18px!important;line-height:1.6!important}
+body .fq-title{font-size:28px!important;line-height:1.65!important}
+body .fq-a,body .fq-a p,body .fq-answer,body .fq-answer p,body .fq-item>div,body .fq-item>div p{font-size:16px!important;line-height:1.9!important}
+body .fq-item summary,body .fq-q{font-size:16px!important;line-height:1.65!important}
+#hero .oi-hero-support{font-size:14px;line-height:1.9}.oi-campaign-support{font-size:14px;line-height:1.9}.oi-details-body{font-size:14px;line-height:1.9}
+#hero .oi-zero>.oi-usual-price{font-size:26px;margin-right:0;transform:translateY(7px)}#hero .oi-usual-price>s{font-size:26px}#hero .oi-usual-price>small{font-size:11px}#hero .oi-usual-price>s>small{font-size:12px}#hero .oi-zero>.oi-usual-arrow{font-size:24px;margin-right:2px;transform:translateY(17px)}#hero .oi-zero>strong::before{font-size:13px;top:0}
+}
+@media(max-width:350px){#hero .oi-zero>.oi-usual-price,#hero .oi-usual-price>s{font-size:23px}#hero .oi-zero>.oi-usual-arrow{font-size:21px;margin-right:0}#hero .oi-zero{gap:3px}}
 </style></head>
 <body id="page-top" class="has-consultation-fixed-header campaign-hero-visible preserve-service-header campaign-comparison compare-page direction-plain pc-form-in-view">
 <a class="skip-link" href="#main-content">本文へ移動する</a>
@@ -219,8 +254,8 @@ input::placeholder,textarea::placeholder{font-family:"Yu Gothic","YuGothic","游
  <div class="oi-hero-layout"><div class="oi-hero-inner">
   <img class="oi-uber-logo" src="images/ubereats-support/lp-32.svg" width="1388" height="499" alt="Uber Eats">
 <p class="oi-service">一次代理店 FlagK の無料サポート</p>
-  <h1 id="oi-hero-title">Uber Eatsの<br class="oi-mobile-br">出店申込・店舗登録</h1>
-  <div class="oi-zero-block"><p class="oi-zero-lead">出店準備の<br class="oi-mobile-br"><strong>3つの費用が</strong></p><p class="oi-zero"><strong>0</strong><span>円</span></p></div>
+  <h1 id="oi-hero-title">Uber Eatsの<br class="oi-mobile-br">出店申込・店舗登録サポート</h1>
+  <div class="oi-zero-block"><p class="oi-zero-lead">出店準備の費用が</p><p class="oi-zero" aria-label="通常最大51,000円から今だけ0円"><span class="oi-usual-price"><small>通常最大</small><s>51,000<small>円</small></s></span><span class="oi-usual-arrow" aria-hidden="true">→</span><strong>0</strong><span>円</span></p></div>
   <div class="oi-free-grid" aria-label="無料になる3つの費用"><div><div class="oi-free-bow" aria-hidden="true"><i></i><i></i><b></b></div><p>初期導入費</p><strong>無料</strong></div><div><div class="oi-free-bow" aria-hidden="true"><i></i><i></i><b></b></div><p>タブレット</p><strong>無料</strong></div><div><div class="oi-free-bow" aria-hidden="true"><i></i><i></i><b></b></div><p>料理撮影</p><strong>無料</strong></div></div>
   <p class="oi-hero-support">出店条件の確認から、申込・店舗登録まで。<br>FlagKが無料でサポートします。</p>
   <a class="oi-cta" href="#mobile-form" data-new-store-entry="true">Uber Eatsの出店を申し込む</a>
