@@ -469,7 +469,7 @@ body .certificate-label,body .oi-free-grid p,body .oi-benefit-components>li>span
 #hero .oi-zero>.oi-price-transition{transform:none;margin:0 3px;flex-shrink:0}
 #hero .oi-zero>span:last-child{align-self:flex-end;margin-bottom:28px}
 #hero .old-hero-form-caption{text-align:center!important;width:100%}
-@media(max-width:899px){body:not(.hero-passed) .mb-bar{display:none!important}}
+@media(max-width:899px){body:not(.campaign-passed) .mb-bar{display:none!important}}
 #hero .oi-zero>strong{color:#ffe24c;filter:drop-shadow(0 2px 3px #b58a2026)}
 @supports (-webkit-background-clip:text){
  #hero .oi-zero>strong{background:linear-gradient(115deg,#ffe24c 0%,#ffe24c 37%,#fffbd8 45%,#fff 48%,#ffe994 51%,#ffe24c 60%,#ffe24c 100%);background-size:240% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:hero-zero-shine 5s ease-in-out infinite}
@@ -491,6 +491,47 @@ body .certificate-label,body .oi-free-grid p,body .oi-benefit-components>li>span
  #hero .oi-zero>strong{font-size:140px}
  #hero .oi-zero>span:last-child{font-size:34px;margin-bottom:17px}
 }
+</style><style id="refined-flow-design">
+body #flow.fl{background:linear-gradient(180deg,#fff 0%,#fffcf3 100%);padding:60px 28px;border-bottom:1px solid #e9dfc6}
+body #flow .fl-eyebrow{color:#9c272a;font-size:15px;line-height:1.5;letter-spacing:.04em;margin-bottom:16px}
+#flow .fl-eyebrow-inner{padding:8px 20px;border:1px solid #d3b56a;border-radius:3px;background:#fffbec}
+#flow .fl-eyebrow-inner::before,#flow .fl-eyebrow-inner::after{display:none}
+body #flow h2.fl-title{font-size:36px!important;line-height:1.4!important;color:#9c272a;letter-spacing:.02em;max-width:1000px;margin:0 auto 16px}
+#flow .fl-title-bar{width:64px;height:2px;background:linear-gradient(90deg,#b98c35,#efdb99,#b98c35);margin-bottom:18px}
+body #flow .fl-sub{font-size:16px!important;line-height:1.65!important;text-align:center;color:#514b41;max-width:640px;margin:0 auto 30px}
+#flow .fl-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;max-width:1120px;margin:0 auto}
+#flow .fl-arrow{display:none}
+#flow .fl-step{min-width:0;display:flex;flex-direction:column;align-items:center;gap:0;background:linear-gradient(135deg,#fffef9,#fffaf0);border:1px solid #c9a554;border-radius:4px;padding:20px 18px 24px;box-shadow:0 6px 16px #6c51200a;text-align:center;position:relative}
+#flow .fl-step::before{content:'';position:absolute;inset:5px;border:1px solid #ddc78b;pointer-events:none;border-radius:1px}
+#flow .fl-step-number{align-self:flex-start;display:flex;align-items:baseline;gap:5px;font-size:11px;letter-spacing:.07em;color:#946d28;font-weight:700;line-height:1.3;margin-bottom:16px;position:relative}
+#flow .fl-step-number strong{font-size:25px;letter-spacing:0;color:#9c272a}
+#flow .fl-icon-wrap{width:64px;height:64px;margin:0 auto 16px;grid-column:auto;grid-row:auto}
+#flow .fl-icon-wrap img{width:64px!important;height:64px!important}
+body #flow .fl-step-title{font-size:20px!important;line-height:1.4!important;letter-spacing:0;color:#8e2828;margin:0 0 12px;font-weight:700!important;grid-column:auto}
+#flow .fl-step-sep{display:none}
+body #flow .fl-step-desc{font-size:16px!important;line-height:1.65!important;color:#443f36;text-align:left;grid-column:auto;margin:0;width:100%;font-weight:600!important}
+#flow .fl-step-desc br{display:none}
+#flow .fl-cta{background:#ffe24c;color:#173b29;border:1px solid #efd03b;box-shadow:none;border-radius:7px;font-size:17px;line-height:1.5;min-height:58px;margin-top:30px}
+#flow .fl-cta:hover{background:#ffea75}
+@media(min-width:900px) and (max-width:1100px){#flow .fl-steps{gap:12px}#flow .fl-step{padding:18px 14px 22px}body #flow .fl-step-title{font-size:18px!important}}
+@media(max-width:899px){
+ body #flow.fl{padding:38px 18px 34px}
+ body #flow h2.fl-title{font-size:30px!important;line-height:1.4!important}
+ #flow .fl-title-sp{display:inline}#flow .fl-title-pc{display:none}
+ body #flow .fl-eyebrow{font-size:12px;letter-spacing:0;margin-bottom:16px}
+ #flow .fl-eyebrow-inner{padding:7px 12px}
+ body #flow .fl-sub{font-size:15px!important;max-width:360px;margin-bottom:24px}
+ #flow .fl-steps{grid-template-columns:minmax(0,1fr);gap:16px;max-width:540px}
+ #flow .fl-step{display:grid;grid-template-columns:48px minmax(0,1fr);gap:5px 14px;text-align:left;padding:17px 18px 19px;align-items:start}
+ #flow .fl-step-number{grid-column:1/-1;grid-row:1;margin:0 0 7px;align-self:start}
+ #flow .fl-step-number strong{font-size:22px}
+ #flow .fl-icon-wrap{grid-column:1;grid-row:2/4;align-self:center;width:48px;height:48px;margin:0}
+ #flow .fl-icon-wrap img{width:48px!important;height:48px!important}
+ body #flow .fl-step-title{grid-column:2;grid-row:2;font-size:20px!important;line-height:1.4!important;margin:0}
+ body #flow .fl-step-desc{grid-column:2;grid-row:3;font-size:15px!important;line-height:1.6!important}
+ #flow .fl-cta{font-size:16px;margin-top:24px}
+}
+@media(max-width:359px){body #flow h2.fl-title{font-size:27px!important}#flow .fl-step{gap:5px 11px;padding:16px 15px 18px}body #flow .fl-step-title{font-size:18px!important}}
 </style></head>
 <body id="page-top" class="has-consultation-fixed-header campaign-hero-visible preserve-service-header campaign-comparison compare-page direction-plain pc-form-in-view">
 <a class="skip-link" href="#main-content">本文へ移動する</a>
@@ -740,7 +781,7 @@ body .certificate-label,body .oi-free-grid p,body .oi-benefit-components>li>span
 
   <div class="fl-steps">
 
-    <div class="fl-step">
+    <div class="fl-step"><span class="fl-step-number">STEP <strong>01</strong></span>
       <div class="fl-icon-wrap">
         <img src="images/ubereats-support/lp-14.webp" srcset="images/ubereats-support/lp-14-128.webp 128w, images/ubereats-support/lp-14.webp 160w" sizes="(max-width:768px) 64px, 80px" alt="フォーム入力" style="width:80px;height:80px;object-fit:contain;display:block" loading="lazy" decoding="async" width="160" height="160">
       </div>
@@ -751,7 +792,7 @@ body .certificate-label,body .oi-free-grid p,body .oi-benefit-components>li>span
 
     <div class="fl-arrow">›</div>
 
-    <div class="fl-step">
+    <div class="fl-step"><span class="fl-step-number">STEP <strong>02</strong></span>
       <div class="fl-icon-wrap">
         <img src="images/ubereats-support/lp-12.webp" srcset="images/ubereats-support/lp-12-128.webp 128w, images/ubereats-support/lp-12.webp 200w" sizes="(max-width:768px) 64px, 100px" alt="担当者よりご連絡" style="width:100px;height:100px;object-fit:contain;display:block" loading="lazy" decoding="async" width="200" height="200">
       </div>
@@ -762,7 +803,7 @@ body .certificate-label,body .oi-free-grid p,body .oi-benefit-components>li>span
 
     <div class="fl-arrow">›</div>
 
-    <div class="fl-step">
+    <div class="fl-step"><span class="fl-step-number">STEP <strong>03</strong></span>
       <div class="fl-icon-wrap">
         <img src="images/ubereats-support/lp-13.webp" srcset="images/ubereats-support/lp-13-128.webp 128w, images/ubereats-support/lp-13.webp 160w" sizes="(max-width:768px) 64px, 80px" alt="出店申請手続き" style="width:80px;height:80px;object-fit:contain;display:block" loading="lazy" decoding="async" width="160" height="160">
       </div>
@@ -773,7 +814,7 @@ body .certificate-label,body .oi-free-grid p,body .oi-benefit-components>li>span
 
     <div class="fl-arrow">›</div>
 
-    <div class="fl-step">
+    <div class="fl-step"><span class="fl-step-number">STEP <strong>04</strong></span>
       <div class="fl-icon-wrap">
         <img src="images/ubereats-support/lp-05.webp" srcset="images/ubereats-support/lp-05-128.webp 128w, images/ubereats-support/lp-05.webp 220w" sizes="(max-width:768px) 64px, 110px" alt="販売開始" style="width:110px;height:110px;object-fit:contain;display:block" loading="lazy" decoding="async" width="220" height="220">
       </div>
@@ -1622,8 +1663,8 @@ body .certificate-label,body .oi-free-grid p,body .oi-benefit-components>li>span
  new MutationObserver(records=>{for(const record of records){if(record.type==='characterData')cleanText(record.target);else record.addedNodes.forEach(cleanTree);}}).observe(document.body,{childList:true,subtree:true,characterData:true});
 })();
 </script><script id="mobile-actions-after-hero">
-(()=>{const hero=document.getElementById('hero');if(!hero)return;let pending=false;
-const update=()=>{const header=document.querySelector('.hd');document.body.classList.toggle('hero-passed',hero.getBoundingClientRect().bottom<=(header?header.getBoundingClientRect().bottom:0));pending=false};
+(()=>{const campaign=document.getElementById('campaign-breakdown');if(!campaign)return;let pending=false;
+const update=()=>{const header=document.querySelector('.hd');document.body.classList.toggle('campaign-passed',campaign.getBoundingClientRect().bottom<=(header?header.getBoundingClientRect().bottom:0));pending=false};
 const schedule=()=>{if(!pending){pending=true;requestAnimationFrame(update)}};
 addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);addEventListener('pageshow',schedule);update();})();
 </script></body>
