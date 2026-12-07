@@ -286,6 +286,7 @@ body h1,body h2,body h3,body strong,body b,body button,body .oi-cta,body .hd-mob
 @media(max-width:899px){#campaign-breakdown .oi-ribbon-heading{width:min(100%,420px)}#campaign-breakdown .oi-more{margin-top:12px}#hero .oi-confetti i{--s:8px!important}#hero .oi-confetti .oi-gold-strip{height:14px;width:4px}}
 </style><style id="compact-white-campaign">
 #hero h1{line-height:1.4}
+#hero .oi-zero-lead,#hero .oi-zero,#hero .oi-zero>strong,#hero .oi-zero>span{color:#fff}
 #hero .oi-hero-support{line-height:1.65}
 #campaign-breakdown.oi-campaign{position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(255,255,255,.82),rgba(255,255,255,.97) 28%,rgba(255,255,255,.97) 72%,rgba(255,255,255,.82)),url('images/ubereats-support/lp-24.webp') center/cover no-repeat #fff;color:#9f2029}
 #campaign-breakdown .oi-campaign-inner{position:relative;z-index:1}
@@ -306,6 +307,19 @@ body h1,body h2,body h3,body strong,body b,body button,body .oi-cta,body .hd-mob
 #campaign-breakdown .oi-campaign-confetti .gold{background:linear-gradient(130deg,#fff0a4,#d7b04b 40%,#a97822 65%,#fce594);box-shadow:1px 1px 0 #a87e29}
 #campaign-breakdown .oi-campaign-confetti .red{background:linear-gradient(130deg,#de6a66,#af202a);box-shadow:1px 1px 0 #87232a}
 @media(max-width:899px){#campaign-breakdown.oi-campaign{background:linear-gradient(90deg,rgba(255,255,255,.86),rgba(255,255,255,.97) 24%,rgba(255,255,255,.97) 76%,rgba(255,255,255,.9)),url('images/ubereats-support/lp-24.webp') left center/auto 100% no-repeat #fff}#campaign-breakdown .oi-campaign-support{margin-top:20px;margin-bottom:16px}#campaign-breakdown .oi-campaign-total>strong::before{font-size:16px;left:-5px;top:-6px}#campaign-breakdown .oi-campaign-total>strong::after{font-size:12px;bottom:-6px}}
+</style><style id="compact-address-fields">
+body .f-address-group{min-width:0;width:100%;margin:0 0 16px;padding:0;border:0;display:block}
+body .f-address-group>legend.f-lbl{width:100%;padding:0;margin:0 0 8px;display:flex;align-items:center;gap:7px}
+body .f-address-group>legend .f-lbl-icon{width:24px;height:24px;flex-shrink:0}
+body .f-address-group>legend .f-lbl-icon svg{width:16px;height:16px}
+body .f-address-group .f-address-top{display:grid;grid-template-columns:96px minmax(0,1fr) minmax(0,1.25fr);gap:8px;align-items:end}
+body .f-address-group .f-address-top>div{min-width:0}
+body .f-address-group .f-address-label{display:block;margin:0 0 4px;font-size:12px!important;line-height:1.4!important;font-weight:500;color:#58645c;white-space:nowrap}
+body .f-address-group input.f-input{display:block;box-sizing:border-box;width:100%;min-width:0;height:40px;min-height:40px;margin:0;padding:6px 8px;border-radius:7px;font-size:16px!important;line-height:1.5!important}
+body .f-address-group input.f-input-auto{background:#f2f4f2}
+body .f-address-group .f-address-street{display:grid;grid-template-columns:74px minmax(0,1fr);align-items:center;gap:8px;margin-top:8px}
+body .f-address-group .f-address-street>.f-address-label{margin:0;font-size:12px!important}
+@media(max-width:359px){body .f-address-group .f-address-top{grid-template-columns:86px minmax(0,1fr) minmax(0,1.2fr);gap:6px}body .f-address-group input.f-input{padding-left:6px;padding-right:6px}body .f-address-group .f-address-label{font-size:11px!important}body .f-address-group .f-address-street{grid-template-columns:68px minmax(0,1fr);gap:6px}}
 </style></head>
 <body id="page-top" class="has-consultation-fixed-header campaign-hero-visible preserve-service-header campaign-comparison compare-page direction-plain pc-form-in-view">
 <a class="skip-link" href="#main-content">本文へ移動する</a>
@@ -391,35 +405,14 @@ body h1,body h2,body h3,body strong,body b,body button,body .oi-cta,body .hd-mob
           <input class="f-input" type="text" id="h-contact_name" name="contact_name" placeholder="例）山田 太郎" autocomplete="name" required>
         </div>
 
-        <!-- 郵便番号 -->
-        <div class="f-row">
-          <label class="f-lbl" for="h-zip">
-            <span class="f-lbl-icon"><svg viewbox="0 0 24 24" fill="none" stroke="#06C167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>
-            郵便番号<span class="f-req">必須</span>
-          </label>
-          <input class="f-input" type="text" id="h-zip" name="zip" placeholder="例）160-0000" autocomplete="postal-code" inputmode="numeric" maxlength="8" required>
-          <div class="f-addr-row">
-            <div class="f-addr-col">
-              <label class="f-addr-lbl" for="h-pref">都道府県</label>
-              <input class="f-input f-input-auto" type="text" id="h-pref" name="pref" placeholder="都道府県" autocomplete="address-level1" readonly tabindex="-1">
-            </div>
-            <div class="f-addr-col">
-              <label class="f-addr-lbl" for="h-city">市区町村</label>
-              <input class="f-input f-input-auto" type="text" id="h-city" name="city" placeholder="市区町村" autocomplete="address-level2" readonly tabindex="-1">
-            </div>
-          </div>
-        </div>
-
-        <!-- 丁目・番地 -->
-        <div class="f-row">
-          <label class="f-lbl" for="h-address2">
-            <span class="f-lbl-icon"><svg viewbox="0 0 24 24" fill="none" stroke="#06C167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg></span>
-            丁目・番地<span class="f-req">必須</span>
-          </label>
-          <input class="f-input" type="text" id="h-address2" name="address2" placeholder="例）1-2-3" autocomplete="address-line1" required>
-        </div>
-
-        <!-- 電話番号 -->
+        <!-- 住所 -->
+<fieldset class="f-row f-address-group"><legend class="f-lbl"><span class="f-lbl-icon"><svg viewbox="0 0 24 24" fill="none" stroke="#06C167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>店舗住所<span class="f-req">必須</span></legend>
+ <div class="f-address-top"><div class="f-address-postal"><label class="f-address-label" for="h-zip">郵便番号</label><input class="f-input" type="text" id="h-zip" name="zip" placeholder="160-0000" autocomplete="postal-code" inputmode="numeric" maxlength="8" required></div>
+ <div><label class="f-address-label" for="h-pref">都道府県</label><input class="f-input f-input-auto" type="text" id="h-pref" name="pref" placeholder="都道府県" autocomplete="address-level1" readonly tabindex="-1"></div>
+ <div><label class="f-address-label" for="h-city">市区町村</label><input class="f-input f-input-auto" type="text" id="h-city" name="city" placeholder="市区町村" autocomplete="address-level2" readonly tabindex="-1"></div></div>
+ <div class="f-address-street"><label class="f-address-label" for="h-address2">丁目・番地</label><input class="f-input" type="text" id="h-address2" name="address2" placeholder="例）1-2-3" autocomplete="address-line1" required></div>
+</fieldset>
+<!-- 電話番号 -->
         <div class="f-row">
           <label class="f-lbl" for="h-tel">
             <span class="f-lbl-icon"><svg viewbox="0 0 24 24" fill="none" stroke="#06C167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"></path></svg></span>
@@ -464,7 +457,7 @@ body h1,body h2,body h3,body strong,body b,body button,body .oi-cta,body .hd-mob
  <div class="oi-campaign-confetti" aria-hidden="true"><i class="gold" style="left:2%;top:8%;transform:rotate(20deg);width:9px;height:9px"></i><i class="red" style="left:96%;top:13%;transform:rotate(-25deg);width:8px;height:8px"></i><i class="red" style="left:3%;top:30%;transform:rotate(35deg);width:8px;height:8px"></i><i class="gold" style="left:96%;top:36%;transform:rotate(18deg);width:9px;height:9px"></i><i class="gold" style="left:2%;top:61%;transform:rotate(-20deg);width:10px;height:10px"></i><i class="red" style="left:97%;top:68%;transform:rotate(25deg);width:8px;height:8px"></i><i class="red" style="left:3%;top:88%;transform:rotate(30deg);width:8px;height:8px"></i><i class="gold" style="left:95%;top:92%;transform:rotate(-25deg);width:9px;height:9px"></i></div><div class="oi-campaign-inner">
   <div class="oi-ribbon-heading" aria-label="Uber Eats 出店スタート特典"><svg class="oi-arch-ribbon" viewBox="0 0 720 160" role="img" aria-labelledby="oi-arch-title" xmlns="http://www.w3.org/2000/svg"><title id="oi-arch-title">Uber Eats 出店スタート特典</title><defs><linearGradient id="oi-arch-gold" x1="0" x2="1"><stop offset="0" stop-color="#c19a43"/><stop offset=".48" stop-color="#ffefad"/><stop offset="1" stop-color="#cba34b"/></lineargradient><linearGradient id="oi-tail-gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8c874"/><stop offset="1" stop-color="#b78a32"/></lineargradient><path id="oi-arch-text" d="M100 91 Q360 41 620 91"/></defs><path d="M89 59 10 60 37 103 15 145 125 126 125 90Z" fill="url(#oi-tail-gold)"/><path d="M631 59 710 60 683 103 705 145 595 126 595 90Z" fill="url(#oi-tail-gold)"/><path d="M88 117 125 126 125 89Z M632 117 595 126 595 89Z" fill="#91631e"/><path d="M88 36 Q360 -10 632 36 L632 117 Q360 71 88 117Z" fill="url(#oi-arch-gold)"/><path d="M90 39 Q360 -6 630 39" fill="none" stroke="#ffe8a3" stroke-width="2" opacity=".7"/><text fill="#8f1e27" font-size="27" font-weight="700" letter-spacing="1" text-anchor="middle"><textPath href="#oi-arch-text" startOffset="50%">Uber Eats 出店スタート特典</textpath></text></svg></div>
   <p class="oi-more">さらに出店後の集客にも</p>
-  <h2 id="breakdown-title">うれしい特典を<br class="oi-mobile-br">プレゼント。</h2>
+  <h2 id="breakdown-title">うれしい特典を<br class="oi-mobile-br">プレゼント</h2>
   <p class="oi-campaign-total"><span>クーポン・広告 合計</span><strong>20,000<small>円分</small></strong></p>
   <div class="oi-gifts">
    <article class="oi-gift"><div class="oi-gift-bow" aria-hidden="true"><i></i><i></i><b></b></div><div class="oi-gift-lid" aria-hidden="true"></div><p class="oi-gift-label">クーポン</p><p class="oi-gift-value"><strong>10,000</strong><span>円分</span></p></article>
@@ -521,35 +514,14 @@ body h1,body h2,body h3,body strong,body b,body button,body .oi-cta,body .hd-mob
         <input class="f-input" type="text" id="m-contact_name" name="contact_name" placeholder="例）山田 太郎" autocomplete="name" required>
       </div>
 
-      <!-- 郵便番号 -->
-      <div class="f-row">
-        <label class="f-lbl" for="m-zip">
-          <span class="f-lbl-icon"><svg viewbox="0 0 24 24" fill="none" stroke="#06C167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>
-          郵便番号<span class="f-req">必須</span>
-        </label>
-        <input class="f-input" type="text" id="m-zip" name="zip" placeholder="例）160-0000" autocomplete="postal-code" inputmode="numeric" maxlength="8" required>
-        <div class="f-addr-row">
-          <div class="f-addr-col">
-            <label class="f-addr-lbl" for="m-pref">都道府県</label>
-            <input class="f-input f-input-auto" type="text" id="m-pref" name="pref" placeholder="都道府県" autocomplete="address-level1" readonly tabindex="-1">
-          </div>
-          <div class="f-addr-col">
-            <label class="f-addr-lbl" for="m-city">市区町村</label>
-            <input class="f-input f-input-auto" type="text" id="m-city" name="city" placeholder="市区町村" autocomplete="address-level2" readonly tabindex="-1">
-          </div>
-        </div>
-      </div>
-
-      <!-- 丁目・番地 -->
-      <div class="f-row">
-        <label class="f-lbl" for="m-address2">
-          <span class="f-lbl-icon"><svg viewbox="0 0 24 24" fill="none" stroke="#06C167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg></span>
-          丁目・番地<span class="f-req">必須</span>
-        </label>
-        <input class="f-input" type="text" id="m-address2" name="address2" placeholder="例）1-2-3" autocomplete="address-line1" required>
-      </div>
-
-      <!-- 電話番号 -->
+      <!-- 住所 -->
+<fieldset class="f-row f-address-group"><legend class="f-lbl"><span class="f-lbl-icon"><svg viewbox="0 0 24 24" fill="none" stroke="#06C167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>店舗住所<span class="f-req">必須</span></legend>
+ <div class="f-address-top"><div class="f-address-postal"><label class="f-address-label" for="m-zip">郵便番号</label><input class="f-input" type="text" id="m-zip" name="zip" placeholder="160-0000" autocomplete="postal-code" inputmode="numeric" maxlength="8" required></div>
+ <div><label class="f-address-label" for="m-pref">都道府県</label><input class="f-input f-input-auto" type="text" id="m-pref" name="pref" placeholder="都道府県" autocomplete="address-level1" readonly tabindex="-1"></div>
+ <div><label class="f-address-label" for="m-city">市区町村</label><input class="f-input f-input-auto" type="text" id="m-city" name="city" placeholder="市区町村" autocomplete="address-level2" readonly tabindex="-1"></div></div>
+ <div class="f-address-street"><label class="f-address-label" for="m-address2">丁目・番地</label><input class="f-input" type="text" id="m-address2" name="address2" placeholder="例）1-2-3" autocomplete="address-line1" required></div>
+</fieldset>
+<!-- 電話番号 -->
       <div class="f-row">
         <label class="f-lbl" for="m-tel">
           <span class="f-lbl-icon"><svg viewbox="0 0 24 24" fill="none" stroke="#06C167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"></path></svg></span>
