@@ -1,0 +1,118 @@
+/* Same offer and comparison, three distinct typographic treatments. */
+.compare-page .campaign-offer{border-radius:0;box-shadow:none;background:#fff;color:#20392b;overflow:visible}
+.compare-page .deal-ribbon{background:none;color:inherit;padding:16px 25px 11px;border-bottom:1px solid #d9e1d9;font-size:12px;letter-spacing:.02em}
+.compare-page .deal-ribbon span:last-child{background:none;padding:0;color:inherit;font-size:12px;border-radius:0;font-weight:500;white-space:nowrap}
+.compare-page .offer-heading{padding:22px 25px 18px;text-align:left}
+.compare-page .offer-heading .offer-eyebrow{margin-bottom:6px;color:#647168;font-weight:500;font-size:12px}
+.compare-page .offer-heading h2{justify-content:flex-start;font-size:26px;gap:16px;font-weight:700}
+.compare-page .offer-heading h2>strong{font-size:66px;letter-spacing:-.035em;font-weight:700;text-shadow:none}
+.compare-page .offer-heading h2 small{font-size:26px}
+.compare-page .offer-heading .offer-value{font-size:12px;line-height:1.7;margin-top:9px;color:#536158}
+.compare-page .offer-value b{font-size:17px;color:inherit;font-weight:700}
+.compare-page .price-comparison{width:calc(100% - 50px);margin:0 25px 22px;font-size:13px}
+.compare-page .price-comparison th,.compare-page .price-comparison td{padding:12px 9px;border-bottom:1px solid #d8dfd8}
+.compare-page .price-comparison thead th{font-size:11px;padding-block:8px;color:#5e6d61;font-weight:500}
+.compare-page .price-comparison th:first-child{width:43%}
+.compare-page .price-comparison th:nth-child(2),.compare-page .price-comparison td:nth-child(2){width:28%;padding-right:15px;color:#7b827d}
+.compare-page .price-comparison th:nth-child(3),.compare-page .price-comparison td:nth-child(3){width:29%;background:#f0f6f1}
+.compare-page .price-comparison td strong{font-size:20px;font-weight:700;color:#08633d}
+.compare-page .price-comparison s{text-decoration-thickness:1px;text-decoration-color:currentColor}
+.compare-page .price-comparison tfoot th,.compare-page .price-comparison tfoot td{background:none;border-top:2px solid #233c2b;border-bottom:0;padding-block:14px;color:#233c2b}
+.compare-page .price-comparison tfoot td:last-child{background:#f0f6f1}
+.compare-page .price-comparison tfoot strong{font-size:38px;line-height:1;color:#08633d}
+.compare-page .price-comparison tfoot small{font-size:18px}
+.compare-page .perk-ticket{padding:18px 25px;background:#f3f5f0;border:0;text-align:left}
+.compare-page .perk-ticket:before,.compare-page .perk-ticket:after{display:none}
+.compare-page .perk-ticket-label{font-size:11px;font-weight:500;color:#5c695d;margin-bottom:9px}
+.compare-page .perk-pair{grid-template-columns:1fr 1fr;gap:20px}
+.compare-page .perk-plus{display:none}
+.compare-page .perk-pair>div{padding:0;background:none;border:0;border-radius:0;text-align:left}
+.compare-page .perk-pair>div+span+div{border-left:1px solid #cad4c8;padding-left:20px}
+.compare-page .perk-pair>div>span{font-size:12px;font-weight:500;color:#374d3b;margin-bottom:5px}
+.compare-page .perk-pair strong{font-size:30px;letter-spacing:-.025em;font-weight:700;color:#203d2b}
+.compare-page .perk-pair small{font-size:12px;font-weight:500}
+.compare-page .perk-ticket-total{font-size:11px;font-weight:400;margin-top:11px;color:#526253}
+.compare-page .perk-ticket-total strong{font-size:13px;font-weight:700}
+.compare-page .deal-action p{font-weight:500}
+.compare-page .deal-details{margin:0 25px}
+.compare-page .deal-details summary{text-align:left;font-size:11px;padding-block:12px}
+.compare-page .deal-footnote{text-align:left;padding:12px 25px 18px;font-size:10px}
+.compare-page .campaign-support-note{text-align:left;font-weight:500}
+.compare-page .campaign-apply{border-radius:2px;box-shadow:none}
+/* A: a restrained, legible fee schedule. */
+.direction-plain .campaign-offer{border-top:4px solid #08633d}
+.direction-plain .deal-ribbon span:first-child{font-weight:700}
+/* B: direct lettering and white rules on the food photograph. */
+.direction-brand .campaign-offer{background:#083623eb;color:#fff;border-top:1px solid #8ca998;border-bottom:1px solid #8ca998}
+.direction-brand .deal-ribbon{padding:14px 0;border-color:#64836e}
+.direction-brand .deal-ribbon span:first-child{font-weight:500;letter-spacing:.08em}
+.direction-brand .offer-heading{padding:22px 0 24px}
+.direction-brand .offer-heading .offer-eyebrow{color:#b9d3bf}
+.direction-brand .offer-heading h2{color:#fff;font-size:30px;justify-content:space-between;gap:8px}
+.direction-brand .offer-heading h2>strong{color:#c9f0c9;font-size:85px;font-weight:500}
+.direction-brand .offer-heading .offer-value{color:#d7e6d8;border-left:2px solid #c9f0c9;padding-left:12px}
+.direction-brand .offer-value b{color:#fff}
+.direction-brand .price-comparison{width:100%;margin:0 0 24px}
+.direction-brand .price-comparison th,.direction-brand .price-comparison td{border-color:#64836e}
+.direction-brand .price-comparison th:first-child{padding-left:0}
+.direction-brand .price-comparison thead th{color:#c7dcca}
+.direction-brand .price-comparison th:nth-child(2),.direction-brand .price-comparison td:nth-child(2){color:#c0d1c3}
+.direction-brand .price-comparison th:nth-child(3),.direction-brand .price-comparison td:nth-child(3){background:#d6edd6;color:#133e28}
+.direction-brand .price-comparison td strong{color:#104d2f}
+.direction-brand .price-comparison tfoot th,.direction-brand .price-comparison tfoot td{border-top-color:#e1ede2;color:#fff}
+.direction-brand .price-comparison tfoot td:last-child{background:#d6edd6}
+.direction-brand .perk-ticket{background:none;padding:0 0 18px}
+.direction-brand .perk-ticket-label,.direction-brand .perk-ticket-total{color:#c0d1c3}
+.direction-brand .perk-pair>div>span{color:#e1ece1}
+.direction-brand .perk-pair strong{color:#fff;font-size:34px}
+.direction-brand .perk-pair>div+span+div{border-color:#64836e}
+.direction-brand .deal-details{margin:0;border-color:#64836e}
+.direction-brand .deal-details summary,.direction-brand .deal-details-inner p,.direction-brand .deal-footnote{color:#c0d1c3}
+.direction-brand .deal-footnote{padding-inline:0}
+.direction-brand .deal-action{padding-inline:0}
+.direction-brand .deal-action p{color:#d7e6d8}
+/* C: a small-store campaign notice, using type and ink rather than badges. */
+.direction-poster .campaign-offer{background:#faf4e8;border-top:6px solid #a63822;color:#26261f}
+.direction-poster .deal-ribbon{border-color:#bcb6a8;color:#8d2c1d;font-weight:700}
+.direction-poster .offer-heading{padding-top:24px;padding-bottom:20px}
+.direction-poster .offer-heading .offer-eyebrow{color:#5d5b52}
+.direction-poster .offer-heading h2{font-family:'Hiragino Mincho ProN','Yu Mincho',serif;font-size:28px;color:#24251e;align-items:center}
+.direction-poster .offer-heading h2>strong{color:#a63822;font-family:Georgia,'Times New Roman',serif;font-size:90px;font-weight:700;line-height:.95}
+.direction-poster .offer-heading h2 small{font-family:'Hiragino Mincho ProN','Yu Mincho',serif}
+.direction-poster .offer-heading .offer-value{margin-top:16px;padding-top:12px;border-top:1px solid #bcb6a8;color:#57574c}
+.direction-poster .offer-value b{color:#a63822;font-size:20px}
+.direction-poster .price-comparison{background:#fffdf6}
+.direction-poster .price-comparison thead th{background:#292e25;color:#fff;padding-block:9px}
+.direction-poster .price-comparison th:first-child{padding-left:10px}
+.direction-poster .price-comparison th:nth-child(3),.direction-poster .price-comparison td:nth-child(3){background:#ede8d8}
+.direction-poster .price-comparison thead th:nth-child(3){color:#292e25;font-weight:700}
+.direction-poster .price-comparison td strong{color:#a63822}
+.direction-poster .price-comparison tfoot th,.direction-poster .price-comparison tfoot td{background:#fffdf6;border-top-color:#292e25}
+.direction-poster .price-comparison tfoot td:last-child{background:#a63822}
+.direction-poster .price-comparison tfoot strong{color:#fffdf6}
+.direction-poster .perk-ticket{background:none;border-top:1px solid #bcb6a8;margin:0 25px;padding:16px 0 18px}
+.direction-poster .perk-pair>div>span{font-weight:700}
+.direction-poster .perk-pair strong{color:#a63822;font-size:31px;font-family:Georgia,'Times New Roman',serif}
+.direction-poster .perk-pair>div+span+div{border-color:#bcb6a8}
+@media(max-width:1099px) and (min-width:900px){.compare-page .offer-heading h2{font-size:21px;gap:10px}.compare-page .price-comparison{font-size:12px}.direction-brand .offer-heading h2>strong{font-size:73px}}
+@media(max-width:768px){
+ .compare-page .deal-ribbon{padding:12px 16px 10px;font-size:10px}.compare-page .deal-ribbon span:last-child{font-size:10px}
+ .compare-page .offer-heading{padding:16px}.compare-page .offer-heading .offer-eyebrow{font-size:11px}
+ .compare-page .offer-heading h2{font-size:20px;gap:12px}.compare-page .offer-heading h2>strong{font-size:55px}.compare-page .offer-heading h2 small{font-size:22px}
+ .compare-page .offer-heading .offer-value{font-size:10px;line-height:1.7}.compare-page .offer-value b{font-size:14px}
+ .compare-page .price-comparison{width:calc(100% - 32px);margin:0 16px 16px;font-size:11px}
+ .compare-page .price-comparison th,.compare-page .price-comparison td{padding:10px 4px}.compare-page .price-comparison thead th{font-size:9px;padding-block:7px}
+ .compare-page .price-comparison th:nth-child(2),.compare-page .price-comparison td:nth-child(2){padding-right:8px}
+ .compare-page .price-comparison td strong{font-size:18px}.compare-page .price-comparison tfoot strong{font-size:33px}
+ .compare-page .price-comparison tfoot th,.compare-page .price-comparison tfoot td{padding-block:10px}
+ .compare-page .perk-ticket{padding:15px 16px}.compare-page .perk-ticket-label{font-size:10px}
+ .compare-page .perk-pair{gap:14px}.compare-page .perk-pair>div>span{font-size:11px}.compare-page .perk-pair strong{font-size:27px}.compare-page .perk-pair small{font-size:10px}
+ .compare-page .perk-pair>div+span+div{padding-left:14px}.compare-page .perk-ticket-total{font-size:10px}
+ .compare-page .deal-details{margin:0 16px}.compare-page .deal-footnote{padding:10px 16px 16px;font-size:9px}
+ .direction-brand .deal-ribbon{padding-inline:0}.direction-brand .offer-heading{padding:16px 0 20px}.direction-brand .offer-heading h2{font-size:21px}
+ .direction-brand .offer-heading h2>strong{font-size:67px}.direction-brand .price-comparison{margin-inline:0;width:100%}
+ .direction-brand .price-comparison th:first-child{padding-left:0}.direction-brand .perk-ticket{padding-inline:0}.direction-brand .deal-details{margin-inline:0}.direction-brand .deal-footnote{padding-inline:0}
+ .direction-poster .offer-heading h2{font-size:21px}.direction-poster .offer-heading h2>strong{font-size:72px}
+ .direction-poster .offer-heading .offer-value{margin-top:12px}.direction-poster .perk-ticket{margin-inline:16px;padding-inline:0}
+}
+@media(max-width:359px){.compare-page .offer-heading h2{font-size:17px;gap:8px}.compare-page .offer-heading h2>strong{font-size:48px}.compare-page .price-comparison{font-size:10px}.compare-page .perk-pair strong{font-size:23px}.direction-brand .offer-heading h2>strong{font-size:59px}.direction-poster .offer-heading h2>strong{font-size:63px}}
