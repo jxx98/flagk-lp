@@ -815,6 +815,50 @@ body #name-change-guide .ng-detail-body .ng-notes li{font-size:12px;line-height:
  .rd-change-steps p br{display:none}
 }
 @media(max-width:359px){body :is(#compare,#uniqueness,#name-change-guide) h2{font-size:27px!important}.rd-owner,.rd-team{padding:21px 18px}.rd-change-steps>li{grid-template-columns:60px minmax(0,1fr);gap:6px 10px}}
+</style><style id="circular-delegation-flow">
+#uniqueness .rd-circle-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:42px;align-items:center}
+#uniqueness .rd-circle-copy{text-align:left;min-width:0}
+body #uniqueness .rd-circle-copy h2{text-align:left;margin-bottom:22px}
+body #uniqueness .rd-circle-copy .rd-intro{line-height:1.75!important}
+.rd-circle-legend{display:flex;flex-wrap:wrap;gap:10px 20px;margin:22px 0}
+.rd-circle-legend>span{display:inline-flex;align-items:center;gap:8px;color:#3d5947;font-size:13px;line-height:1.5;font-weight:700}
+.rd-circle-legend i{width:16px;height:16px;border-radius:50%;display:block;flex:none}
+.rd-owner-key{background:#fff;border:2px solid #06b765}.rd-team-key{background:#007c43;border:2px solid #007c43}
+.rd-circle-callout{border-left:3px solid #007c43;background:#fff;padding:18px 20px}
+.rd-circle-callout strong{font-size:18px;line-height:1.5;color:#173b29}
+body #uniqueness .rd-circle-callout p{font-size:15px!important;line-height:1.65!important;margin:8px 0 0;color:#52665a}
+.rd-circle-visual{min-width:0}
+.rd-circle-diagram{position:relative;width:100%;max-width:560px;aspect-ratio:1;margin:auto;container-type:inline-size}
+.rd-circle-track{position:absolute;inset:0;width:100%;height:100%}
+.rd-circle-stages{list-style:none;margin:0;padding:0}
+body #uniqueness .rd-circle-node{position:absolute;width:29%;aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;border:2px solid #007c43;line-height:1.4;transform:translate(-50%,-50%);padding:8px 3px;min-width:0}
+body #uniqueness .rd-circle-owner{background:#fff;color:#173b29;border-color:#06b765}
+body #uniqueness .rd-circle-team{background:#007c43;color:#fff}
+.rd-circle-node-1{left:50%;top:14%}.rd-circle-node-2{left:86%;top:38%}.rd-circle-node-3{left:72%;top:80%}.rd-circle-node-4{left:28%;top:80%}.rd-circle-node-5{left:14%;top:38%}
+.rd-circle-order{font-size:12px;line-height:1.1;font-weight:700;letter-spacing:.03em}
+.rd-circle-node strong{font-size:clamp(14px,3.5cqw,20px);line-height:1.35;white-space:nowrap}
+.rd-circle-node small{font-size:12px;line-height:1.3;font-weight:700}
+.rd-circle-owner small{color:#007c43;background:#edf8f1;padding:2px 9px;border-radius:12px}
+.rd-circle-team .rd-circle-order,.rd-circle-team small{color:#d1efdd}
+.rd-circle-center{position:absolute;top:47%;left:50%;transform:translate(-50%,-50%);text-align:center;white-space:nowrap;color:#173b29}
+.rd-circle-center>span,.rd-circle-center>small{display:block;font-size:clamp(11px,2.5cqw,14px);line-height:1.5}
+.rd-circle-center>strong{display:block;font-size:clamp(22px,5.5cqw,30px);line-height:1.3;color:#007c43;margin:4px 0}
+body #uniqueness .rd-circle-caption{font-size:13px!important;line-height:1.6!important;color:#52665a;text-align:center;margin:12px 0 0}
+#uniqueness .rd-launch{border-top:1px solid #c7ddcf;margin-top:28px;padding-top:22px}
+@media(max-width:899px){
+ #uniqueness .rd-circle-layout{grid-template-columns:minmax(0,1fr);gap:24px}
+ #uniqueness .rd-circle-copy,body #uniqueness .rd-circle-copy h2{text-align:center}
+ #uniqueness .rd-circle-copy h2{margin-bottom:18px}
+ #uniqueness .rd-circle-copy .rd-intro br:last-of-type{display:none}
+ .rd-circle-legend{justify-content:center;margin:18px 0 0}
+ .rd-circle-callout{display:none}
+ .rd-circle-diagram{max-width:480px}
+ body #uniqueness .rd-circle-node{gap:4px}
+ .rd-circle-node small{font-size:11px}
+ .rd-circle-order{font-size:11px}
+ body #uniqueness .rd-circle-caption{font-size:13px!important;margin-top:6px}
+}
+@media(max-width:359px){body #uniqueness .rd-circle-node{gap:3px;padding-top:6px;padding-bottom:6px}.rd-circle-node strong{font-size:12px}.rd-circle-node small,.rd-circle-order{font-size:10px}.rd-circle-center>span,.rd-circle-center>small{font-size:10px}.rd-circle-center>strong{font-size:21px}}
 </style><style id="desktop-first-view-fit">
 @media(min-width:900px) and (max-height:950px){
  #hero.oi-hero{padding:16px 34px}
@@ -1274,10 +1318,15 @@ body #name-change-guide .ng-detail-body .ng-notes li{font-size:12px;line-height:
 <!-- ============================================================
      UNIQUENESS（FlagK独自性：専任担当のサポート内容）
      ============================================================ -->
-<section id="uniqueness" class="rd-section rd-delegation" data-section="uniqueness" aria-labelledby="rd-delegation-title"><div class="rd-inner">
-<header class="rd-head"><p class="rd-kicker">お店の準備に集中できるように</p><h2 id="rd-delegation-title"><span class="rd-title-pre">出店申請の面倒な実務は</span><br>まるごと代行！</h2><p class="rd-intro">店舗様と担当者の役割を分けて、<br class="rd-mobile-br">出店までの準備を進めます。</p></header>
-<div class="rd-role-grid"><article class="rd-owner"><p class="rd-role-label">店舗様にお願いすること</p><h3>ご提供とご確認の<br>2つだけ</h3><ol class="rd-owner-list"><li><span>01</span><div><h4>必要な情報をご提供</h4><p>店舗情報・必要書類をご用意ください。</p></div></li><li><span>02</span><div><h4>申請内容をご確認</h4><p>準備した内容をご確認ください。</p></div></li></ol></article>
-<article class="rd-team"><p class="rd-role-label">FlagKが担当すること</p><h3>申請・登録から<br class="rd-mobile-br">掲載準備まで</h3><div class="rd-task-groups"><div><h4>申請・店舗登録</h4><ul><li>店舗情報・必要書類の確認</li><li>申請・登録手続き</li></ul></div><div><h4>掲載に向けた準備</h4><ul><li>掲載メニューの選定</li><li>メニューシートの作成</li><li>写真サイズの調整</li></ul></div></div></article></div>
+<section id="uniqueness" class="rd-section rd-circle-section" data-section="uniqueness" aria-labelledby="rd-delegation-title"><div class="rd-inner">
+<div class="rd-circle-layout"><div class="rd-circle-copy"><p class="rd-kicker">お店の準備に集中できるように</p><h2 id="rd-delegation-title"><span class="rd-title-pre">出店申請の面倒な実務は</span><br>まるごと代行！</h2><p class="rd-intro">店舗様には、必要な情報のご提供と<br>申請内容のご確認をお願いします。<br>申請・登録から掲載準備まで、FlagKが担当します。</p>
+<div class="rd-circle-legend" aria-label="担当者の色分け"><span><i class="rd-owner-key" aria-hidden="true"></i>店舗様が担当</span><span><i class="rd-team-key" aria-hidden="true"></i>FlagKが担当</span></div>
+<div class="rd-circle-callout"><strong>ご提供とご確認の2つだけ</strong><p>メニューシートの作成や写真サイズの調整も、<br>専任担当にお任せください。</p></div></div>
+<div class="rd-circle-visual"><div class="rd-circle-diagram" aria-label="店舗様とFlagKの担当範囲を示す5つのステップ">
+<svg class="rd-circle-track" viewBox="0 0 500 500" aria-hidden="true"><circle cx="250" cy="250" r="183" fill="#edf7f1" stroke="none"/><circle cx="250" cy="250" r="195" fill="none" stroke="#a6d9bc" stroke-width="20"/><path d="M250 55A195 195 0 0 1 435.5 189.7M364.6 407.8A195 195 0 0 1 64.5 189.7" fill="none" stroke="#007c43" stroke-width="20"/><defs><clipPath id="rd-circle-chevron-clip"><path d="M250 43a207 207 0 1 1 0 414a207 207 0 1 1 0-414Z M250 67a183 183 0 1 1 0 366a183 183 0 1 1 0-366Z" fill="#000" stroke="none" clip-rule="evenodd" fill-rule="evenodd"/></clippath></defs><g clip-path="url(#rd-circle-chevron-clip)" fill="none" stroke="#fff" stroke-width="5"><path d="m-8-18 16 18-16 18" transform="translate(364.6 92.2) rotate(36)"/><path d="m-8-18 16 18-16 18" transform="translate(435.5 310.3) rotate(108)"/><path d="m-8-18 16 18-16 18" transform="translate(250 445) rotate(180)"/><path d="m-8-18 16 18-16 18" transform="translate(64.5 310.3) rotate(252)"/></g></svg>
+<div class="rd-circle-center"><span>面倒な実務は</span><strong>FlagKへ</strong><small>まとめてお任せ</small></div>
+<ol class="rd-circle-stages"><li class="rd-circle-node rd-circle-owner rd-circle-node-1"><span class="rd-circle-order">01</span><strong>情報・書類の<br>ご提供</strong><small>店舗様</small></li><li class="rd-circle-node rd-circle-team rd-circle-node-2"><span class="rd-circle-order">02</span><strong>メニュー<br>情報の整理</strong><small>FlagK</small></li><li class="rd-circle-node rd-circle-owner rd-circle-node-3"><span class="rd-circle-order">03</span><strong>申請内容の<br>ご確認</strong><small>店舗様</small></li><li class="rd-circle-node rd-circle-team rd-circle-node-4"><span class="rd-circle-order">04</span><strong>申請・<br>店舗登録</strong><small>FlagK</small></li><li class="rd-circle-node rd-circle-team rd-circle-node-5"><span class="rd-circle-order">05</span><strong>写真・<br>掲載準備</strong><small>FlagK</small></li></ol>
+</div><p class="rd-circle-caption">掲載メニューの選定・メニューシートの作成・<br>写真サイズの調整までサポートします。</p></div></div>
 <div class="rd-launch"><span>準備・登録が完了したら</span><strong>Uber Eatsで出店開始へ</strong></div>
 </div></section>
 
