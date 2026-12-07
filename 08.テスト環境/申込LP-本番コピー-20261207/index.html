@@ -320,6 +320,58 @@ body .f-address-group input.f-input-auto{background:#f2f4f2}
 body .f-address-group .f-address-street{display:grid;grid-template-columns:74px minmax(0,1fr);align-items:center;gap:8px;margin-top:8px}
 body .f-address-group .f-address-street>.f-address-label{margin:0;font-size:12px!important}
 @media(max-width:359px){body .f-address-group .f-address-top{grid-template-columns:86px minmax(0,1fr) minmax(0,1.2fr);gap:6px}body .f-address-group input.f-input{padding-left:6px;padding-right:6px}body .f-address-group .f-address-label{font-size:11px!important}body .f-address-group .f-address-street{grid-template-columns:68px minmax(0,1fr);gap:6px}}
+</style><style id="selected-foil-and-emphasis">
+/* Adopt the chosen foil gift certificate design. */
+#campaign-breakdown .oi-certificates{grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr);max-width:850px;margin-top:26px;gap:10px}
+.foil-certificate{position:relative;background:linear-gradient(120deg,#fffef8,#f8f3e7);border:1px solid #b49b5c;height:190px;color:#733629;box-shadow:0 6px 12px -10px #57482855;margin:16px 1px;min-width:0}
+.foil-certificate::before{content:'';position:absolute;inset:7px;border:1px solid #d0bd8a;pointer-events:none}
+.certificate-ornament{position:absolute;left:12px;top:12px;bottom:12px;width:57px;border-right:1px solid #d1bf9366;display:flex;align-items:center;justify-content:center}
+.certificate-ornament::before,.certificate-ornament::after{content:'';position:absolute;top:0;bottom:0;width:1px;background:linear-gradient(transparent,#cdb77a 25%,#cdb77a 75%,transparent);left:7px}
+.certificate-ornament::after{left:11px}
+.certificate-seal{position:relative;z-index:2;width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 35% 25%,#ba6466,#7d2537 70%);border:2px solid #cba96a;color:#fff3d1;font-size:10px;box-shadow:0 2px 2px #4a172d22}
+.certificate-copy{text-align:center;padding:46px 16px 28px 76px}
+.certificate-label{font-size:17px;font-weight:700;line-height:1.65;letter-spacing:.03em}
+.certificate-value{display:flex;align-items:baseline;justify-content:center;gap:4px;white-space:nowrap;margin-top:9px;line-height:1.2}
+.certificate-value strong{font-size:48px;line-height:1.2;font-weight:700;letter-spacing:-2px;color:#916426}
+.certificate-value>span{font-size:17px;font-weight:700}
+.certificate-corner{position:absolute;top:11px;right:11px;width:23px;height:23px;border-top:1px solid #c4aa6d;border-right:1px solid #c4aa6d}
+.certificate-corner::after{content:'';position:absolute;top:4px;right:4px;width:12px;height:12px;border-top:1px solid #c4aa6d;border-right:1px solid #c4aa6d}
+/* Quiet diagonal ribbons at opposite corners keep the text unobstructed. */
+#hero .oi-free-grid>div{overflow:hidden;padding:23px 7px 17px}
+#hero .oi-free-grid .oi-free-bow{display:none}
+#hero .oi-free-grid>div::before,#hero .oi-free-grid>div::after{content:'';position:absolute;width:72px;height:5px;background:linear-gradient(#8f1d29 0%,#c13a45 35%,#a32633 65%,#7d1523 100%);border:0;transform:rotate(-45deg);z-index:1;box-shadow:0 1px 0 #ffffff55}
+#hero .oi-free-grid>div::before{top:12px;left:-22px;right:auto;bottom:auto}
+#hero .oi-free-grid>div::after{bottom:12px;right:-22px;left:auto;top:auto}
+#hero .oi-free-grid p{font-size:17px;line-height:1.5;letter-spacing:0}
+#hero .oi-free-grid strong{font-size:34px;line-height:1.2;margin-top:8px}
+#hero .oi-zero>strong,#hero .oi-zero>span:last-child{color:#ffe24c}
+#campaign-breakdown h2#breakdown-title{font-size:42px!important;line-height:1.4!important}
+#campaign-breakdown .oi-more{font-size:19px;line-height:1.5}
+#campaign-breakdown .oi-campaign-total>span{font-size:19px}
+@media(max-width:899px){
+ #hero .oi-free-grid>div{padding:21px 3px 15px}
+ #hero .oi-free-grid p{font-size:clamp(13px,3.8vw,16px);line-height:1.4}
+ #hero .oi-free-grid strong{font-size:clamp(28px,8vw,34px);margin-top:7px}
+ #hero .oi-free-grid>div::before,#hero .oi-free-grid>div::after{width:56px;height:4px}
+ #hero .oi-free-grid>div::before{top:9px;left:-18px}#hero .oi-free-grid>div::after{bottom:9px;right:-18px}
+ #campaign-breakdown h2#breakdown-title{font-size:34px!important;line-height:1.4!important}
+ #campaign-breakdown .oi-more{font-size:16px;line-height:1.5}
+ #campaign-breakdown .oi-campaign-total>span{font-size:16px}
+}
+@media(max-width:720px){
+ #campaign-breakdown .oi-certificates{grid-template-columns:1fr;max-width:360px;gap:6px;margin-top:22px}
+ #campaign-breakdown .oi-certificates>.oi-gift-plus{font-size:21px;line-height:1}
+ .foil-certificate{height:176px;margin:8px 2px}
+ .certificate-copy{padding-top:39px}
+ .certificate-value strong{font-size:45px}
+}
+@media(max-width:359px){
+ #hero .oi-free-grid p{font-size:13px}#hero .oi-free-grid strong{font-size:28px}
+ #campaign-breakdown h2#breakdown-title{font-size:31px!important}
+ .certificate-copy{padding-left:65px;padding-right:10px}
+ .certificate-ornament{width:49px;left:9px}
+ .certificate-value strong{font-size:40px}.certificate-value>span{font-size:14px}.certificate-label{font-size:16px}
+}
 </style></head>
 <body id="page-top" class="has-consultation-fixed-header campaign-hero-visible preserve-service-header campaign-comparison compare-page direction-plain pc-form-in-view">
 <a class="skip-link" href="#main-content">本文へ移動する</a>
@@ -459,12 +511,8 @@ body .f-address-group .f-address-street>.f-address-label{margin:0;font-size:12px
   <p class="oi-more">さらに出店後の集客にも</p>
   <h2 id="breakdown-title">うれしい特典を<br class="oi-mobile-br">プレゼント</h2>
   <p class="oi-campaign-total"><span>クーポン・広告 合計</span><strong>20,000<small>円分</small></strong></p>
-  <div class="oi-gifts">
-   <article class="oi-gift"><div class="oi-gift-bow" aria-hidden="true"><i></i><i></i><b></b></div><div class="oi-gift-lid" aria-hidden="true"></div><p class="oi-gift-label">クーポン</p><p class="oi-gift-value"><strong>10,000</strong><span>円分</span></p></article>
-   <span class="oi-gift-plus" aria-hidden="true">＋</span>
-   <article class="oi-gift"><div class="oi-gift-bow" aria-hidden="true"><i></i><i></i><b></b></div><div class="oi-gift-lid" aria-hidden="true"></div><p class="oi-gift-label">上位表示広告</p><p class="oi-gift-value"><strong>10,000</strong><span>円分</span></p></article>
-  </div>
-  <p class="oi-campaign-support">出店準備から出店後の集客まで<br class="oi-mobile-br">まとめてサポート</p>
+  <div class="oi-gifts oi-certificates"><article class="foil-certificate"><div class="certificate-ornament" aria-hidden="true"><span class="certificate-seal">特典</span></div><div class="certificate-copy"><p class="certificate-label">クーポン</p><p class="certificate-value"><strong>10,000</strong><span>円分</span></p></div><div class="certificate-corner" aria-hidden="true"></div></article><span class="oi-gift-plus" aria-hidden="true">＋</span><article class="foil-certificate"><div class="certificate-ornament" aria-hidden="true"><span class="certificate-seal">特典</span></div><div class="certificate-copy"><p class="certificate-label">上位表示広告</p><p class="certificate-value"><strong>10,000</strong><span>円分</span></p></div><div class="certificate-corner" aria-hidden="true"></div></article></div>
+<p class="oi-campaign-support">出店準備から出店後の集客まで<br class="oi-mobile-br">まとめてサポート</p>
   <a class="oi-cta" href="#mobile-form" data-new-store-entry="true">この特典で出店を申し込む</a>
   <p class="oi-condition">※特典の適用には条件があります<br class="oi-mobile-br">適用条件は担当者がご案内します</p>
   <details class="oi-details"><summary>出店特典の内訳を見る</summary><div class="oi-details-body"><p>出店準備費用51,000円分の無料化と集客特典20,000円分で合計71,000円相当の出店特典です</p><table aria-label="出店準備費用の比較"><thead><tr><th scope="col">項目</th><th scope="col">通常手配</th><th scope="col">特典適用</th></tr></thead><tbody>
