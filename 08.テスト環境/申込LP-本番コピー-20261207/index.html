@@ -533,6 +533,168 @@ body #flow .fl-step-desc{font-size:16px!important;line-height:1.65!important;col
  #flow .fl-cta{font-size:16px;margin-top:24px}
 }
 @media(max-width:359px){body #flow h2.fl-title{font-size:27px!important}#flow .fl-step{gap:5px 11px;padding:16px 15px 18px}body #flow .fl-step-title{font-size:18px!important}}
+</style><style id="refined-lower-sections">
+/* Shared visual language below the application flow. */
+body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq,#final-cta){--section-green:#007c43;--section-ink:#273d30;--section-copy:#38443c;--section-line:#bdd8c8;padding:60px 28px;background:#fff;color:var(--section-copy);border-bottom:1px solid #e0ebe4}
+body :is(#compare,#achievements,#faq){background:linear-gradient(180deg,#f3f9f5,#fff)}
+.lp-mobile-break{display:none}
+body :is(#reasons,#compare,#uniqueness,#achievements,#faq,#final-cta) h2{color:var(--section-green);font-size:36px!important;line-height:1.4!important;letter-spacing:.02em;margin:0 auto 24px;max-width:1040px;text-align:center}
+body :is(#reasons,#compare,#uniqueness,#achievements,#faq,#final-cta) h2::after{content:'';display:block;width:64px;height:2px;background:#06c167;margin:18px auto 0}
+body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq,#final-cta) :is(p,li,td){color:var(--section-copy)}
+body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq,#final-cta) :is(.rs-heading,.cs-card-title,.fc-card-title,h3){color:var(--section-green);font-size:20px!important;line-height:1.4!important;letter-spacing:0}
+body :is(#compare,#uniqueness) :is(.cmp-title-sm,.uq-title-sm){font-size:18px!important;line-height:1.5!important;color:#52665a}
+body #compare .cmp-title-small,body #uniqueness .cmp-title-small{font-size:16px!important;color:#52665a}
+body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq,#final-cta) .lp-key-benefit{color:#b42532}
+body :is(#compare,#uniqueness,#achievements,#final-cta) :is(.cmp-lead,.uq-lead,.ac-lead,.fc-sub){max-width:760px;margin:0 auto 28px;font-size:16px!important;line-height:1.65!important;text-align:center}
+body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq,#final-cta) :is(.ac-cta,.cs-cta-yb,.ng-cta,.fc-btn){background:#ffe24c!important;color:#173b29!important;border:1px solid #efd03b;box-shadow:none;border-radius:7px;min-height:56px;font-size:16px;line-height:1.5;white-space:normal;text-align:center}
+body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq,#final-cta) :is(.ac-cta,.cs-cta-yb,.ng-cta,.fc-btn):hover{background:#ffea75!important}
+/* Reasons: consistent photo cards with readable text and natural height. */
+#reasons .rs-title-line{display:inline}
+#reasons .rs-title-line+.rs-title-line::before{content:' '}
+#reasons .rs-list{max-width:1120px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:0 auto;padding:0;list-style:none}
+#reasons .rs-card{display:flex;flex-direction:column;min-height:0;min-width:0;border:1px solid #9bc3ac;border-radius:4px;box-shadow:0 6px 16px #1c593209;background:#fff;overflow:hidden;transform:none}
+#reasons .rs-img{width:100%;flex:none;height:auto;aspect-ratio:16/10}
+#reasons .rs-img img{width:100%;height:100%;object-fit:cover}
+#reasons .rs-body{padding:22px;min-width:0;flex:1}
+#reasons .rs-badge{display:inline-block;align-self:flex-start;width:fit-content;color:#007c43;background:#eef8f2;border:1px solid #c2decd;border-radius:3px;padding:4px 10px;font-size:12px;line-height:1.4;margin:0 0 14px}
+body #reasons .rs-heading{margin:0 0 12px}
+body #reasons .rs-desc{font-size:16px!important;line-height:1.65!important;margin:0}
+/* Support and comparison: green rules and quiet white panels. */
+#compare .cmp-desktop,#compare .support-mobile{max-width:1120px;margin:0 auto}
+#compare .support-mobile-trust,#compare .cmp-note{border:1px solid #bdd8c8;background:#f6fbf8;border-radius:4px;box-shadow:none}
+#compare .support-mobile-list{gap:16px}
+#compare .support-mobile-item{border:0;border-radius:0;background:transparent;box-shadow:none;padding:0}
+#compare .support-flow-content{border:1px solid #a6ccb6;border-radius:4px;background:#fff;padding:18px;box-shadow:none}
+#compare .support-flow-step{background:#eef8f2;color:#007c43;border:1px solid #b9d8c6;border-radius:4px}
+body #compare .support-flow-content .support-flow-phase{font-size:12px!important;color:#5b7464;line-height:1.5!important}
+#compare .cmp-table{border:1px solid #a6ccb6;border-radius:4px;overflow:hidden;box-shadow:none}
+#compare .cmp-h--fk{background:#007c43;color:#fff}
+#compare .cmp-c--fk{background:#f0f8f3;color:#264c36}
+#compare .cmp-c--item{background:#f7faf8;color:#304d3b}
+#compare .cmp-row{border-bottom:1px solid #dbe8e0}
+#compare .cmp-fk-text{color:#007c43;font-weight:700}
+#compare .support-scope-note{max-width:900px;margin:0 auto 24px;line-height:1.6!important}
+/* Delegation diagram: retain its structure with the same panel treatment. */
+#uniqueness :is(.uq-desktop-scope,.uq-desktop-tree,.uq-map,.uq-panel){background:#fff;border:1px solid #a6ccb6;border-radius:4px;box-shadow:none}
+#uniqueness :is(.uq-store,.uq-scope-owner,.uq-scope-open,.uq-tree-completion){background:#f0f8f3;border-color:#bdd8c8;border-radius:4px}
+#uniqueness :is(.uq-scope-work,.uq-map-workarea,.uq-tree-workgroups li){background:#f9fcfa;border-color:#d0e3d7;border-radius:4px}
+#uniqueness :is(.uq-scope-open strong,.uq-map-complete strong,.uq-tree-completion strong){color:#007c43}
+#uniqueness :is(.uq-map-customer,.uq-map-team,.uq-map-result){border:1px solid #a6ccb6;border-radius:4px;box-shadow:none}
+#uniqueness .uq-map-team-head{background:#f0f8f3;border-bottom:1px solid #d4e6da}
+#uniqueness .uq-map-workarea li{background:#fff;border-color:#d4e6da;border-radius:3px}
+/* Evidence: avoid heavy green fills and give the figures priority. */
+#achievements .ac-industry-examples{max-width:900px;margin:0 auto 28px}
+#achievements .ac-industry-examples li{background:#fff;border:1px solid #c2decd;border-radius:4px;color:#31583f;font-size:14px;line-height:1.5}
+#achievements .ac-kpis{max-width:1120px;gap:20px}
+#achievements .ac-kpi{background:#fff;border:1px solid #9bc3ac;border-radius:4px;box-shadow:0 6px 16px #1c593209;min-width:0}
+#achievements .ac-kpi-label{font-size:14px;color:#52665a;line-height:1.5}
+#achievements .ac-kpi-num{color:#007c43;font-size:28px;line-height:1.4}
+#achievements .ac-kpi-num strong{color:#007c43;font-size:42px}
+/* Service facts and application panel. */
+#partner-banner .cs-banner{background:#f0f8f3;border:1px solid #bdd8c8;border-radius:4px;margin:0 auto 30px;max-width:1120px;padding:20px}
+body #partner-banner .cs-banner-text{color:#007c43;font-size:24px!important;line-height:1.4!important}
+#partner-banner .cs-banner-leaf{display:none}
+#partner-banner .cs-banner-inner{display:flex;justify-content:center;padding:0}
+#partner-banner .cs-inner{max-width:1120px;margin:0 auto;gap:24px}
+#partner-banner .cs-card{display:block;background:#fff;border:1px solid #a6ccb6;border-radius:4px;box-shadow:none;padding:22px;transform:none}
+#partner-banner .cs-card-right{display:block;padding:0}
+body #partner-banner .cs-card-title{margin-bottom:12px}
+body #partner-banner .cs-card-desc{font-size:16px!important;line-height:1.65!important;border:0;padding:0;margin:0}
+#partner-banner .cs-card-desc strong{color:#007c43}
+#partner-banner .cs-cta{background:#f2f9f5;border:1px solid #9bc3ac;border-radius:4px;box-shadow:none;padding:28px 22px}
+body #partner-banner .cs-cta-title{font-size:28px!important;line-height:1.4!important;white-space:normal;color:#273d30}
+#partner-banner .cs-cta-title-green{color:#b42532}
+#partner-banner .cs-cta-icon-ring{background:#007c43;box-shadow:none}
+/* Existing-store consultation uses the same card and type scale. */
+#name-change-guide .ng-shell{border:1px solid #a6ccb6;border-radius:4px;box-shadow:none;background:#fff;overflow:hidden}
+#name-change-guide .ng-content{background:#fff}
+body #name-change-guide #ng-title{font-size:32px!important;line-height:1.4!important}
+#name-change-guide .ng-eyebrow{color:#007c43}
+#name-change-guide .ng-services{border-top:0;display:grid;gap:12px}
+#name-change-guide .ng-services li{background:#f7fbf8;border:1px solid #c2decd;border-radius:4px;padding:16px;grid-template-columns:30px minmax(0,1fr)}
+#name-change-guide .ng-step-number{color:#007c43;font-size:18px}
+body #name-change-guide .ng-services h3{font-size:18px!important}
+#name-change-guide .ng-notice{border-left:3px solid #b42532;background:#fff8f7;color:#7b3438;padding:9px 12px}
+#name-change-guide .ng-details{border:1px solid #bdd8c8;border-radius:4px;background:#fff}
+/* FAQ: a light frame, clear questions and comfortable answer measure. */
+#faq .fq-list{max-width:920px;margin:0 auto;display:grid;gap:12px;list-style:none;padding:0}
+#faq .fq-item{border:1px solid #a6ccb6;border-radius:4px;box-shadow:none;background:#fff}
+#faq .fq-item summary{padding:20px 22px;gap:16px;background:#fff}
+body #faq .fq-q{color:#273d30;font-size:18px!important;line-height:1.5!important}
+#faq .fq-icon{color:#007c43;flex-shrink:0}
+#faq .fq-item[open] summary{background:#f0f8f3}
+#faq .fq-a{padding:18px 22px 22px;background:#fff;color:#38443c}
+body #faq .fq-a p{font-size:16px!important;line-height:1.65!important}
+#faq .fq-a small{display:block;font-size:12px;line-height:1.6;margin-top:10px;color:#5c6c61}
+/* Final options: aligned icons and buttons, without floating ornaments. */
+body #final-cta{background:linear-gradient(180deg,#fff,#edf7f1)}
+body #final-cta .fc-eyebrow{color:#007c43;letter-spacing:.06em;font-size:14px;margin-bottom:14px}
+#final-cta .fc-cards{max-width:1120px;gap:20px;margin-top:30px}
+#final-cta .fc-card{border:1px solid #9bc3ac;border-radius:4px;background:#fff;box-shadow:none;padding:24px 20px;min-width:0}
+#final-cta .fc-card--featured{background:#f6fbf8}
+#final-cta .fc-card-icon{position:static;transform:none;width:56px;height:56px;margin:0 auto 18px;background:#007c43;box-shadow:none;border-radius:50%}
+#final-cta .fc-card-icon svg{width:28px;height:28px}
+#final-cta .fc-card-sep{border-top:1px solid #d4e6da;margin-bottom:16px}
+body #final-cta .fc-card-desc{font-size:16px!important;line-height:1.65!important;margin-bottom:20px}
+#final-cta .fc-btn{width:100%;margin-top:auto;padding:13px 12px}
+@media(min-width:769px) and (max-width:1099px){
+ #reasons .rs-list{grid-template-columns:minmax(0,1fr);max-width:880px}
+ #reasons .rs-card{display:grid;grid-template-columns:34% minmax(0,1fr)}
+ #reasons .rs-img{height:100%;aspect-ratio:auto;min-height:200px}
+}
+@media(max-width:899px){
+ .lp-mobile-break{display:block}
+ body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq,#final-cta){padding:38px 18px 34px}
+ body :is(#reasons,#compare,#uniqueness,#achievements,#faq,#final-cta) h2{font-size:30px!important;line-height:1.4!important;margin-bottom:22px;letter-spacing:0}
+ body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq,#final-cta) :is(.rs-heading,.cs-card-title,.fc-card-title,h3){font-size:20px!important;line-height:1.4!important}
+ body :is(#compare,#uniqueness) :is(.cmp-title-sm,.uq-title-sm){font-size:15px!important}
+ body #compare .cmp-title-small,body #uniqueness .cmp-title-small{font-size:13px!important}
+ body :is(#compare,#uniqueness,#achievements,#final-cta) :is(.cmp-lead,.uq-lead,.ac-lead,.fc-sub){font-size:15px!important;line-height:1.6!important;margin-bottom:24px}
+ #reasons .rs-title-line{display:block}
+ #reasons .rs-title-line+.rs-title-line::before{content:none}
+ #reasons .rs-list{gap:18px}
+ #reasons .rs-body{padding:20px}
+ body #reasons .rs-heading{font-size:18px!important;line-height:1.5!important}
+ body #reasons .rs-desc{font-size:15px!important;line-height:1.6!important}
+ #compare .support-mobile-list{gap:14px}
+ #compare .support-mobile-item{padding:0}
+ #compare .support-flow-content{padding:18px 16px}
+ body #compare .support-mobile-item h3{font-size:20px!important;line-height:1.4!important}
+ body #compare .support-mobile-item p:not(.support-flow-phase){font-size:15px!important;line-height:1.6!important}
+ #achievements .ac-kpis{gap:14px}
+ #achievements .ac-kpi{padding:20px 18px}
+ #achievements .ac-kpi-num{font-size:24px}
+ #achievements .ac-kpi-num strong{font-size:34px}
+ #partner-banner .cs-banner{margin:0 0 24px;padding:18px 14px}
+ body #partner-banner .cs-banner-text{font-size:20px!important;line-height:1.4!important}
+ #partner-banner .cs-inner{gap:20px}
+ #partner-banner .cs-card{padding:20px 18px}
+ body #partner-banner .cs-card-desc{font-size:15px!important;line-height:1.6!important}
+ #partner-banner .cs-cta{padding:24px 20px}
+ #name-change-guide .ng-content{padding:22px 18px}
+ body #name-change-guide #ng-title{font-size:28px!important;line-height:1.4!important}
+ body #name-change-guide .ng-services p{font-size:15px!important;line-height:1.6!important}
+ #faq .fq-item summary{padding:18px 16px;gap:12px}
+ body #faq .fq-q{font-size:16px!important;line-height:1.5!important}
+ #faq .fq-a{padding:16px 16px 20px}
+ #final-cta .fc-cards{gap:16px;margin-top:26px}
+ #final-cta .fc-card{padding:22px 20px}
+ body #final-cta .fc-card-desc{font-size:15px!important;line-height:1.6!important}
+}
+@media(max-width:768px){#reasons .rs-list{grid-template-columns:minmax(0,1fr);max-width:540px}#final-cta .fc-cards{max-width:540px}#reasons .rs-img{aspect-ratio:16/9}}
+@media(max-width:359px){body :is(#reasons,#compare,#uniqueness,#achievements,#faq,#final-cta) h2{font-size:27px!important}body :is(#reasons,#compare,#uniqueness,#partner-banner,#final-cta) :is(.rs-heading,.cs-card-title,.fc-card-title,h3){font-size:18px!important}}
+</style><style id="separated-address-layout">
+body .f-address-separated>legend{position:absolute!important;width:1px!important;height:1px;padding:0!important;margin:-1px!important;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+body .f-address-separated>div{margin:0 0 16px}
+body .f-address-separated>div:last-child{margin-bottom:0}
+body .f-address-separated .f-lbl{display:flex;gap:8px;align-items:center;font-size:14px!important;line-height:1.5!important;font-weight:700;margin:0 0 8px;color:#273d30}
+body .f-address-separated input.f-input{height:44px;min-height:44px;border:1px solid #c1d5c8;border-radius:4px;background:#fff;padding:9px 11px;font-size:16px!important;line-height:1.5!important;color:#38443c}
+body .f-address-separated input.f-address-display{background:#f8fbf9;text-overflow:ellipsis}
+body .f-address-separated input::placeholder{color:#7a847e;opacity:1}
+body .f-address-separated .f-address-street{display:block;margin-top:0}
+body .f-address-separated .f-address-source{display:none!important}
+body .f-address-help{display:block;margin-top:5px;font-size:11px;line-height:1.5;color:#627268}
+@media(max-width:899px){body .f-address-separated .f-lbl{font-size:15px!important}body .f-address-separated input.f-input{height:46px;min-height:46px}body .f-address-separated input.f-address-display::placeholder{font-size:13px!important}}
 </style></head>
 <body id="page-top" class="has-consultation-fixed-header campaign-hero-visible preserve-service-header campaign-comparison compare-page direction-plain pc-form-in-view">
 <a class="skip-link" href="#main-content">本文へ移動する</a>
@@ -619,12 +781,10 @@ body #flow .fl-step-desc{font-size:16px!important;line-height:1.65!important;col
         </div>
 
         <!-- 住所 -->
-<fieldset class="f-row f-address-group"><legend class="f-lbl"><span class="f-lbl-icon"><svg viewbox="0 0 24 24" fill="none" stroke="#06C167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>店舗住所<span class="f-req">必須</span></legend>
- <div class="f-address-top"><div class="f-address-postal"><label class="f-address-label" for="h-zip">郵便番号</label><input class="f-input" type="text" id="h-zip" name="zip" placeholder="160-0000" autocomplete="postal-code" inputmode="numeric" maxlength="8" required></div>
- <div><label class="f-address-label" for="h-pref">都道府県</label><input class="f-input f-input-auto" type="text" id="h-pref" name="pref" placeholder="都道府県" autocomplete="address-level1" readonly tabindex="-1"></div>
- <div><label class="f-address-label" for="h-city">市区町村</label><input class="f-input f-input-auto" type="text" id="h-city" name="city" placeholder="市区町村" autocomplete="address-level2" readonly tabindex="-1"></div></div>
- <div class="f-address-street"><label class="f-address-label" for="h-address2">丁目・番地</label><input class="f-input" type="text" id="h-address2" name="address2" placeholder="例）1-2-3" autocomplete="address-line1" required></div>
-</fieldset>
+<fieldset class="f-row f-address-group f-address-separated"><legend class="f-lbl">店舗住所<span class="f-req">必須</span></legend>
+<div class="f-address-postal"><label class="f-lbl" for="h-zip">店舗の郵便番号<span class="f-req">必須</span></label><input class="f-input" type="text" id="h-zip" name="zip" placeholder="例）160-0000" autocomplete="postal-code" inputmode="numeric" maxlength="8" required></div>
+<div class="f-address-combined"><label class="f-lbl" for="h-address-display">店舗の住所<span class="f-req">必須</span></label><input class="f-input f-address-display" id="h-address-display" type="text" readonly placeholder="郵便番号から自動反映されます" aria-describedby="h-address-help"><span class="f-address-source" hidden><input class="f-input f-input-auto" type="text" id="h-pref" name="pref" placeholder="都道府県" autocomplete="address-level1" readonly tabindex="-1"><input class="f-input f-input-auto" type="text" id="h-city" name="city" placeholder="市区町村" autocomplete="address-level2" readonly tabindex="-1"></span><span class="f-address-help" id="h-address-help">都道府県・市区町村は自動入力されます</span></div>
+<div class="f-address-street"><label class="f-lbl" for="h-address2">丁目・番地<span class="f-req">必須</span></label><input class="f-input" type="text" id="h-address2" name="address2" placeholder="例）1-2-3" autocomplete="address-line1" required></div></fieldset>
 <!-- 電話番号 -->
         <div class="f-row">
           <label class="f-lbl" for="h-tel">
@@ -724,12 +884,10 @@ body #flow .fl-step-desc{font-size:16px!important;line-height:1.65!important;col
       </div>
 
       <!-- 住所 -->
-<fieldset class="f-row f-address-group"><legend class="f-lbl"><span class="f-lbl-icon"><svg viewbox="0 0 24 24" fill="none" stroke="#06C167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>店舗住所<span class="f-req">必須</span></legend>
- <div class="f-address-top"><div class="f-address-postal"><label class="f-address-label" for="m-zip">郵便番号</label><input class="f-input" type="text" id="m-zip" name="zip" placeholder="160-0000" autocomplete="postal-code" inputmode="numeric" maxlength="8" required></div>
- <div><label class="f-address-label" for="m-pref">都道府県</label><input class="f-input f-input-auto" type="text" id="m-pref" name="pref" placeholder="都道府県" autocomplete="address-level1" readonly tabindex="-1"></div>
- <div><label class="f-address-label" for="m-city">市区町村</label><input class="f-input f-input-auto" type="text" id="m-city" name="city" placeholder="市区町村" autocomplete="address-level2" readonly tabindex="-1"></div></div>
- <div class="f-address-street"><label class="f-address-label" for="m-address2">丁目・番地</label><input class="f-input" type="text" id="m-address2" name="address2" placeholder="例）1-2-3" autocomplete="address-line1" required></div>
-</fieldset>
+<fieldset class="f-row f-address-group f-address-separated"><legend class="f-lbl">店舗住所<span class="f-req">必須</span></legend>
+<div class="f-address-postal"><label class="f-lbl" for="m-zip">店舗の郵便番号<span class="f-req">必須</span></label><input class="f-input" type="text" id="m-zip" name="zip" placeholder="例）160-0000" autocomplete="postal-code" inputmode="numeric" maxlength="8" required></div>
+<div class="f-address-combined"><label class="f-lbl" for="m-address-display">店舗の住所<span class="f-req">必須</span></label><input class="f-input f-address-display" id="m-address-display" type="text" readonly placeholder="郵便番号から自動反映されます" aria-describedby="m-address-help"><span class="f-address-source" hidden><input class="f-input f-input-auto" type="text" id="m-pref" name="pref" placeholder="都道府県" autocomplete="address-level1" readonly tabindex="-1"><input class="f-input f-input-auto" type="text" id="m-city" name="city" placeholder="市区町村" autocomplete="address-level2" readonly tabindex="-1"></span><span class="f-address-help" id="m-address-help">都道府県・市区町村は自動入力されます</span></div>
+<div class="f-address-street"><label class="f-lbl" for="m-address2">丁目・番地<span class="f-req">必須</span></label><input class="f-input" type="text" id="m-address2" name="address2" placeholder="例）1-2-3" autocomplete="address-line1" required></div></fieldset>
 <!-- 電話番号 -->
       <div class="f-row">
         <label class="f-lbl" for="m-tel">
@@ -849,7 +1007,7 @@ body #flow .fl-step-desc{font-size:16px!important;line-height:1.65!important;col
       </div>
       <div class="rs-body">
         <span class="rs-badge">理由1</span>
-        <p class="rs-heading">月額・固定費0円！<br>売れた分だけの手数料で加盟店スタート</p>
+        <p class="rs-heading"><span class="lp-key-benefit">月額・固定費0円！</span><br>売れた分だけの手数料で加盟店スタート</p>
         <p class="rs-desc">月額・固定費は0円です売上が発生した分だけ手数料がかかるためコストを抑えながら気軽にデリバリーを始められます</p>
       </div>
     </li>
@@ -860,7 +1018,7 @@ body #flow .fl-step-desc{font-size:16px!important;line-height:1.65!important;col
       </div>
       <div class="rs-body">
         <span class="rs-badge">理由2</span>
-        <p class="rs-heading">解約金0円だから安心して始められる！</p>
+        <p class="rs-heading"><span class="lp-key-benefit">解約金0円</span>だから安心して始められる！</p>
         <p class="rs-desc">解約金や違約金は一切不要サービスが合わなければいつでも利用を終了できるためリスクを抑えて Uber Eats を導入できます</p>
       </div>
     </li>
@@ -875,7 +1033,7 @@ body #flow .fl-step-desc{font-size:16px!important;line-height:1.65!important;col
         <p class="rs-desc">配達スタッフの確保や車両の購入は必要ありませんUber Eats ではタブレットのレンタルも可能なためタブレット1台あれば出店後すぐにデリバリーを始められます</p>
       </div>
     </li>
-    <li class="rs-note-item">※ キャンペーン特典は全国共通ですタブレットの提供条件等はお問い合わせ時にご案内します</li>
+    
 
   </ul>
 </section>
@@ -1122,7 +1280,7 @@ body #flow .fl-step-desc{font-size:16px!important;line-height:1.65!important;col
      ACHIEVEMENTS（FlagKの出店サポート実績）
      ============================================================ -->
 <section class="ac" id="achievements" data-section="achievements">
-  <h2 class="ac-title"><span class="ac-title-line">選ばれ続ける</span><span class="ac-title-line">Uber Eats出店サポート実績</span></h2>
+  <h2 class="ac-title"><span class="ac-title-line">選ばれ続ける</span><span class="ac-title-line">Uber Eats<br class="lp-mobile-break">出店サポート実績</span></h2>
   <p class="ac-lead">Uber Eats（ウーバーイーツ）は北海道から沖縄まで店舗のエリア・業態に合わせて出店申請から掲載準備までご案内します</p>
   <div class="ac-industry-examples">
     <p class="ac-industry-label">対応業態の例</p>
@@ -1412,7 +1570,7 @@ body #flow .fl-step-desc{font-size:16px!important;line-height:1.65!important;col
       <details class="fq-item">
         <summary id="faq-preparation"><span class="fq-q">オーダーを受付けるために何か準備するものはありますか？</span><span class="fq-icon"></span></summary>
         <div class="fq-a">
-          <p>オーダー受付専用タブレット端末とデリバリー用の容器をご用意頂く必要がありますタブレットに関してはレンタルでご用意することも可能ですのでお気軽にご相談ください<small>※キャンペーン特典は全国共通ですタブレットの提供条件等はお問い合わせ時にご案内します</small></p>
+          <p>オーダー受付専用タブレット端末とデリバリー用の容器をご用意頂く必要がありますタブレットに関してはレンタルでご用意することも可能ですのでお気軽にご相談ください</p>
         </div>
       </details>
     </li>
@@ -1668,5 +1826,10 @@ body #flow .fl-step-desc{font-size:16px!important;line-height:1.65!important;col
 const update=()=>{const header=document.querySelector('.hd');document.body.classList.toggle('campaign-passed',campaign.getBoundingClientRect().bottom<=(header?header.getBoundingClientRect().bottom:0));pending=false};
 const schedule=()=>{if(!pending){pending=true;requestAnimationFrame(update)}};
 addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);addEventListener('pageshow',schedule);update();})();
+</script><script id="combined-address-display">
+(()=>{for(const prefix of ['h','m']){const zip=document.getElementById(prefix+'-zip'),pref=document.getElementById(prefix+'-pref'),city=document.getElementById(prefix+'-city'),display=document.getElementById(prefix+'-address-display');if(!zip||!pref||!city||!display)continue;
+const sync=()=>{display.value=pref.value+city.value};const form=zip.form;
+zip.addEventListener('input',()=>{pref.value='';city.value='';display.value=''});
+form.addEventListener('input',sync);form.addEventListener('change',sync);form.addEventListener('reset',()=>requestAnimationFrame(sync));addEventListener('pageshow',sync);sync();}})();
 </script></body>
 </html>
