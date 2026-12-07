@@ -133,6 +133,25 @@ html body.direction-plain #cp-float,html body.direction-plain #cp-mfloat,html bo
 }
 @media(min-width:621px) and (max-width:899px){.oi-mobile-br{display:none}.oi-zero-lead{font-size:31px}.oi-hero-inner{max-width:650px}.oi-gift-value strong{font-size:48px}}
 @media(max-width:350px){.oi-zero-lead{font-size:24px}.oi-zero>strong{font-size:153px}.oi-free-grid p{font-size:11px}.oi-free-grid strong{font-size:22px}.oi-gift-value strong{font-size:29px}.oi-gift-value span{font-size:10px}.oi-campaign h2{font-size:27px}.oi-gift-label{font-size:12px}}
+</style><style id="oi-photo-gift-style">
+#hero.oi-hero{background:#102a20;color:#fff}
+#hero .oi-photo{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0}
+#hero .oi-photo .hv2-bg{width:100%;height:100%;max-width:none;object-fit:cover;object-position:center}
+#hero .oi-photo-shade{position:absolute;inset:0;z-index:0;background:linear-gradient(120deg,rgba(0,22,13,.85),rgba(0,18,10,.66) 55%,rgba(0,16,9,.8))}
+#hero .oi-service,#hero h1,#hero .oi-zero-lead,#hero .oi-zero,#hero .oi-hero-support,#hero .oi-hero-note{color:#fff}
+#hero .oi-service{color:#e9f2eb}#hero .oi-hero-note{color:#dce7de}
+#hero .oi-confetti{z-index:1;opacity:.7}
+#hero .oi-free-grid{gap:23px;margin-top:38px}
+#hero .oi-free-grid>div{position:relative;overflow:visible;border:2px solid #c49a43;border-radius:0;background:linear-gradient(120deg,#fff2c5,#fffbee 45%,#f0d48e);color:#a8252d;padding:23px 8px 15px}
+#hero .oi-free-grid>div::before{content:'';position:absolute;top:-3px;left:-4px;right:-4px;height:11px;background:linear-gradient(90deg,#aa1d28,#d54141,#a91c27);border-bottom:2px solid #8c1720;z-index:2}
+#hero .oi-free-grid p,#hero .oi-free-grid strong{position:relative;color:#a8252d;text-shadow:none}
+#hero .oi-free-grid strong{margin-top:5px}
+#hero .oi-free-bow{position:absolute;top:-28px;left:calc(50% - 32px);width:64px;height:26px;display:flex;align-items:flex-end;justify-content:center;color:#c83038;z-index:2}
+#hero .oi-free-bow i{display:block;width:30px;height:22px;border:5px solid currentColor;border-radius:65% 65% 0 65%;transform:rotate(12deg)}
+#hero .oi-free-bow i+i{border-radius:65% 65% 65% 0;transform:rotate(-12deg)}
+#hero .oi-free-bow b{position:absolute;left:26px;bottom:-2px;width:13px;height:13px;background:currentColor;border-radius:2px}
+@media(max-width:899px){#hero .oi-photo .hv2-bg{object-position:center}#hero .oi-photo-shade{background:linear-gradient(160deg,rgba(0,20,12,.83),rgba(0,15,9,.72))}#hero .oi-free-grid{gap:12px;margin-top:32px}#hero .oi-free-grid>div{padding:19px 3px 12px}#hero .oi-free-grid>div::before{left:-3px;right:-3px;height:9px}#hero .oi-free-bow{transform:scale(.75);transform-origin:bottom center}#hero .oi-free-grid p{font-size:12px}#hero .oi-free-grid strong{font-size:24px}}
+@media(max-width:350px){#hero .oi-free-grid{gap:9px}#hero .oi-free-grid p{font-size:11px}#hero .oi-free-grid strong{font-size:22px}}
 </style></head>
 <body id="page-top" class="has-consultation-fixed-header campaign-hero-visible preserve-service-header campaign-comparison compare-page direction-plain pc-form-in-view">
 <a class="skip-link" href="#main-content">本文へ移動する</a>
@@ -169,12 +188,16 @@ html body.direction-plain #cp-float,html body.direction-plain #cp-mfloat,html bo
 
 <main id="main-content" tabindex="-1">
 <section id="hero" class="oi-hero" data-section="hero" aria-labelledby="oi-hero-title">
- <div class="oi-confetti" aria-hidden="true"><i style="--x:12%;--y:16%;--r:12deg;--s:10px"></i><i style="--x:25%;--y:8%;--r:30deg;--s:7px"></i><i style="--x:79%;--y:15%;--r:-15deg;--s:10px"></i><i style="--x:89%;--y:33%;--r:30deg;--s:7px"></i><i style="--x:8%;--y:56%;--r:18deg;--s:12px"></i><i style="--x:19%;--y:77%;--r:-12deg;--s:7px"></i><i style="--x:84%;--y:66%;--r:38deg;--s:12px"></i><i style="--x:72%;--y:80%;--r:15deg;--s:7px"></i><i style="--x:28%;--y:56%;--r:25deg;--s:7px"></i><i style="--x:69%;--y:43%;--r:-10deg;--s:8px"></i><i style="--x:36%;--y:12%;--r:35deg;--s:6px"></i><i style="--x:92%;--y:83%;--r:-8deg;--s:6px"></i></div>
+ <picture class="oi-photo"><source type="image/avif" media="(max-width:768px)" srcset="images/ubereats-support/lp-15-mobile-720-20261107.avif"><source type="image/avif" media="(min-width:769px)" srcset="images/ubereats-support/lp-15-20261029.avif">
+        <source media="(max-width: 768px)" srcset="images/ubereats-support/lp-15-mobile-720.webp">
+    <img class="hv2-bg" src="images/ubereats-support/lp-15.webp" fetchpriority="high" alt="" width="1448" height="1086">
+  </source></picture><div class="oi-photo-shade" aria-hidden="true"></div>
+<div class="oi-confetti" aria-hidden="true"><i style="--x:12%;--y:16%;--r:12deg;--s:10px"></i><i style="--x:25%;--y:8%;--r:30deg;--s:7px"></i><i style="--x:79%;--y:15%;--r:-15deg;--s:10px"></i><i style="--x:89%;--y:33%;--r:30deg;--s:7px"></i><i style="--x:8%;--y:56%;--r:18deg;--s:12px"></i><i style="--x:19%;--y:77%;--r:-12deg;--s:7px"></i><i style="--x:84%;--y:66%;--r:38deg;--s:12px"></i><i style="--x:72%;--y:80%;--r:15deg;--s:7px"></i><i style="--x:28%;--y:56%;--r:25deg;--s:7px"></i><i style="--x:69%;--y:43%;--r:-10deg;--s:8px"></i><i style="--x:36%;--y:12%;--r:35deg;--s:6px"></i><i style="--x:92%;--y:83%;--r:-8deg;--s:6px"></i></div>
  <div class="oi-hero-inner">
   <p class="oi-service">一次代理店 FlagK の無料サポート</p>
   <h1 id="oi-hero-title">Uber Eatsの<br class="oi-mobile-br">出店申込・店舗登録</h1>
   <div class="oi-zero-block"><p class="oi-zero-lead">出店準備の<br class="oi-mobile-br"><strong>3つの費用が</strong></p><p class="oi-zero"><strong>0</strong><span>円</span></p></div>
-  <div class="oi-free-grid" aria-label="無料になる3つの費用"><div><p>初期導入費</p><strong>無料</strong></div><div><p>タブレット</p><strong>無料</strong></div><div><p>料理撮影</p><strong>無料</strong></div></div>
+  <div class="oi-free-grid" aria-label="無料になる3つの費用"><div><div class="oi-free-bow" aria-hidden="true"><i></i><i></i><b></b></div><p>初期導入費</p><strong>無料</strong></div><div><div class="oi-free-bow" aria-hidden="true"><i></i><i></i><b></b></div><p>タブレット</p><strong>無料</strong></div><div><div class="oi-free-bow" aria-hidden="true"><i></i><i></i><b></b></div><p>料理撮影</p><strong>無料</strong></div></div>
   <p class="oi-hero-support">出店条件の確認から、申込・店舗登録まで。<br>FlagKが無料でサポートします。</p>
   <a class="oi-cta" href="#mobile-form" data-new-store-entry="true">Uber Eatsの出店を申し込む</a>
   <p class="oi-hero-note">※特典の適用には条件があります。</p>
