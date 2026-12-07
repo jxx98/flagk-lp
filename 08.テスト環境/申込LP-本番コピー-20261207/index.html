@@ -950,6 +950,75 @@ body #name-change-guide .rd-change-footnote{font-size:12px!important;line-height
  #faq .faq-answer-letter{top:16px;left:16px}
 }
 @media(min-width:769px) and (max-width:1099px){#reasons .rs-body{padding:0 0 0 22px}}
+</style><style id="detailed-review-refinements">
+/* Shorter introduction and centered native disclosure labels. */
+body #name-change-guide .rd-kicker{font-size:12px!important;letter-spacing:.02em;margin-bottom:10px}
+body #name-change-guide #ng-title{font-size:32px!important;line-height:1.35!important;margin-bottom:14px}
+body #name-change-guide .rd-intro{max-width:none;font-size:16px!important;line-height:1.6!important;text-wrap:wrap}
+#name-change-guide .rd-change-heading{gap:10px;margin-bottom:24px}
+#name-change-guide .ng-details>summary,#campaign-breakdown .oi-details>summary{position:relative;list-style:none;text-align:center;display:block;padding:16px 36px;cursor:pointer}
+#name-change-guide .ng-details>summary::-webkit-details-marker,#campaign-breakdown .oi-details>summary::-webkit-details-marker{display:none}
+#name-change-guide .ng-details>summary::marker,#campaign-breakdown .oi-details>summary::marker{content:''}
+#name-change-guide .ng-details>summary::after,#campaign-breakdown .oi-details>summary::after{content:'＋';position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:20px;line-height:1;color:#007c43}
+#name-change-guide .ng-details[open]>summary::after,#campaign-breakdown .oi-details[open]>summary::after{content:'−'}
+#campaign-breakdown .oi-details>summary::after{color:#86342d}
+#campaign-breakdown .oi-details>summary::before{display:none;content:none}
+/* Larger gift seals retain their own strip beside the amount. */
+#campaign-breakdown .certificate-seal{width:48px;height:48px;font-size:13px;flex-shrink:0}
+#campaign-breakdown .certificate-ornament{width:54px;left:12px}
+#campaign-breakdown .certificate-copy{padding-left:76px}
+body #flow .fl-sub{max-width:none;white-space:nowrap;font-size:16px!important}
+#flow .fl-cta-label{min-width:0;flex:1;text-align:center;text-wrap:balance}
+#partner-banner .cs-cta-icon-ring{width:160px;height:110px;background:none;border:0;border-radius:0;box-shadow:none}
+#partner-banner .cs-cta-icon-ring>img{display:block;width:160px;height:auto;max-height:110px;object-fit:contain}
+#partner-banner .cs-cta-icon-outer{margin-bottom:12px}
+.fl-sub-short,.review-banner-break{display:none}
+#reasons .rs-title-logo{display:block;margin:0 auto 14px;line-height:1}
+#reasons .rs-title-logo img{width:160px;height:auto;display:block;margin:auto}
+body #partner-banner .cs-banner-text{font-size:24px!important;line-height:1.5!important}
+body #partner-banner .cs-card-desc{padding-left:12px;margin-top:12px}
+/* A continuous grid, with shared row rules and no gaps. */
+body #compare .rd-compare-table{width:100%;table-layout:fixed;border-collapse:collapse;border-spacing:0;font-size:15px;line-height:1.6;margin:0}
+body #compare .rd-compare-table :is(.cmp-head,.cmp-row){display:table-row;box-shadow:none;background:none;border:0;border-radius:0;margin:0;padding:0}
+body #compare .rd-compare-table :is(.cmp-h,.cmp-c){display:table-cell;float:none;min-width:0;width:auto;border:1px solid #c9ded2;border-radius:0;padding:16px 14px;text-align:left;vertical-align:middle;font-size:15px;line-height:1.6;overflow-wrap:anywhere}
+body #compare .rd-compare-table .cmp-h{font-weight:700}
+body #compare .rd-compare-table .cmp-h--item{background:#f6faf7}
+body #compare .rd-compare-table .cmp-h--off{background:#f2f3f2}
+body #compare .rd-compare-table .cmp-h--fk{background:#007c43;color:#fff}
+body #compare .rd-compare-table .cmp-c--item{background:#f6faf7}
+body #compare .rd-compare-table .cmp-c--off{background:#fff}
+body #compare .rd-compare-table .cmp-c--fk{background:#eff8f3}
+body #compare .rd-comparison-body>.rd-small{text-align:center}
+/* Plain answer letter and no blank band beneath the copyright. */
+#faq .faq-answer-letter{background:none;border:0;border-radius:0;color:#007c43}
+body footer.ft{padding-bottom:20px!important;margin-bottom:0}
+@media(max-width:899px){
+ body.direction-plain{padding-bottom:0!important}
+ body #name-change-guide #ng-title{font-size:28px!important;line-height:1.4!important;margin-bottom:12px}
+ body #name-change-guide .rd-intro{font-size:15px!important}
+ body #name-change-guide .rd-change-footnote{font-size:11px!important}
+ body #flow .fl-sub{font-size:15px!important}
+ #reasons .rs-title-logo img{width:138px}
+ body #partner-banner .cs-banner-text{font-size:clamp(18px,3.5vw,22px)!important;line-height:1.5!important}
+ #partner-banner .cs-banner-inner{grid-template-columns:24px minmax(0,1fr) 24px;gap:10px}
+ #partner-banner .cs-banner-leaf svg{width:24px;height:20px}
+ body #compare .rd-compare-table :is(.cmp-h,.cmp-c){font-size:12px;padding:12px 8px;line-height:1.6}
+ body.footer-in-view .mb-bar{display:none!important}
+}
+@media(max-width:720px){
+ #campaign-breakdown .certificate-seal{width:36px;height:36px;font-size:11px}
+ #campaign-breakdown .certificate-ornament{width:34px;left:7px}
+ #campaign-breakdown .certificate-copy{padding-left:44px;padding-right:6px}
+}
+@media(max-width:559px){.fl-sub-full{display:none}.fl-sub-short{display:inline}body #flow .fl-sub{font-size:14px!important}}
+@media(max-width:479px){.review-banner-break{display:block}}
+@media(max-width:359px){
+ #campaign-breakdown .certificate-seal{width:32px;height:32px;font-size:10px}
+ #campaign-breakdown .certificate-ornament{width:30px;left:5px}
+ #campaign-breakdown .certificate-copy{padding-left:40px;padding-right:5px}
+ #campaign-breakdown .certificate-value strong{font-size:26px}
+ body #compare .rd-compare-table :is(.cmp-h,.cmp-c){padding:10px 6px}
+}
 </style></head>
 <body id="page-top" class="has-consultation-fixed-header campaign-hero-visible preserve-service-header campaign-comparison compare-page direction-plain pc-form-in-view">
 <a class="skip-link" href="#main-content">本文へ移動する</a>
@@ -1088,7 +1157,7 @@ body #name-change-guide .rd-change-footnote{font-size:12px!important;line-height
   <h2 id="breakdown-title">うれしい特典を<br class="oi-mobile-br">プレゼント</h2>
   <p class="oi-campaign-total"><span>クーポン・広告 合計</span><strong>20,000<small>円分</small></strong></p>
   <div class="oi-gifts oi-certificates"><article class="foil-certificate"><div class="certificate-ornament" aria-hidden="true"><span class="certificate-seal">特典</span></div><div class="certificate-copy"><p class="certificate-label">クーポン</p><p class="certificate-value"><strong>10,000</strong><span>円分</span></p></div><div class="certificate-corner" aria-hidden="true"></div></article><span class="oi-gift-plus" aria-hidden="true">＋</span><article class="foil-certificate"><div class="certificate-ornament" aria-hidden="true"><span class="certificate-seal">特典</span></div><div class="certificate-copy"><p class="certificate-label">上位表示広告</p><p class="certificate-value"><strong>10,000</strong><span>円分</span></p></div><div class="certificate-corner" aria-hidden="true"></div></article></div>
-<p class="oi-campaign-support">出店準備から、出店後の集客まで。<br class="oi-mobile-br">まとめてサポート。</p>
+<p class="oi-campaign-support">出店準備から、出店後の集客まで<br class="oi-mobile-br">まとめてサポート</p>
   <a class="oi-cta" href="#mobile-form" data-new-store-entry="true">この特典で出店を申し込む</a>
   <p class="oi-condition">※特典の適用には条件があります。</p>
   <details class="oi-details"><summary>出店特典の内訳を見る</summary><div class="oi-details-body"><div class="oi-benefit-summary"><ul class="oi-benefit-components"><li><span>出店準備費用の無料化</span><strong>51,000<span>円分</span></strong></li><li><span>クーポン・広告の特典</span><strong>20,000<span>円分</span></strong></li></ul><p class="oi-benefit-sum"><span>合計</span><strong><small>最大</small>71,000<span>円相当</span></strong><span>の出店特典</span></p></div><table aria-label="出店準備費用の比較"><thead><tr><th scope="col">項目</th><th scope="col">通常手配</th><th scope="col">特典適用</th></tr></thead><tbody>
@@ -1191,7 +1260,7 @@ body #name-change-guide .rd-change-footnote{font-size:12px!important;line-height
   <p class="fl-eyebrow"><span class="fl-eyebrow-inner">Uber Eats出店申込は<strong class="fl-key-point">最短5分</strong>で受付完了</span></p>
   <h2 class="fl-title"><span class="fl-title-sp">出店申込から<br>店舗登録までの流れ</span><span class="fl-title-pc">Uber Eatsの出店申込から店舗登録までの流れ</span></h2>
   <div class="fl-title-bar"></div>
-  <p class="fl-sub">はじめての方でも安心！担当者が丁寧にサポートいたします。</p>
+  <p class="fl-sub"><span class="fl-sub-full">はじめての方でも安心！担当者が丁寧にサポートいたします。</span><span class="fl-sub-short">はじめてでも安心！担当者がサポート</span></p>
 
   <div class="fl-steps">
 
@@ -1239,8 +1308,8 @@ body #name-change-guide .rd-change-footnote{font-size:12px!important;line-height
 
   </div><!-- /fl-steps -->
 
-  <a href="tel-reservation/#form" class="fl-cta">
-    出店について問い合わせる<span class="fl-cta-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m9 6 6 6-6 6"></path></svg></span>
+  <a href="#mobile-form" class="fl-cta" data-new-store-entry="true">
+    <span class="fl-cta-label">Uber Eats出店申込フォームはこちら</span><span class="fl-cta-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m9 6 6 6-6 6"></path></svg></span>
   </a>
 
 
@@ -1253,7 +1322,7 @@ body #name-change-guide .rd-change-footnote{font-size:12px!important;line-height
      REASONS
      ============================================================ -->
 <section class="rs" id="reasons" data-section="reasons">
-  <h2 class="rs-title"><span class="rs-title-line">Uber Eatsへの</span><span class="rs-title-line">はじめての出店でも</span><span class="rs-title-line">安心な3つの理由</span></h2>
+  <h2 class="rs-title"><span class="rs-title-logo"><img src="images/ubereats-support/lp-32.svg" alt="Uber Eats" width="1388" height="499" loading="lazy" decoding="async"></span><span class="rs-title-line">はじめての出店でも</span><span class="rs-title-line">安心な3つの理由</span></h2>
   <ul class="rs-list">
 
     <li class="rs-card">
@@ -1303,61 +1372,7 @@ body #name-change-guide .rd-change-footnote{font-size:12px!important;line-height
 <article class="rd-support-card"><span class="rd-index">SUPPORT 02</span><h3>手続きを進める</h3><p class="rd-card-tag">申込・店舗登録</p><p>必要な準備を整え、<br>申請手続きから店舗登録まで対応します。</p><span class="rd-card-foot">出店準備・登録手続きをまとめて代行</span></article>
 <article class="rd-support-card"><span class="rd-index">SUPPORT 03</span><h3>掲載を整える</h3><p class="rd-card-tag">掲載開始に向けた準備</p><p>メニューの選定・シート作成<br>写真サイズの調整などをお手伝いします。</p><span class="rd-card-foot">メニュー・写真の準備もサポート</span></article>
 </div>
-<details class="rd-comparison"><summary>Uber Eats公式への直接申請との違いを見る<span aria-hidden="true">＋</span></summary><div class="rd-comparison-body"><div class="cmp-table">
-
-    <div class="cmp-head">
-      <div class="cmp-h cmp-h--item">項目</div>
-      <div class="cmp-h cmp-h--off">Uber Eats公式へ直接申請</div>
-      <div class="cmp-h cmp-h--fk">FlagK（一次代理店）</div>
-    </div>
-
-    <div class="cmp-row">
-      <div class="cmp-c cmp-c--item">
-        <span class="cmp-item-label">出店申請の準備</span>
-      </div>
-      <div class="cmp-c cmp-c--off"><span class="cmp-c-label">公式</span>必要な情報・書類を自分で確認</div>
-      <div class="cmp-c cmp-c--fk">
-        <span class="cmp-c-label">FlagK</span>
-        <span class="cmp-fk-text">必要な準備を整理し、申請をサポート</span>
-      </div>
-    </div>
-
-    <div class="cmp-row">
-      <div class="cmp-c cmp-c--item">
-        <span class="cmp-item-label">キャンペーン</span>
-      </div>
-      <div class="cmp-c cmp-c--off"><span class="cmp-c-label">公式</span>適用条件を自分で確認</div>
-      <div class="cmp-c cmp-c--fk">
-        <span class="cmp-c-label">FlagK</span>
-        <span class="cmp-fk-text">対象条件を確認し、ご案内</span>
-      </div>
-    </div>
-
-    <div class="cmp-row">
-      <div class="cmp-c cmp-c--item">
-        <span class="cmp-item-label">不明点への対応</span>
-      </div>
-      <div class="cmp-c cmp-c--off"><span class="cmp-c-label">公式</span>自分で調査</div>
-      <div class="cmp-c cmp-c--fk">
-        <span class="cmp-c-label">FlagK</span>
-        <span class="cmp-fk-text">専任担当に相談できる</span>
-      </div>
-    </div>
-
-    <!-- PC比較表：掲載開始後の質問対応 -->
-    <div class="cmp-row">
-      <div class="cmp-c cmp-c--item">
-        <span class="cmp-item-label">掲載開始後の質問</span>
-      </div>
-      <div class="cmp-c cmp-c--off"><span class="cmp-c-label">公式</span>問い合わせ先を自分で確認</div>
-      <div class="cmp-c cmp-c--fk">
-        <span class="cmp-c-label">FlagK</span>
-        <span class="cmp-fk-text">掲載・導入に関する簡単な質問にも対応</span>
-      </div>
-    </div>
-    <!-- PC比較表の掲載開始後の質問対応ここまで -->
-
-  </div><div class="cmp-note">
+<details class="rd-comparison"><summary>Uber Eats公式への直接申請との違いを見る<span aria-hidden="true">＋</span></summary><div class="rd-comparison-body"><div class="cmp-table"><table class="rd-compare-table" aria-label="Uber Eats公式への直接申請とFlagKのサポート比較"><colgroup><col style="width:27%"><col style="width:32%"><col style="width:41%"></colgroup><thead><tr class="cmp-head"><th class="cmp-h cmp-h--item" scope="col">項目</th><th class="cmp-h cmp-h--off" scope="col">Uber Eats公式へ直接申請</th><th class="cmp-h cmp-h--fk" scope="col">FlagK（一次代理店）</th></tr></thead><tbody><tr class="cmp-row"><th class="cmp-c cmp-c--item" scope="row">出店申請の準備</th><td class="cmp-c cmp-c--off">必要な情報・書類を自分で確認</td><td class="cmp-c cmp-c--fk"><span class="cmp-fk-text">必要な準備を整理し、申請をサポート</span></td></tr><tr class="cmp-row"><th class="cmp-c cmp-c--item" scope="row">キャンペーン</th><td class="cmp-c cmp-c--off">適用条件を自分で確認</td><td class="cmp-c cmp-c--fk"><span class="cmp-fk-text">対象条件を確認し、ご案内</span></td></tr><tr class="cmp-row"><th class="cmp-c cmp-c--item" scope="row">不明点への対応</th><td class="cmp-c cmp-c--off">自分で調査</td><td class="cmp-c cmp-c--fk"><span class="cmp-fk-text">専任担当に相談できる</span></td></tr><tr class="cmp-row"><th class="cmp-c cmp-c--item" scope="row">掲載開始後の質問</th><td class="cmp-c cmp-c--off">問い合わせ先を自分で確認</td><td class="cmp-c cmp-c--fk"><span class="cmp-fk-text">掲載・導入に関する簡単な質問にも対応</span></td></tr></tbody></table></div><div class="cmp-note">
     <span class="cmp-note-icon"><svg viewbox="0 0 24 24" fill="none" stroke="#06C167" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l7.5 3v6c0 4.6-3.2 8.4-7.5 10-4.3-1.6-7.5-5.4-7.5-10v-6z"></path><path d="M8.8 12.2l2.2 2.2 4.2-4.4"></path></svg></span>
     <div class="cmp-note-body">
       <p class="cmp-note-title">ご契約は<em>Uber Eats公式</em>との<em>直接契約</em>です</p>
@@ -1377,7 +1392,7 @@ body #name-change-guide .rd-change-footnote{font-size:12px!important;line-height
 <svg class="rd-circle-track" viewBox="0 0 500 500" aria-hidden="true"><circle cx="250" cy="250" r="183" fill="#fff" stroke="none"/><circle cx="250" cy="250" r="195" fill="none" stroke="#a6d9bc" stroke-width="20"/><path d="M250 55A195 195 0 0 1 435.5 189.7M364.6 407.8A195 195 0 0 1 64.5 189.7" fill="none" stroke="#007c43" stroke-width="20"/><defs><clipPath id="rd-circle-chevron-clip"><path d="M250 43a207 207 0 1 1 0 414a207 207 0 1 1 0-414Z M250 67a183 183 0 1 1 0 366a183 183 0 1 1 0-366Z" fill="#000" stroke="none" clip-rule="evenodd" fill-rule="evenodd"/></clippath></defs><g clip-path="url(#rd-circle-chevron-clip)" fill="none" stroke="#fff" stroke-width="5"><path d="m-8-18 16 18-16 18" transform="translate(364.6 92.2) rotate(36)"/><path d="m-8-18 16 18-16 18" transform="translate(435.5 310.3) rotate(108)"/><path d="m-8-18 16 18-16 18" transform="translate(250 445) rotate(180)"/><path d="m-8-18 16 18-16 18" transform="translate(64.5 310.3) rotate(252)"/></g></svg>
 <div class="rd-circle-center"><span>面倒な実務は</span><strong>FlagKへ</strong><small>まとめてお任せ</small></div>
 <ol class="rd-circle-stages"><li class="rd-circle-node rd-circle-owner rd-circle-node-1"><span class="rd-circle-order">01</span><strong>情報・書類の<br>ご提供</strong><small>店舗様</small></li><li class="rd-circle-node rd-circle-team rd-circle-node-2"><span class="rd-circle-order">02</span><strong>メニュー<br>情報の整理</strong><small>FlagK</small></li><li class="rd-circle-node rd-circle-owner rd-circle-node-3"><span class="rd-circle-order">03</span><strong>申請内容の<br>ご確認</strong><small>店舗様</small></li><li class="rd-circle-node rd-circle-team rd-circle-node-4"><span class="rd-circle-order">04</span><strong>申請・<br>店舗登録</strong><small>FlagK</small></li><li class="rd-circle-node rd-circle-team rd-circle-node-5"><span class="rd-circle-order">05</span><strong>写真・<br>掲載準備</strong><small>FlagK</small></li></ol>
-</div><p class="rd-circle-caption">掲載メニューの選定・メニューシートの作成・<br>写真サイズの調整までサポートします。</p></div></div>
+</div></div></div>
 <div class="rd-launch"><span>準備・登録が完了したら</span><strong>Uber Eatsで出店開始へ</strong></div>
 </div></section>
 
@@ -1388,7 +1403,7 @@ body #name-change-guide .rd-change-footnote{font-size:12px!important;line-height
   <h2 class="ac-title"><span class="ac-title-line">選ばれ続ける</span><span class="ac-title-line">Uber Eats<br class="lp-mobile-break">出店サポート実績</span></h2>
   <p class="ac-lead">Uber Eats（ウーバーイーツ）は北海道から沖縄まで。店舗のエリア・業態に合わせて、出店申請から掲載準備までご案内します。</p>
   <div class="ac-industry-examples">
-    <p class="ac-industry-label">対応業態の例</p>
+    <p class="ac-industry-label">飲食店のジャンル例</p>
     <ul aria-label="対応業態の例">
       <li>ラーメン</li><li>カフェ</li><li>居酒屋</li><li>焼肉</li><li>弁当・惣菜</li><li>パン屋</li><li>中華</li><li>イタリアン</li>
     </ul>
@@ -1410,7 +1425,7 @@ body #name-change-guide .rd-change-footnote{font-size:12px!important;line-height
     </div>
     <div class="ac-kpi">
       <span class="ac-kpi-icon"><img src="images/lp-icons-generated/all-cuisines-v1-optimized.webp" alt="" width="200" height="200" loading="lazy" decoding="async"></span>
-      <span class="ac-kpi-label">対応業態</span>
+      <span class="ac-kpi-label">飲食店のジャンル</span>
       <span class="ac-kpi-num">オールジャンル対応</span>
       <p class="ac-kpi-note">※営業許可・業態ごとの条件を個別に確認します。</p>
     </div>
@@ -1428,7 +1443,7 @@ body #name-change-guide .rd-change-footnote{font-size:12px!important;line-height
   <div class="cs-banner">
     <div class="cs-banner-inner">
       <span class="cs-banner-leaf"><svg width="44" height="28" viewbox="0 0 44 28" fill="none"><path d="M38 14 Q30 14 22 14" stroke="#ffe24c" stroke-width="1.5" stroke-linecap="round"></path><ellipse cx="31" cy="7" rx="7" ry="2.8" fill="#ffe24c" transform="rotate(-35 31 7)"></ellipse><ellipse cx="24" cy="5" rx="7" ry="2.8" fill="#ffe24c" transform="rotate(-50 24 5)"></ellipse><ellipse cx="31" cy="21" rx="7" ry="2.8" fill="#ffe24c" transform="rotate(35 31 21)"></ellipse><ellipse cx="24" cy="23" rx="7" ry="2.8" fill="#ffe24c" transform="rotate(50 24 23)"></ellipse></svg></span>
-      <p class="cs-banner-text">Uber Eats の一次代理店として<br>出店から運用までしっかりサポートします。</p>
+      <p class="cs-banner-text">Uber Eats の一次代理店として<br>出店から運用まで<br class="review-banner-break">しっかりサポートします。</p>
       <span class="cs-banner-leaf"><svg width="44" height="28" viewbox="0 0 44 28" fill="none"><path d="M6 14 Q14 14 22 14" stroke="#ffe24c" stroke-width="1.5" stroke-linecap="round"></path><ellipse cx="13" cy="7" rx="7" ry="2.8" fill="#ffe24c" transform="rotate(35 13 7)"></ellipse><ellipse cx="20" cy="5" rx="7" ry="2.8" fill="#ffe24c" transform="rotate(50 20 5)"></ellipse><ellipse cx="13" cy="21" rx="7" ry="2.8" fill="#ffe24c" transform="rotate(-35 13 21)"></ellipse><ellipse cx="20" cy="23" rx="7" ry="2.8" fill="#ffe24c" transform="rotate(-50 20 23)"></ellipse></svg></span>
     </div>
   </div>
@@ -1438,37 +1453,36 @@ body #name-change-guide .rd-change-footnote{font-size:12px!important;line-height
       <div class="cs-card">
         <div class="cs-card-right">
           <p class="cs-card-title">多くの飲食店に選ばれているサービス</p>
-          <p class="cs-card-desc"><strong>全国約11万以上</strong>の飲食店が導入。<br>多くの店舗に選ばれているサービスだからこそ、<br>初めてのデリバリー導入でも安心して始められます。</p>
+          <p class="cs-card-desc"><strong>全国約11万以上</strong>の飲食店が導入。多くの店舗に選ばれているサービスだからこそ、初めてのデリバリー導入でも安心して始められます。</p>
         </div>
       </div>
       <div class="cs-card">
         <div class="cs-card-right">
           <p class="cs-card-title">新しいお客様との接点を拡大</p>
-          <p class="cs-card-desc">月間注文者数400万人。<br>店舗の認知拡大や新規顧客の獲得など、<br>集客機会の拡大が期待できます。</p>
+          <p class="cs-card-desc">月間注文者数400万人。店舗の認知拡大や新規顧客の獲得など、集客機会の拡大が期待できます。</p>
         </div>
       </div>
       <div class="cs-card">
         <div class="cs-card-right">
           <p class="cs-card-title">あなたのお店も対象か確認可能</p>
-          <p class="cs-card-desc">Uber Eats は全国でサービスを展開しています。<br>エリアや店舗形態に応じて条件が異なるため、<br>店舗情報をもとにご案内いたします。</p>
+          <p class="cs-card-desc">Uber Eats は全国でサービスを展開しています。エリアや店舗形態に応じて条件が異なるため、店舗情報をもとにご案内いたします。</p>
         </div>
       </div>
     </div>
 
     <div class="cs-cta">
       <div class="cs-cta-icon-outer">
-        <div class="cs-cta-icon-ring"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.86 9.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012.77 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.69a16 16 0 006.29 6.29l1.06-1.06a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"></path></svg>
-        </div>
+        <div class="cs-cta-icon-ring"><img src="images/brand/flagk-mascot-official.webp" alt="FlagKのサポートキャラクター" width="640" height="427" loading="lazy" decoding="async"></div>
       </div>
       <p class="cs-cta-title"><span class="cs-cta-title-green">最短5分</span>でお申し込み</p>
       <div class="cs-cta-divider"><span class="cs-cta-divider-v">∨</span></div>
       <p class="cs-cta-sub">出店費用や利用可能な特典など、<br>お気軽にご相談ください。</p>
       <a href="#mobile-form" class="cs-cta-yb cs-cta-yb--mobile">
-        出店申込フォームへ<span class="cs-cta-yb-arrow">›</span>
+        まずは無料相談！<span class="cs-cta-yb-arrow">›</span>
       </a>
       <a href="tel-reservation/#form" class="cs-cta-yb cs-cta-yb--desktop">
         <svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0118 0v6"></path><path d="M21 19a2 2 0 01-2 2h-1a2 2 0 01-2-2v-3a2 2 0 012-2h3zM3 19a2 2 0 002 2h1a2 2 0 002-2v-3a2 2 0 00-2-2H3z"></path></svg>
-        出店申込フォームへ<span class="cs-cta-yb-arrow">›</span>
+        まずは無料相談！<span class="cs-cta-yb-arrow">›</span>
       </a>
     </div>
 
@@ -1596,9 +1610,9 @@ body #name-change-guide .rd-change-footnote{font-size:12px!important;line-height
      FAQ
      ============================================================ -->
 
-<section id="name-change-guide" class="rd-section rd-change" data-section="name_change_guide" aria-labelledby="ng-title"><div class="rd-inner"><div class="rd-change-heading"><div><p class="rd-kicker">すでにUber Eatsをご利用の店舗様へ</p><h2 id="ng-title">店舗名・屋号の変更も<br>FlagK<span class="rd-company">（弊社）</span>が代行</h2><p class="rd-intro">必要な情報・注意点のご案内から、<br>申請手続きまでまとめてサポートします。</p></div><p class="rd-change-footnote">※屋号・業態変更は、原則新規登録となります。</p></div>
+<section id="name-change-guide" class="rd-section rd-change" data-section="name_change_guide" aria-labelledby="ng-title"><div class="rd-inner"><div class="rd-change-heading"><div><p class="rd-kicker">Uber Eatsをご利用中の店舗様へ</p><h2 id="ng-title">店舗名・屋号の変更も<br>FlagKが代行</h2><p class="rd-intro">準備から申請までサポートします。</p></div><p class="rd-change-footnote">※屋号・業態変更は、原則新規登録となります。</p></div>
 <ol class="rd-change-steps"><li><span class="rd-index">STEP 01</span><h3>変更内容を確認</h3><p>屋号・業態の変更内容を確認し、<br>必要な事前確認を行います。</p></li><li><span class="rd-index">STEP 02</span><h3>必要書類をご案内</h3><p>営業許可証・変更届・新屋号を<br>確認できる資料をご案内します。</p></li><li><span class="rd-index">STEP 03</span><h3>新規登録の申請を代行</h3><p>必要書類が揃ったら、<br>新規登録の申請を進めます。</p></li></ol>
-<div class="rd-document-row"><h3>ご用意いただく書類</h3><ul><li>営業許可証</li><li>変更届</li><li>新しい屋号を確認できる資料</li></ul></div><details class="ng-details">
+<details class="ng-details">
         <summary>必要書類3点・ご相談時の確認事項</summary>
         <div class="ng-detail-body">
           <h3>ご用意いただく書類（3点）</h3>
@@ -1609,7 +1623,7 @@ body #name-change-guide .rd-change-footnote{font-size:12px!important;line-height
           <ul class="ng-notes"><li>※申請の可否や掲載開始時期は、内容を確認したうえでご案内します。</li></ul>
         </div>
       </details>
-<div class="rd-change-action"><a class="ng-cta" href="#mobile-form" data-ng-form-entry>店舗名の変更はこちら<span aria-hidden="true">→</span></a><p class="rd-small">ご相談後、担当者が変更内容を確認し、必要な手続きをご案内します。</p></div>
+<div class="rd-change-action"><a class="ng-cta" href="#mobile-form" data-ng-form-entry>店舗名の変更はこちら</a><p class="rd-small">ご相談後、担当者が変更内容を確認し、必要な手続きをご案内します。</p></div>
 </div></section>
 <section class="fq" id="faq" data-section="faq">
   <h2 class="fq-title">よくあるお問合せ</h2>
@@ -1908,5 +1922,7 @@ addEventListener('scroll',schedule,{passive:true});addEventListener('resize',sch
 const sync=()=>{display.value=pref.value+city.value};const form=zip.form;
 zip.addEventListener('input',()=>{pref.value='';city.value='';display.value=''});
 form.addEventListener('input',sync);form.addEventListener('change',sync);form.addEventListener('reset',()=>requestAnimationFrame(sync));addEventListener('pageshow',sync);sync();}})();
+</script><script id="footer-fixed-actions-visibility">
+(()=>{const footer=document.querySelector('footer.ft');if(!footer)return;new IntersectionObserver(entries=>{document.body.classList.toggle('footer-in-view',entries[0].isIntersecting)}).observe(footer)})();
 </script></body>
 </html>
