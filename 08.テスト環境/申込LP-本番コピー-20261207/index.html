@@ -535,19 +535,19 @@ body #flow .fl-step-desc{font-size:16px!important;line-height:1.65!important;col
 @media(max-width:359px){body #flow h2.fl-title{font-size:27px!important}#flow .fl-step{gap:5px 11px;padding:16px 15px 18px}body #flow .fl-step-title{font-size:18px!important}}
 </style><style id="refined-lower-sections">
 /* Shared visual language below the application flow. */
-body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq,#final-cta){--section-green:#007c43;--section-ink:#273d30;--section-copy:#38443c;--section-line:#bdd8c8;padding:60px 28px;background:#fff;color:var(--section-copy);border-bottom:1px solid #e0ebe4}
+body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq){--section-green:#007c43;--section-ink:#273d30;--section-copy:#38443c;--section-line:#bdd8c8;padding:60px 28px;background:#fff;color:var(--section-copy);border-bottom:1px solid #e0ebe4}
 body :is(#compare,#achievements,#faq){background:linear-gradient(180deg,#f3f9f5,#fff)}
 .lp-mobile-break{display:none}
-body :is(#reasons,#compare,#uniqueness,#achievements,#faq,#final-cta) h2{color:var(--section-green);font-size:36px!important;line-height:1.4!important;letter-spacing:.02em;margin:0 auto 24px;max-width:1040px;text-align:center}
-body :is(#reasons,#compare,#uniqueness,#achievements,#faq,#final-cta) h2::after{content:'';display:block;width:64px;height:2px;background:#06c167;margin:18px auto 0}
-body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq,#final-cta) :is(p,li,td){color:var(--section-copy)}
-body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq,#final-cta) :is(.rs-heading,.cs-card-title,.fc-card-title,h3){color:var(--section-green);font-size:20px!important;line-height:1.4!important;letter-spacing:0}
+body :is(#reasons,#compare,#uniqueness,#achievements,#faq) h2{color:var(--section-green);font-size:36px!important;line-height:1.4!important;letter-spacing:.02em;margin:0 auto 24px;max-width:1040px;text-align:center}
+body :is(#reasons,#compare,#uniqueness,#achievements,#faq) h2::after{content:'';display:block;width:64px;height:2px;background:#06c167;margin:18px auto 0}
+body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq) :is(p,li,td){color:var(--section-copy)}
+body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq) :is(.rs-heading,.cs-card-title,.fc-card-title,h3){color:var(--section-green);font-size:20px!important;line-height:1.4!important;letter-spacing:0}
 body :is(#compare,#uniqueness) :is(.cmp-title-sm,.uq-title-sm){font-size:18px!important;line-height:1.5!important;color:#52665a}
 body #compare .cmp-title-small,body #uniqueness .cmp-title-small{font-size:16px!important;color:#52665a}
-body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq,#final-cta) .lp-key-benefit{color:#b42532}
-body :is(#compare,#uniqueness,#achievements,#final-cta) :is(.cmp-lead,.uq-lead,.ac-lead,.fc-sub){max-width:760px;margin:0 auto 28px;font-size:16px!important;line-height:1.65!important;text-align:center}
-body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq,#final-cta) :is(.ac-cta,.cs-cta-yb,.ng-cta,.fc-btn){background:#ffe24c!important;color:#173b29!important;border:1px solid #efd03b;box-shadow:none;border-radius:7px;min-height:56px;font-size:16px;line-height:1.5;white-space:normal;text-align:center}
-body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq,#final-cta) :is(.ac-cta,.cs-cta-yb,.ng-cta,.fc-btn):hover{background:#ffea75!important}
+body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq) .lp-key-benefit{color:#b42532}
+body :is(#compare,#uniqueness,#achievements) :is(.cmp-lead,.uq-lead,.ac-lead,.fc-sub){max-width:760px;margin:0 auto 28px;font-size:16px!important;line-height:1.65!important;text-align:center}
+body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq) :is(.ac-cta,.cs-cta-yb,.ng-cta,.fc-btn){background:#ffe24c!important;color:#173b29!important;border:1px solid #efd03b;box-shadow:none;border-radius:7px;min-height:56px;font-size:16px;line-height:1.5;white-space:normal;text-align:center}
+body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq) :is(.ac-cta,.cs-cta-yb,.ng-cta,.fc-btn):hover{background:#ffea75!important}
 /* Reasons: consistent photo cards with readable text and natural height. */
 #reasons .rs-title-line{display:inline}
 #reasons .rs-title-line+.rs-title-line::before{content:' '}
@@ -623,16 +623,6 @@ body #faq .fq-q{color:#273d30;font-size:18px!important;line-height:1.5!important
 body #faq .fq-a p{font-size:16px!important;line-height:1.65!important}
 #faq .fq-a small{display:block;font-size:12px;line-height:1.6;margin-top:10px;color:#5c6c61}
 /* Final options: aligned icons and buttons, without floating ornaments. */
-body #final-cta{background:linear-gradient(180deg,#fff,#edf7f1)}
-body #final-cta .fc-eyebrow{color:#007c43;letter-spacing:.06em;font-size:14px;margin-bottom:14px}
-#final-cta .fc-cards{max-width:1120px;gap:20px;margin-top:30px}
-#final-cta .fc-card{border:1px solid #9bc3ac;border-radius:4px;background:#fff;box-shadow:none;padding:24px 20px;min-width:0}
-#final-cta .fc-card--featured{background:#f6fbf8}
-#final-cta .fc-card-icon{position:static;transform:none;width:56px;height:56px;margin:0 auto 18px;background:#007c43;box-shadow:none;border-radius:50%}
-#final-cta .fc-card-icon svg{width:28px;height:28px}
-#final-cta .fc-card-sep{border-top:1px solid #d4e6da;margin-bottom:16px}
-body #final-cta .fc-card-desc{font-size:16px!important;line-height:1.65!important;margin-bottom:20px}
-#final-cta .fc-btn{width:100%;margin-top:auto;padding:13px 12px}
 @media(min-width:769px) and (max-width:1099px){
  #reasons .rs-list{grid-template-columns:minmax(0,1fr);max-width:880px}
  #reasons .rs-card{display:grid;grid-template-columns:34% minmax(0,1fr)}
@@ -640,12 +630,12 @@ body #final-cta .fc-card-desc{font-size:16px!important;line-height:1.65!importan
 }
 @media(max-width:899px){
  .lp-mobile-break{display:block}
- body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq,#final-cta){padding:38px 18px 34px}
- body :is(#reasons,#compare,#uniqueness,#achievements,#faq,#final-cta) h2{font-size:30px!important;line-height:1.4!important;margin-bottom:22px;letter-spacing:0}
- body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq,#final-cta) :is(.rs-heading,.cs-card-title,.fc-card-title,h3){font-size:20px!important;line-height:1.4!important}
+ body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq){padding:38px 18px 34px}
+ body :is(#reasons,#compare,#uniqueness,#achievements,#faq) h2{font-size:30px!important;line-height:1.4!important;margin-bottom:22px;letter-spacing:0}
+ body :is(#reasons,#compare,#uniqueness,#achievements,#partner-banner,#name-change-guide,#faq) :is(.rs-heading,.cs-card-title,.fc-card-title,h3){font-size:20px!important;line-height:1.4!important}
  body :is(#compare,#uniqueness) :is(.cmp-title-sm,.uq-title-sm){font-size:15px!important}
  body #compare .cmp-title-small,body #uniqueness .cmp-title-small{font-size:13px!important}
- body :is(#compare,#uniqueness,#achievements,#final-cta) :is(.cmp-lead,.uq-lead,.ac-lead,.fc-sub){font-size:15px!important;line-height:1.6!important;margin-bottom:24px}
+ body :is(#compare,#uniqueness,#achievements) :is(.cmp-lead,.uq-lead,.ac-lead,.fc-sub){font-size:15px!important;line-height:1.6!important;margin-bottom:24px}
  #reasons .rs-title-line{display:block}
  #reasons .rs-title-line+.rs-title-line::before{content:none}
  #reasons .rs-list{gap:18px}
@@ -671,12 +661,9 @@ body #final-cta .fc-card-desc{font-size:16px!important;line-height:1.65!importan
  #faq .fq-item summary{padding:18px 16px;gap:12px}
  body #faq .fq-q{font-size:16px!important;line-height:1.5!important}
  #faq .fq-a{padding:16px 16px 20px}
- #final-cta .fc-cards{gap:16px;margin-top:26px}
- #final-cta .fc-card{padding:22px 20px}
- body #final-cta .fc-card-desc{font-size:15px!important;line-height:1.6!important}
 }
-@media(max-width:768px){#reasons .rs-list{grid-template-columns:minmax(0,1fr);max-width:540px}#final-cta .fc-cards{max-width:540px}#reasons .rs-img{aspect-ratio:16/9}}
-@media(max-width:359px){body :is(#reasons,#compare,#uniqueness,#achievements,#faq,#final-cta) h2{font-size:27px!important}body :is(#reasons,#compare,#uniqueness,#partner-banner,#final-cta) :is(.rs-heading,.cs-card-title,.fc-card-title,h3){font-size:18px!important}}
+@media(max-width:768px){#reasons .rs-list{grid-template-columns:minmax(0,1fr);max-width:540px}#reasons .rs-img{aspect-ratio:16/9}}
+@media(max-width:359px){body :is(#reasons,#compare,#uniqueness,#achievements,#faq) h2{font-size:27px!important}body :is(#reasons,#compare,#uniqueness,#partner-banner) :is(.rs-heading,.cs-card-title,.fc-card-title,h3){font-size:18px!important}}
 </style><style id="separated-address-layout">
 body .f-address-separated>legend{position:absolute!important;width:1px!important;height:1px;padding:0!important;margin:-1px!important;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 body .f-address-separated>div{margin:0 0 16px}
