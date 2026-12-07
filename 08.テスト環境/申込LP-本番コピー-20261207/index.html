@@ -400,6 +400,40 @@ body .f-address-group .f-address-street>.f-address-label{margin:0;font-size:12px
  .oi-benefit-sum>strong>span{font-size:13px}
  .oi-benefit-sum>strong>small{font-size:11px}
 }
+</style><style id="readable-body-weight">
+/* Strengthen explanatory text while retaining existing display typography. */
+body{font-weight:600}
+body :is(p,li,dd,td):where(:not([class*="title"]):not([class*="heading"])){font-weight:600!important}
+body .fq-a,body .fq-a p,body .f-no-msg,body .support-mobile-lead,body .support-scope-note{font-weight:600!important}
+body .certificate-label,body .oi-free-grid p,body .oi-benefit-components>li>span{font-weight:700!important}
+</style><style id="larger-desktop-hero">
+@media(min-width:900px){
+ #hero h1{font-size:40px;line-height:1.4}
+ #hero .oi-zero-lead{font-size:36px;line-height:1.4}
+ #hero .oi-zero>strong{font-size:240px}
+ #hero .oi-zero>span:last-child{font-size:58px}
+ #hero .oi-usual-price>s{font-size:34px}
+ #hero .oi-usual-price>small{font-size:15px}
+ #hero .oi-usual-price>s>small{font-size:17px}
+ #hero .oi-price-transition small{font-size:15px}
+ #hero .oi-price-transition>span{font-size:34px}
+ #hero .oi-total-perk{font-size:17px}
+ #hero .oi-total-perk .oi-perk-max{font-size:16px}
+ #hero .oi-total-perk>strong{font-size:38px}
+ #hero .oi-total-perk>strong>span{font-size:20px}
+ #hero .oi-free-grid p{font-size:18px}
+ #hero .oi-free-grid strong{font-size:38px}
+ #hero .oi-hero-support{font-size:18px;line-height:1.65}
+}
+@media(min-width:900px) and (max-width:1199px){
+ #hero h1{font-size:32px}
+ #hero .oi-zero-lead{font-size:30px}
+ #hero .oi-zero>strong{font-size:215px}
+ #hero .oi-zero>span:last-child{font-size:51px}
+ #hero .oi-total-perk>strong{font-size:34px}
+ #hero .oi-total-perk>strong>span{font-size:18px}
+ #hero .oi-hero-support{font-size:16px}
+}
 </style></head>
 <body id="page-top" class="has-consultation-fixed-header campaign-hero-visible preserve-service-header campaign-comparison compare-page direction-plain pc-form-in-view">
 <a class="skip-link" href="#main-content">本文へ移動する</a>
