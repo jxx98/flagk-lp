@@ -693,7 +693,7 @@ body .f-address-help{display:block;margin-top:5px;font-size:11px;line-height:1.5
 /* No red accents below the flow section. */
 #flow .fl-key-point,body #reasons .lp-key-benefit,#partner-banner .cs-cta-title-green{color:#007c43}
 body :is(#compare,#uniqueness,#name-change-guide).rd-section{padding:64px 28px;color:#38443c;background:#fff;border-bottom:1px solid #dfebe3}
-body #uniqueness.rd-section{background:#f1f8f4}
+body #uniqueness.rd-section{background:#fff}
 .rd-inner{max-width:1120px;margin:0 auto}
 .rd-head{text-align:center;max-width:800px;margin:0 auto 32px}
 body :is(#compare,#uniqueness,#name-change-guide) .rd-kicker{font-size:13px!important;line-height:1.5!important;color:#007c43;letter-spacing:.08em;margin:0 0 14px;font-weight:700!important}
@@ -715,9 +715,9 @@ body #compare .rd-support-card>p:not(.rd-card-tag){font-size:16px!important;line
 .rd-trust strong{font-size:16px;line-height:1.5}
 body #compare .rd-trust p{font-size:13px!important;line-height:1.6!important;margin:4px 0 0;color:#52665a}
 .rd-comparison{border-top:1px solid #c7ddcf;border-bottom:1px solid #c7ddcf}
-.rd-comparison summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 4px;cursor:pointer;color:#007c43;font-size:14px;line-height:1.5;list-style:none;font-weight:700}
+.rd-comparison summary{position:relative;display:flex;justify-content:center;text-align:center;align-items:center;gap:16px;padding:18px 34px;cursor:pointer;color:#007c43;font-size:14px;line-height:1.5;list-style:none;font-weight:700}
 .rd-comparison summary::-webkit-details-marker{display:none}
-.rd-comparison summary>span{font-size:22px;flex:none}
+.rd-comparison summary>span{position:absolute;right:4px;top:50%;margin-top:-16px;font-size:22px;line-height:32px;flex:none}
 .rd-comparison[open] summary>span{transform:rotate(45deg)}
 .rd-comparison-body{padding:10px 0 24px}
 #compare .rd-comparison .cmp-note{margin:20px auto}
@@ -1360,7 +1360,7 @@ body #uniqueness .rd-circle-caption{font-size:13px!important;line-height:1.6!imp
 <div class="rd-circle-legend" aria-label="担当者の色分け"><span><i class="rd-owner-key" aria-hidden="true"></i>店舗様が担当</span><span><i class="rd-team-key" aria-hidden="true"></i>FlagKが担当</span></div>
 <div class="rd-circle-callout"><strong>ご提供とご確認の2つだけ</strong><p>メニューシートの作成や写真サイズの調整も、<br>専任担当にお任せください。</p></div></div>
 <div class="rd-circle-visual"><div class="rd-circle-diagram" aria-label="店舗様とFlagKの担当範囲を示す5つのステップ">
-<svg class="rd-circle-track" viewBox="0 0 500 500" aria-hidden="true"><circle cx="250" cy="250" r="183" fill="#edf7f1" stroke="none"/><circle cx="250" cy="250" r="195" fill="none" stroke="#a6d9bc" stroke-width="20"/><path d="M250 55A195 195 0 0 1 435.5 189.7M364.6 407.8A195 195 0 0 1 64.5 189.7" fill="none" stroke="#007c43" stroke-width="20"/><defs><clipPath id="rd-circle-chevron-clip"><path d="M250 43a207 207 0 1 1 0 414a207 207 0 1 1 0-414Z M250 67a183 183 0 1 1 0 366a183 183 0 1 1 0-366Z" fill="#000" stroke="none" clip-rule="evenodd" fill-rule="evenodd"/></clippath></defs><g clip-path="url(#rd-circle-chevron-clip)" fill="none" stroke="#fff" stroke-width="5"><path d="m-8-18 16 18-16 18" transform="translate(364.6 92.2) rotate(36)"/><path d="m-8-18 16 18-16 18" transform="translate(435.5 310.3) rotate(108)"/><path d="m-8-18 16 18-16 18" transform="translate(250 445) rotate(180)"/><path d="m-8-18 16 18-16 18" transform="translate(64.5 310.3) rotate(252)"/></g></svg>
+<svg class="rd-circle-track" viewBox="0 0 500 500" aria-hidden="true"><circle cx="250" cy="250" r="183" fill="#fff" stroke="none"/><circle cx="250" cy="250" r="195" fill="none" stroke="#a6d9bc" stroke-width="20"/><path d="M250 55A195 195 0 0 1 435.5 189.7M364.6 407.8A195 195 0 0 1 64.5 189.7" fill="none" stroke="#007c43" stroke-width="20"/><defs><clipPath id="rd-circle-chevron-clip"><path d="M250 43a207 207 0 1 1 0 414a207 207 0 1 1 0-414Z M250 67a183 183 0 1 1 0 366a183 183 0 1 1 0-366Z" fill="#000" stroke="none" clip-rule="evenodd" fill-rule="evenodd"/></clippath></defs><g clip-path="url(#rd-circle-chevron-clip)" fill="none" stroke="#fff" stroke-width="5"><path d="m-8-18 16 18-16 18" transform="translate(364.6 92.2) rotate(36)"/><path d="m-8-18 16 18-16 18" transform="translate(435.5 310.3) rotate(108)"/><path d="m-8-18 16 18-16 18" transform="translate(250 445) rotate(180)"/><path d="m-8-18 16 18-16 18" transform="translate(64.5 310.3) rotate(252)"/></g></svg>
 <div class="rd-circle-center"><span>面倒な実務は</span><strong>FlagKへ</strong><small>まとめてお任せ</small></div>
 <ol class="rd-circle-stages"><li class="rd-circle-node rd-circle-owner rd-circle-node-1"><span class="rd-circle-order">01</span><strong>情報・書類の<br>ご提供</strong><small>店舗様</small></li><li class="rd-circle-node rd-circle-team rd-circle-node-2"><span class="rd-circle-order">02</span><strong>メニュー<br>情報の整理</strong><small>FlagK</small></li><li class="rd-circle-node rd-circle-owner rd-circle-node-3"><span class="rd-circle-order">03</span><strong>申請内容の<br>ご確認</strong><small>店舗様</small></li><li class="rd-circle-node rd-circle-team rd-circle-node-4"><span class="rd-circle-order">04</span><strong>申請・<br>店舗登録</strong><small>FlagK</small></li><li class="rd-circle-node rd-circle-team rd-circle-node-5"><span class="rd-circle-order">05</span><strong>写真・<br>掲載準備</strong><small>FlagK</small></li></ol>
 </div><p class="rd-circle-caption">掲載メニューの選定・メニューシートの作成・<br>写真サイズの調整までサポートします。</p></div></div>
