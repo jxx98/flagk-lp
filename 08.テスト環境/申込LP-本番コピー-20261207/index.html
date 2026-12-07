@@ -924,6 +924,32 @@ body #uniqueness .rd-circle-caption{font-size:13px!important;line-height:1.6!imp
  #campaign-breakdown .oi-campaign-support{font-size:14px;line-height:1.5;margin:10px 0}
  #campaign-breakdown .oi-cta{min-height:52px}
 }
+</style><style id="mobile-review-refinements">
+#name-change-guide .rd-change-heading{grid-template-columns:minmax(0,1fr);gap:12px;margin-bottom:28px}
+body #name-change-guide .rd-change-footnote{font-size:12px!important;line-height:1.6!important;color:#627268;margin:0;max-width:760px}
+/* Open editorial layout: photographs and copy without enclosing cards. */
+#reasons .rs-card{border:0;border-radius:0;box-shadow:none;background:transparent;overflow:visible;transform:none}
+#reasons .rs-card:hover{box-shadow:none;transform:none}
+#reasons .rs-img{position:relative;overflow:hidden;border-radius:3px}
+#reasons .rs-body{padding:20px 0 0;display:block;background:transparent}
+#reasons .rs-badge{background:transparent;border:0;border-radius:0;padding:0 0 0 10px;border-left:3px solid #06c167;margin:0 0 12px;font-size:13px;line-height:1.4}
+#reasons .rs-list{column-gap:28px;row-gap:32px}
+/* Explicit question and answer markers, retaining native details behavior. */
+#faq .faq-letter{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:30px;height:30px;border-radius:50%;font-size:18px;line-height:1;font-weight:700;color:#007c43;background:#edf7f1}
+#faq .faq-answer-letter{position:absolute;top:18px;left:22px;color:#fff;background:#007c43}
+#faq .fq-a{position:relative;padding:18px 22px 22px 68px}
+#faq .fq-item summary{align-items:flex-start}
+#faq .fq-icon{align-self:center}
+#faq .fq-q{padding-top:1px}
+@media(max-width:899px){
+ #reasons .rs-body{padding:18px 0 0}
+ #reasons .rs-list{row-gap:30px}
+ #faq .faq-letter{width:26px;height:26px;font-size:16px}
+ #faq .fq-item summary{gap:10px}
+ #faq .fq-a{padding:16px 16px 20px 52px}
+ #faq .faq-answer-letter{top:16px;left:16px}
+}
+@media(min-width:769px) and (max-width:1099px){#reasons .rs-body{padding:0 0 0 22px}}
 </style></head>
 <body id="page-top" class="has-consultation-fixed-header campaign-hero-visible preserve-service-header campaign-comparison compare-page direction-plain pc-form-in-view">
 <a class="skip-link" href="#main-content">本文へ移動する</a>
@@ -1271,12 +1297,12 @@ body #uniqueness .rd-circle-caption{font-size:13px!important;line-height:1.6!imp
      COMPARE（公式 vs FlagK）
      ============================================================ -->
 <section id="compare" class="rd-section rd-support" data-section="compare" aria-labelledby="rd-support-title">
-<div class="rd-inner"><header class="rd-head"><p class="rd-kicker">開業準備のパートナー</p><h2 id="rd-support-title">Uber Eatsの出店準備を<br>専任担当がサポート</h2><p class="rd-intro">申込前の確認から掲載準備まで<br class="rd-mobile-br">担当者が一つずつご案内します。</p></header>
+<div class="rd-inner"><header class="rd-head"><p class="rd-kicker">ご契約先はUber Eats公式</p><h2 id="rd-support-title">Uber Eatsの出店準備を<br>専任担当がサポート</h2><p class="rd-intro">申込前の確認から掲載準備まで<br class="rd-mobile-br">担当者が一つずつご案内します。</p></header>
 <div class="rd-support-grid">
 <article class="rd-support-card"><span class="rd-index">SUPPORT 01</span><h3>条件を確認する</h3><p class="rd-card-tag">出店前の確認</p><p>必要な情報・書類と<br>キャンペーンの適用条件を確認します。</p><span class="rd-card-foot">キャンペーンの確認もお任せ</span></article>
 <article class="rd-support-card"><span class="rd-index">SUPPORT 02</span><h3>手続きを進める</h3><p class="rd-card-tag">申込・店舗登録</p><p>必要な準備を整え、<br>申請手続きから店舗登録まで対応します。</p><span class="rd-card-foot">出店準備・登録手続きをまとめて代行</span></article>
 <article class="rd-support-card"><span class="rd-index">SUPPORT 03</span><h3>掲載を整える</h3><p class="rd-card-tag">掲載開始に向けた準備</p><p>メニューの選定・シート作成<br>写真サイズの調整などをお手伝いします。</p><span class="rd-card-foot">メニュー・写真の準備もサポート</span></article>
-</div><div class="rd-trust"><span class="rd-check" aria-hidden="true">✓</span><div><strong>ご契約先はUber Eats公式です。</strong><p>一次代理店のFlagK（弊社）が出店手続きをサポートします。</p></div></div>
+</div>
 <details class="rd-comparison"><summary>Uber Eats公式への直接申請との違いを見る<span aria-hidden="true">＋</span></summary><div class="rd-comparison-body"><div class="cmp-table">
 
     <div class="cmp-head">
@@ -1570,7 +1596,7 @@ body #uniqueness .rd-circle-caption{font-size:13px!important;line-height:1.6!imp
      FAQ
      ============================================================ -->
 
-<section id="name-change-guide" class="rd-section rd-change" data-section="name_change_guide" aria-labelledby="ng-title"><div class="rd-inner"><div class="rd-change-heading"><div><p class="rd-kicker">すでにUber Eatsをご利用の店舗様へ</p><h2 id="ng-title">店舗名・屋号の変更も<br>FlagK<span class="rd-company">（弊社）</span>が代行</h2><p class="rd-intro">必要な情報・注意点のご案内から、<br>申請手続きまでまとめてサポートします。</p></div><aside class="rd-change-note"><span class="rd-note-label">手続きについて</span><strong>屋号・業態変更は<br>原則新規登録となります。</strong><p>変更内容を確認したうえで、<br>必要な手続きをご案内します。</p></aside></div>
+<section id="name-change-guide" class="rd-section rd-change" data-section="name_change_guide" aria-labelledby="ng-title"><div class="rd-inner"><div class="rd-change-heading"><div><p class="rd-kicker">すでにUber Eatsをご利用の店舗様へ</p><h2 id="ng-title">店舗名・屋号の変更も<br>FlagK<span class="rd-company">（弊社）</span>が代行</h2><p class="rd-intro">必要な情報・注意点のご案内から、<br>申請手続きまでまとめてサポートします。</p></div><p class="rd-change-footnote">※屋号・業態変更は、原則新規登録となります。</p></div>
 <ol class="rd-change-steps"><li><span class="rd-index">STEP 01</span><h3>変更内容を確認</h3><p>屋号・業態の変更内容を確認し、<br>必要な事前確認を行います。</p></li><li><span class="rd-index">STEP 02</span><h3>必要書類をご案内</h3><p>営業許可証・変更届・新屋号を<br>確認できる資料をご案内します。</p></li><li><span class="rd-index">STEP 03</span><h3>新規登録の申請を代行</h3><p>必要書類が揃ったら、<br>新規登録の申請を進めます。</p></li></ol>
 <div class="rd-document-row"><h3>ご用意いただく書類</h3><ul><li>営業許可証</li><li>変更届</li><li>新しい屋号を確認できる資料</li></ul></div><details class="ng-details">
         <summary>必要書類3点・ご相談時の確認事項</summary>
@@ -1583,7 +1609,7 @@ body #uniqueness .rd-circle-caption{font-size:13px!important;line-height:1.6!imp
           <ul class="ng-notes"><li>※申請の可否や掲載開始時期は、内容を確認したうえでご案内します。</li></ul>
         </div>
       </details>
-<div class="rd-change-action"><a class="ng-cta" href="#mobile-form" data-ng-form-entry>店舗名・屋号の変更を相談する<span aria-hidden="true">→</span></a><p class="rd-small">ご相談後、担当者が変更内容を確認し、必要な手続きをご案内します。</p></div>
+<div class="rd-change-action"><a class="ng-cta" href="#mobile-form" data-ng-form-entry>店舗名の変更はこちら<span aria-hidden="true">→</span></a><p class="rd-small">ご相談後、担当者が変更内容を確認し、必要な手続きをご案内します。</p></div>
 </div></section>
 <section class="fq" id="faq" data-section="faq">
   <h2 class="fq-title">よくあるお問合せ</h2>
@@ -1591,8 +1617,8 @@ body #uniqueness .rd-circle-caption{font-size:13px!important;line-height:1.6!imp
 
     <li>
       <details class="fq-item">
-        <summary id="faq-schedule"><span class="fq-q">申請から注文開始までどのくらいかかりますか？</span><span class="fq-icon"></span></summary>
-        <div class="fq-a">
+        <summary id="faq-schedule"><span class="faq-letter faq-question-letter" aria-hidden="true">Q</span><span class="fq-q">申請から注文開始までどのくらいかかりますか？</span><span class="fq-icon"></span></summary>
+        <div class="fq-a"><span class="faq-letter faq-answer-letter" aria-hidden="true">A</span>
           <p>最短5営業日でUber Eats（ウーバーイーツ）加盟店として登録・導入可能です。<small>※必要書類が揃った時点から起算。通常は2〜4週間程度。エリア・審査・繁忙状況により変動します。</small></p>
         </div>
       </details>
@@ -1600,8 +1626,8 @@ body #uniqueness .rd-circle-caption{font-size:13px!important;line-height:1.6!imp
 
     <li>
       <details class="fq-item">
-        <summary id="faq-review"><span class="fq-q">審査期間はどのくらいですか？</span><span class="fq-icon"></span></summary>
-        <div class="fq-a">
+        <summary id="faq-review"><span class="faq-letter faq-question-letter" aria-hidden="true">Q</span><span class="fq-q">審査期間はどのくらいですか？</span><span class="fq-icon"></span></summary>
+        <div class="fq-a"><span class="faq-letter faq-answer-letter" aria-hidden="true">A</span>
           <p>通常1〜2日程度です。出店エリアや提出書類の状況により前後する場合がありますので、詳細はお問い合わせください。</p>
         </div>
       </details>
@@ -1609,8 +1635,8 @@ body #uniqueness .rd-circle-caption{font-size:13px!important;line-height:1.6!imp
 
     <li>
       <details class="fq-item">
-        <summary id="faq-initial-cost"><span class="fq-q">月額・固定費はかかりますか？</span><span class="fq-icon"></span></summary>
-        <div class="fq-a">
+        <summary id="faq-initial-cost"><span class="faq-letter faq-question-letter" aria-hidden="true">Q</span><span class="fq-q">月額・固定費はかかりますか？</span><span class="fq-icon"></span></summary>
+        <div class="fq-a"><span class="faq-letter faq-answer-letter" aria-hidden="true">A</span>
           <p>Uber Eats（ウーバーイーツ）の月額・固定費は0円です。売上が発生した分だけ注文手数料がかかります。解約時の費用もかかりません。</p>
         </div>
       </details>
@@ -1618,8 +1644,8 @@ body #uniqueness .rd-circle-caption{font-size:13px!important;line-height:1.6!imp
 
     <li>
       <details class="fq-item">
-        <summary id="faq-fee"><span class="fq-q">注文手数料はいくらですか？</span><span class="fq-icon"></span></summary>
-        <div class="fq-a">
+        <summary id="faq-fee"><span class="faq-letter faq-question-letter" aria-hidden="true">Q</span><span class="fq-q">注文手数料はいくらですか？</span><span class="fq-icon"></span></summary>
+        <div class="fq-a"><span class="faq-letter faq-answer-letter" aria-hidden="true">A</span>
           <p>Uber Eats の手数料は、サービス手数料30.0%＋税が売上金から差し引かれる仕組みです。<br><br>掲載価格は店頭価格に対して最大15%まで上乗せが可能なため、手数料分を価格に転嫁することで、実質的な利益を確保することができます。また、注文がなければ手数料は発生しません。売れた分だけのコストで運用できます。<small>※手数料は契約プラン等により異なります。今回のキャンペーン特典は全国共通です。適用条件の詳細は個別にご案内します。</small></p>
         </div>
       </details>
@@ -1627,8 +1653,8 @@ body #uniqueness .rd-circle-caption{font-size:13px!important;line-height:1.6!imp
 
     <li>
       <details class="fq-item">
-        <summary id="faq-preparation"><span class="fq-q">オーダーを受付けるために何か準備するものはありますか？</span><span class="fq-icon"></span></summary>
-        <div class="fq-a">
+        <summary id="faq-preparation"><span class="faq-letter faq-question-letter" aria-hidden="true">Q</span><span class="fq-q">オーダーを受付けるために何か準備するものはありますか？</span><span class="fq-icon"></span></summary>
+        <div class="fq-a"><span class="faq-letter faq-answer-letter" aria-hidden="true">A</span>
           <p>オーダー受付専用タブレット端末とデリバリー用の容器をご用意頂く必要があります。タブレットに関しては、レンタルでご用意することも可能ですのでお気軽にご相談ください。</p>
         </div>
       </details>
@@ -1636,8 +1662,8 @@ body #uniqueness .rd-circle-caption{font-size:13px!important;line-height:1.6!imp
 
     <li>
       <details class="fq-item">
-        <summary id="faq-area"><span class="fq-q">申請ができる地域かはどうしたらわかりますか？</span><span class="fq-icon"></span></summary>
-        <div class="fq-a">
+        <summary id="faq-area"><span class="faq-letter faq-question-letter" aria-hidden="true">Q</span><span class="fq-q">申請ができる地域かはどうしたらわかりますか？</span><span class="fq-icon"></span></summary>
+        <div class="fq-a"><span class="faq-letter faq-answer-letter" aria-hidden="true">A</span>
           <p>お店のご住所をお知らせいただければ、Uber Eats 対応可否と適用キャンペーンなどをご案内します。お気軽にお問い合わせください。</p>
         </div>
       </details>
@@ -1645,8 +1671,8 @@ body #uniqueness .rd-circle-caption{font-size:13px!important;line-height:1.6!imp
 
     <li>
       <details class="fq-item">
-        <summary id="faq-cancel"><span class="fq-q">解約はできますか？</span><span class="fq-icon"></span></summary>
-        <div class="fq-a">
+        <summary id="faq-cancel"><span class="faq-letter faq-question-letter" aria-hidden="true">Q</span><span class="fq-q">解約はできますか？</span><span class="fq-icon"></span></summary>
+        <div class="fq-a"><span class="faq-letter faq-answer-letter" aria-hidden="true">A</span>
           <p>いつでも解約可能です。違約金や解約手数料は一切かかりません。</p>
         </div>
       </details>
@@ -1654,8 +1680,8 @@ body #uniqueness .rd-circle-caption{font-size:13px!important;line-height:1.6!imp
 
     <li>
       <details class="fq-item">
-        <summary id="faq-payment"><span class="fq-q">売上の入金は振込ですか？</span><span class="fq-icon"></span></summary>
-        <div class="fq-a">
+        <summary id="faq-payment"><span class="faq-letter faq-question-letter" aria-hidden="true">Q</span><span class="fq-q">売上の入金は振込ですか？</span><span class="fq-icon"></span></summary>
+        <div class="fq-a"><span class="faq-letter faq-answer-letter" aria-hidden="true">A</span>
           <p>売上金は銀行振込にてお支払いします。<br>毎週月曜日〜日曜日の売上を締め、翌週の火曜日または水曜日にご指定の口座へ入金されます。<small>※対応銀行・詳細は個別にご案内いたしますので、お気軽にお問い合わせください。</small></p>
         </div>
       </details>
