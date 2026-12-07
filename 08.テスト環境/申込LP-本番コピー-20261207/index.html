@@ -372,6 +372,34 @@ body .f-address-group .f-address-street>.f-address-label{margin:0;font-size:12px
  .certificate-ornament{width:49px;left:9px}
  .certificate-value strong{font-size:40px}.certificate-value>span{font-size:14px}.certificate-label{font-size:16px}
 }
+</style><style id="clear-total-benefit">
+#hero .oi-total-perk{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:4px;color:#fff;font-size:15px;line-height:1.5;margin:8px 0 0;font-weight:700}
+#hero .oi-total-perk .oi-perk-max{font-size:14px}
+#hero .oi-total-perk>strong{font-size:32px;line-height:1.3;color:#ffe24c;letter-spacing:-.5px}
+#hero .oi-total-perk>strong>span{font-size:17px;letter-spacing:0;margin-left:3px}
+#hero .oi-free-grid{margin-top:25px}
+.oi-benefit-components{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.oi-benefit-components>li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:16px;line-height:1.5;color:#36513e}
+.oi-benefit-components>li>strong{font-size:24px;line-height:1.35;color:#007c43;white-space:nowrap}
+.oi-benefit-components>li>strong>span{font-size:14px;margin-left:3px}
+.oi-benefit-sum{display:flex;justify-content:center;align-items:baseline;flex-wrap:wrap;gap:5px;padding-top:14px;margin-top:15px;border-top:1px solid #dfd2af;font-size:14px;line-height:1.6;color:#64492b}
+.oi-benefit-sum>strong{font-size:27px;line-height:1.4;color:#956820;white-space:nowrap}
+.oi-benefit-sum>strong>small{font-size:13px;margin-right:4px}
+.oi-benefit-sum>strong>span{font-size:15px;margin-left:2px}
+@media(max-width:899px){
+ #hero .oi-total-perk{font-size:13px;gap:3px;margin-top:5px}
+ #hero .oi-total-perk .oi-perk-max{font-size:12px}
+ #hero .oi-total-perk>strong{font-size:28px}
+ #hero .oi-total-perk>strong>span{font-size:15px;margin-left:2px}
+ #hero .oi-free-grid{margin-top:24px}
+ .oi-benefit-components>li{font-size:14px;gap:8px}
+ .oi-benefit-components>li>strong{font-size:22px}
+ .oi-benefit-components>li>strong>span{font-size:12px}
+ .oi-benefit-sum{font-size:12px;gap:3px;padding-top:12px;margin-top:12px}
+ .oi-benefit-sum>strong{font-size:24px}
+ .oi-benefit-sum>strong>span{font-size:13px}
+ .oi-benefit-sum>strong>small{font-size:11px}
+}
 </style></head>
 <body id="page-top" class="has-consultation-fixed-header campaign-hero-visible preserve-service-header campaign-comparison compare-page direction-plain pc-form-in-view">
 <a class="skip-link" href="#main-content">本文へ移動する</a>
@@ -418,7 +446,7 @@ body .f-address-group .f-address-street>.f-address-label{margin:0;font-size:12px
 
   <h1 id="oi-hero-title">Uber Eatsの<br>出店申込・店舗登録サポート</h1>
   <div class="oi-zero-block"><p class="oi-zero-lead">出店準備の費用が</p><p class="oi-zero" aria-label="通常最大51,000円から今だけ0円"><span class="oi-usual-price"><small>通常最大</small><s>51,000<small>円</small></s></span><span class="oi-price-transition"><small>今だけ</small><span aria-hidden="true">→</span></span><strong>0</strong><span>円</span></p></div>
-  <div class="oi-free-grid" aria-label="無料になる3つの費用"><div><div class="oi-free-bow" aria-hidden="true"><i></i><i></i><b></b></div><p>初期導入費</p><strong>無料</strong></div><div><div class="oi-free-bow" aria-hidden="true"><i></i><i></i><b></b></div><p>タブレット</p><strong>無料</strong></div><div><div class="oi-free-bow" aria-hidden="true"><i></i><i></i><b></b></div><p>料理撮影</p><strong>無料</strong></div></div>
+  <p class="oi-total-perk" aria-label="最大71,000円相当の出店特典"><span class="oi-perk-max">最大</span><strong>71,000<span>円相当</span></strong><span>の出店特典</span></p><div class="oi-free-grid" aria-label="無料になる3つの費用"><div><div class="oi-free-bow" aria-hidden="true"><i></i><i></i><b></b></div><p>初期導入費</p><strong>無料</strong></div><div><div class="oi-free-bow" aria-hidden="true"><i></i><i></i><b></b></div><p>タブレット</p><strong>無料</strong></div><div><div class="oi-free-bow" aria-hidden="true"><i></i><i></i><b></b></div><p>料理撮影</p><strong>無料</strong></div></div>
   <p class="oi-hero-support">出店条件の確認から申込・店舗登録まで<br>FlagKが無料でサポートします</p>
   <a class="oi-cta" href="#mobile-form" data-new-store-entry="true">Uber Eatsの出店を申し込む</a>
   <p class="oi-hero-note">※特典の適用には条件があります</p>
@@ -514,8 +542,8 @@ body .f-address-group .f-address-street>.f-address-label{margin:0;font-size:12px
   <div class="oi-gifts oi-certificates"><article class="foil-certificate"><div class="certificate-ornament" aria-hidden="true"><span class="certificate-seal">特典</span></div><div class="certificate-copy"><p class="certificate-label">クーポン</p><p class="certificate-value"><strong>10,000</strong><span>円分</span></p></div><div class="certificate-corner" aria-hidden="true"></div></article><span class="oi-gift-plus" aria-hidden="true">＋</span><article class="foil-certificate"><div class="certificate-ornament" aria-hidden="true"><span class="certificate-seal">特典</span></div><div class="certificate-copy"><p class="certificate-label">上位表示広告</p><p class="certificate-value"><strong>10,000</strong><span>円分</span></p></div><div class="certificate-corner" aria-hidden="true"></div></article></div>
 <p class="oi-campaign-support">出店準備から出店後の集客まで<br class="oi-mobile-br">まとめてサポート</p>
   <a class="oi-cta" href="#mobile-form" data-new-store-entry="true">この特典で出店を申し込む</a>
-  <p class="oi-condition">※特典の適用には条件があります<br class="oi-mobile-br">適用条件は担当者がご案内します</p>
-  <details class="oi-details"><summary>出店特典の内訳を見る</summary><div class="oi-details-body"><p>出店準備費用51,000円分の無料化と集客特典20,000円分で合計71,000円相当の出店特典です</p><table aria-label="出店準備費用の比較"><thead><tr><th scope="col">項目</th><th scope="col">通常手配</th><th scope="col">特典適用</th></tr></thead><tbody>
+  <p class="oi-condition">※特典の適用には条件があります</p>
+  <details class="oi-details"><summary>出店特典の内訳を見る</summary><div class="oi-details-body"><div class="oi-benefit-summary"><ul class="oi-benefit-components"><li><span>出店準備費用の無料化</span><strong>51,000<span>円分</span></strong></li><li><span>クーポン・広告の特典</span><strong>20,000<span>円分</span></strong></li></ul><p class="oi-benefit-sum"><span>合計</span><strong><small>最大</small>71,000<span>円相当</span></strong><span>の出店特典</span></p></div><table aria-label="出店準備費用の比較"><thead><tr><th scope="col">項目</th><th scope="col">通常手配</th><th scope="col">特典適用</th></tr></thead><tbody>
      <tr><th scope="row">初期導入費用</th><td><s>15,500円</s></td><td><strong>無料</strong></td></tr>
      <tr><th scope="row">注文受付タブレット</th><td><s>22,500円</s></td><td><strong>無料</strong></td></tr>
      <tr><th scope="row">料理の写真撮影</th><td><s>13,000円</s></td><td><strong>無料</strong></td></tr>
