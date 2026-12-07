@@ -469,6 +469,15 @@ body .certificate-label,body .oi-free-grid p,body .oi-benefit-components>li>span
 #hero .oi-zero>.oi-price-transition{transform:none;margin:0 3px;flex-shrink:0}
 #hero .oi-zero>span:last-child{align-self:flex-end;margin-bottom:28px}
 #hero .old-hero-form-caption{text-align:center!important;width:100%}
+@media(max-width:899px){body:not(.hero-passed) .mb-bar{display:none!important}}
+#hero .oi-zero>strong{color:#ffe24c;filter:drop-shadow(0 2px 3px #b58a2026)}
+@supports (-webkit-background-clip:text){
+ #hero .oi-zero>strong{background:linear-gradient(115deg,#ffe24c 0%,#ffe24c 37%,#fffbd8 45%,#fff 48%,#ffe994 51%,#ffe24c 60%,#ffe24c 100%);background-size:240% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:hero-zero-shine 5s ease-in-out infinite}
+}
+#hero .oi-zero>strong::after{content:'✦';position:absolute;right:0;top:15%;font-size:24px;line-height:1;letter-spacing:0;color:#fff9cf;-webkit-text-fill-color:#fff9cf;text-shadow:0 0 8px #ffe24c99;pointer-events:none}
+@keyframes hero-zero-shine{0%,15%{background-position:100% 0}55%,100%{background-position:0% 0}}
+@media(prefers-reduced-motion:reduce){#hero .oi-zero>strong{animation:none;background-position:50% 0}}
+@media(max-width:899px){#hero .oi-zero>strong::after{font-size:18px}}
 @media(min-width:900px) and (max-width:1199px){#hero .oi-usual-price>.oi-zero-lead{font-size:18px}}
 @media(max-width:899px){
  #hero .oi-zero{gap:3px}
@@ -1612,5 +1621,10 @@ body .certificate-label,body .oi-free-grid p,body .oi-benefit-components>li>span
  cleanTree(document.body);
  new MutationObserver(records=>{for(const record of records){if(record.type==='characterData')cleanText(record.target);else record.addedNodes.forEach(cleanTree);}}).observe(document.body,{childList:true,subtree:true,characterData:true});
 })();
+</script><script id="mobile-actions-after-hero">
+(()=>{const hero=document.getElementById('hero');if(!hero)return;let pending=false;
+const update=()=>{const header=document.querySelector('.hd');document.body.classList.toggle('hero-passed',hero.getBoundingClientRect().bottom<=(header?header.getBoundingClientRect().bottom:0));pending=false};
+const schedule=()=>{if(!pending){pending=true;requestAnimationFrame(update)}};
+addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);addEventListener('pageshow',schedule);update();})();
 </script></body>
 </html>
