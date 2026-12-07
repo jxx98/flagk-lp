@@ -152,6 +152,26 @@ html body.direction-plain #cp-float,html body.direction-plain #cp-mfloat,html bo
 #hero .oi-free-bow b{position:absolute;left:26px;bottom:-2px;width:13px;height:13px;background:currentColor;border-radius:2px}
 @media(max-width:899px){#hero .oi-photo .hv2-bg{object-position:center}#hero .oi-photo-shade{background:linear-gradient(160deg,rgba(0,20,12,.83),rgba(0,15,9,.72))}#hero .oi-free-grid{gap:12px;margin-top:32px}#hero .oi-free-grid>div{padding:19px 3px 12px}#hero .oi-free-grid>div::before{left:-3px;right:-3px;height:9px}#hero .oi-free-bow{transform:scale(.75);transform-origin:bottom center}#hero .oi-free-grid p{font-size:12px}#hero .oi-free-grid strong{font-size:24px}}
 @media(max-width:350px){#hero .oi-free-grid{gap:9px}#hero .oi-free-grid p{font-size:11px}#hero .oi-free-grid strong{font-size:22px}}
+</style><style id="oi-logo-gold-form">
+#hero .oi-uber-logo{width:160px;height:auto;margin:0 auto 14px;display:block;max-width:45%}
+#hero .oi-zero-lead{color:#06c167;-webkit-text-stroke:1.8px #f1cd6c;paint-order:stroke fill;text-shadow:0 1px 0 #a57625,0 2px 5px #001309}
+#hero .oi-zero,#hero .oi-zero strong,#hero .oi-zero>span{color:#06c167;-webkit-text-stroke:6px #f2cd69;paint-order:stroke fill;text-shadow:0 2px 0 #a37524,0 4px 10px #00130b}
+#hero .oi-confetti{opacity:1;inset:8% 1% 10%;max-width:none;z-index:1}
+#hero .oi-confetti i{opacity:1;background:linear-gradient(130deg,#fff3b5 0%,#e3bb4d 35%,#bd8a25 64%,#ffe8a1 100%);box-shadow:1px 1px 0 #916716,0 0 5px #efca6740}
+#hero .oi-confetti .oi-gold-strip{height:calc(var(--s) * 1.9);width:calc(var(--s) * .42);border-radius:40% 0 40% 0}
+#hero .oi-hero-layout{position:relative;z-index:2;max-width:1280px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(360px,.95fr);align-items:start;gap:45px}
+#hero .oi-hero-inner{width:100%;min-width:0;max-width:740px;margin:0 auto}
+#hero .oi-desktop-application{text-align:left;min-width:0;padding-top:0}
+body.direction-plain #hero .oi-desktop-application .hv2-right{display:block!important;width:100%;margin:0;position:relative}
+body.direction-plain #hero .oi-desktop-application .hv2-form-panel{height:calc(100dvh - 145px);min-height:520px;max-height:810px;background:#fff;color:#173b29;border:1px solid #dce5dd;box-shadow:none;border-radius:12px;overflow:hidden}
+body.direction-plain #hero .oi-desktop-application .old-hero-form-intro{padding:22px 22px 14px}
+body.direction-plain #hero .oi-desktop-application #pc-form-title{font-size:22px;line-height:1.6;color:#173b29;text-align:center}
+body.direction-plain #hero .oi-desktop-application .old-hero-form-scroll{min-height:0;overflow-y:auto}
+body.direction-plain #hero .oi-desktop-application .old-hero-submit-dock{background:#fff;color:#173b29}
+#hero .oi-free-grid{gap:20px}
+@media(min-width:900px){#hero.oi-hero{padding:30px 34px 32px}#hero h1{font-size:20px}#hero .oi-service{font-size:12px;margin-bottom:9px}#hero .oi-zero-block{margin-top:20px}#hero .oi-zero-lead{font-size:30px}#hero .oi-zero>strong{font-size:200px}#hero .oi-zero>span{font-size:48px}#hero .oi-free-grid{margin-top:35px}#hero .oi-free-grid>div{padding:21px 5px 13px}#hero .oi-free-grid p{font-size:14px}#hero .oi-free-grid strong{font-size:27px}#hero .oi-hero-support{font-size:13px;margin:20px 0 16px}}
+@media(min-width:900px) and (max-width:1100px){#hero .oi-hero-layout{grid-template-columns:minmax(0,1.1fr) minmax(340px,1fr);gap:27px}#hero.oi-hero{padding-left:24px;padding-right:24px}#hero .oi-zero-lead{font-size:26px}#hero .oi-free-grid{gap:11px}#hero .oi-free-grid p{font-size:12px}#hero .oi-free-grid strong{font-size:24px}#hero .oi-uber-logo{width:145px}body.direction-plain #hero .oi-desktop-application #pc-form-title{font-size:19px}}
+@media(max-width:899px){#hero .oi-hero-layout{display:block}#hero .oi-desktop-application{display:none}#hero .oi-uber-logo{width:138px;margin-bottom:14px}#hero .oi-zero-lead{-webkit-text-stroke:1.4px #f1cd6c}#hero .oi-zero,#hero .oi-zero strong,#hero .oi-zero>span{-webkit-text-stroke:4px #f2cd69}#hero .oi-free-grid{gap:12px}}
 </style></head>
 <body id="page-top" class="has-consultation-fixed-header campaign-hero-visible preserve-service-header campaign-comparison compare-page direction-plain pc-form-in-view">
 <a class="skip-link" href="#main-content">本文へ移動する</a>
@@ -192,9 +212,10 @@ html body.direction-plain #cp-float,html body.direction-plain #cp-mfloat,html bo
         <source media="(max-width: 768px)" srcset="images/ubereats-support/lp-15-mobile-720.webp">
     <img class="hv2-bg" src="images/ubereats-support/lp-15.webp" fetchpriority="high" alt="" width="1448" height="1086">
   </source></picture><div class="oi-photo-shade" aria-hidden="true"></div>
-<div class="oi-confetti" aria-hidden="true"><i style="--x:12%;--y:16%;--r:12deg;--s:10px"></i><i style="--x:25%;--y:8%;--r:30deg;--s:7px"></i><i style="--x:79%;--y:15%;--r:-15deg;--s:10px"></i><i style="--x:89%;--y:33%;--r:30deg;--s:7px"></i><i style="--x:8%;--y:56%;--r:18deg;--s:12px"></i><i style="--x:19%;--y:77%;--r:-12deg;--s:7px"></i><i style="--x:84%;--y:66%;--r:38deg;--s:12px"></i><i style="--x:72%;--y:80%;--r:15deg;--s:7px"></i><i style="--x:28%;--y:56%;--r:25deg;--s:7px"></i><i style="--x:69%;--y:43%;--r:-10deg;--s:8px"></i><i style="--x:36%;--y:12%;--r:35deg;--s:6px"></i><i style="--x:92%;--y:83%;--r:-8deg;--s:6px"></i></div>
- <div class="oi-hero-inner">
-  <p class="oi-service">一次代理店 FlagK の無料サポート</p>
+<div class="oi-confetti" aria-hidden="true"><i class="oi-gold-strip" style="--x:5%;--y:9%;--r:25deg;--s:16px"></i><i class="oi-gold-strip" style="--x:91%;--y:8%;--r:-30deg;--s:12px"></i><i class="oi-gold-strip" style="--x:15%;--y:34%;--r:-22deg;--s:13px"></i><i class="oi-gold-strip" style="--x:82%;--y:49%;--r:35deg;--s:16px"></i><i class="oi-gold-strip" style="--x:6%;--y:84%;--r:40deg;--s:10px"></i><i class="oi-gold-strip" style="--x:91%;--y:87%;--r:-12deg;--s:14px"></i><i class="oi-gold-strip" style="--x:35%;--y:6%;--r:20deg;--s:11px"></i><i class="oi-gold-strip" style="--x:65%;--y:26%;--r:-28deg;--s:10px"></i><i class="oi-gold-strip" style="--x:25%;--y:91%;--r:-15deg;--s:13px"></i><i class="oi-gold-strip" style="--x:72%;--y:91%;--r:33deg;--s:9px"></i><i style="--x:12%;--y:16%;--r:12deg;--s:10px"></i><i style="--x:25%;--y:8%;--r:30deg;--s:7px"></i><i style="--x:79%;--y:15%;--r:-15deg;--s:10px"></i><i style="--x:89%;--y:33%;--r:30deg;--s:7px"></i><i style="--x:8%;--y:56%;--r:18deg;--s:12px"></i><i style="--x:19%;--y:77%;--r:-12deg;--s:7px"></i><i style="--x:84%;--y:66%;--r:38deg;--s:12px"></i><i style="--x:72%;--y:80%;--r:15deg;--s:7px"></i><i style="--x:28%;--y:56%;--r:25deg;--s:7px"></i><i style="--x:69%;--y:43%;--r:-10deg;--s:8px"></i><i style="--x:36%;--y:12%;--r:35deg;--s:6px"></i><i style="--x:92%;--y:83%;--r:-8deg;--s:6px"></i></div>
+ <div class="oi-hero-layout"><div class="oi-hero-inner">
+  <img class="oi-uber-logo" src="images/ubereats-support/lp-32.svg" width="1388" height="499" alt="Uber Eats">
+<p class="oi-service">一次代理店 FlagK の無料サポート</p>
   <h1 id="oi-hero-title">Uber Eatsの<br class="oi-mobile-br">出店申込・店舗登録</h1>
   <div class="oi-zero-block"><p class="oi-zero-lead">出店準備の<br class="oi-mobile-br"><strong>3つの費用が</strong></p><p class="oi-zero"><strong>0</strong><span>円</span></p></div>
   <div class="oi-free-grid" aria-label="無料になる3つの費用"><div><div class="oi-free-bow" aria-hidden="true"><i></i><i></i><b></b></div><p>初期導入費</p><strong>無料</strong></div><div><div class="oi-free-bow" aria-hidden="true"><i></i><i></i><b></b></div><p>タブレット</p><strong>無料</strong></div><div><div class="oi-free-bow" aria-hidden="true"><i></i><i></i><b></b></div><p>料理撮影</p><strong>無料</strong></div></div>
@@ -202,29 +223,7 @@ html body.direction-plain #cp-float,html body.direction-plain #cp-mfloat,html bo
   <a class="oi-cta" href="#mobile-form" data-new-store-entry="true">Uber Eatsの出店を申し込む</a>
   <p class="oi-hero-note">※特典の適用には条件があります。</p>
  </div>
-</section>
-<section id="campaign-breakdown" class="oi-campaign" data-section="campaign" aria-labelledby="breakdown-title">
- <div class="oi-campaign-inner">
-  <p class="oi-ribbon-heading">Uber Eats 出店スタート特典</p>
-  <p class="oi-more">さらに、出店後の集客にも</p>
-  <h2 id="breakdown-title">うれしい特典を<br class="oi-mobile-br">プレゼント。</h2>
-  <p class="oi-campaign-total"><span>クーポン・広告 合計</span><strong>20,000<small>円分</small></strong></p>
-  <div class="oi-gifts">
-   <article class="oi-gift"><div class="oi-gift-bow" aria-hidden="true"><i></i><i></i><b></b></div><div class="oi-gift-lid" aria-hidden="true"></div><p class="oi-gift-label">クーポン</p><p class="oi-gift-value"><strong>10,000</strong><span>円分</span></p></article>
-   <span class="oi-gift-plus" aria-hidden="true">＋</span>
-   <article class="oi-gift"><div class="oi-gift-bow" aria-hidden="true"><i></i><i></i><b></b></div><div class="oi-gift-lid" aria-hidden="true"></div><p class="oi-gift-label">上位表示広告</p><p class="oi-gift-value"><strong>10,000</strong><span>円分</span></p></article>
-  </div>
-  <p class="oi-campaign-support">出店準備から、出店後の集客まで<br class="oi-mobile-br">まとめてサポート。</p>
-  <a class="oi-cta" href="#mobile-form" data-new-store-entry="true">この特典で出店を申し込む</a>
-  <p class="oi-condition">※特典の適用には条件があります。適用条件は担当者がご案内します。</p>
-  <details class="oi-details"><summary>出店特典の内訳を見る</summary><div class="oi-details-body"><p>出店準備費用51,000円分の無料化と集客特典20,000円分で、合計71,000円相当の出店特典です。</p><table aria-label="出店準備費用の比較"><thead><tr><th scope="col">項目</th><th scope="col">通常手配</th><th scope="col">特典適用</th></tr></thead><tbody>
-     <tr><th scope="row">初期導入費用</th><td><s>15,500円</s></td><td><strong>無料</strong></td></tr>
-     <tr><th scope="row">注文受付タブレット</th><td><s>22,500円</s></td><td><strong>無料</strong></td></tr>
-     <tr><th scope="row">料理の写真撮影</th><td><s>13,000円</s></td><td><strong>無料</strong></td></tr>
-    </tbody><tfoot><tr><th scope="row">合計</th><td><s>51,000円</s></td><td><strong>0<span>円</span></strong></td></tr></tfoot></table><p class="oi-detail-note">※71,000円相当は費用の無料化と販促特典の合計です。</p></div></details>
- </div>
-</section>
-<section class="oi-pc-form" id="pc-application" aria-label="出店申込フォーム"><div class="hv2-right">
+<aside class="oi-desktop-application" aria-label="出店申込フォーム"><div class="hv2-right">
     <div class="hv2-form-panel">
       <div class="hv2-form-top old-hero-form-intro">
         <h2 id="pc-form-title" data-standard-copy>Uber Eats 出店申込・店舗登録<br>無料サポートフォーム</h2></div>
@@ -326,7 +325,29 @@ html body.direction-plain #cp-float,html body.direction-plain #cp-mfloat,html bo
         </div>
 
 
-  </div></section>
+  </div></aside></div></section>
+<section id="campaign-breakdown" class="oi-campaign" data-section="campaign" aria-labelledby="breakdown-title">
+ <div class="oi-campaign-inner">
+  <p class="oi-ribbon-heading">Uber Eats 出店スタート特典</p>
+  <p class="oi-more">さらに、出店後の集客にも</p>
+  <h2 id="breakdown-title">うれしい特典を<br class="oi-mobile-br">プレゼント。</h2>
+  <p class="oi-campaign-total"><span>クーポン・広告 合計</span><strong>20,000<small>円分</small></strong></p>
+  <div class="oi-gifts">
+   <article class="oi-gift"><div class="oi-gift-bow" aria-hidden="true"><i></i><i></i><b></b></div><div class="oi-gift-lid" aria-hidden="true"></div><p class="oi-gift-label">クーポン</p><p class="oi-gift-value"><strong>10,000</strong><span>円分</span></p></article>
+   <span class="oi-gift-plus" aria-hidden="true">＋</span>
+   <article class="oi-gift"><div class="oi-gift-bow" aria-hidden="true"><i></i><i></i><b></b></div><div class="oi-gift-lid" aria-hidden="true"></div><p class="oi-gift-label">上位表示広告</p><p class="oi-gift-value"><strong>10,000</strong><span>円分</span></p></article>
+  </div>
+  <p class="oi-campaign-support">出店準備から、出店後の集客まで<br class="oi-mobile-br">まとめてサポート。</p>
+  <a class="oi-cta" href="#mobile-form" data-new-store-entry="true">この特典で出店を申し込む</a>
+  <p class="oi-condition">※特典の適用には条件があります。適用条件は担当者がご案内します。</p>
+  <details class="oi-details"><summary>出店特典の内訳を見る</summary><div class="oi-details-body"><p>出店準備費用51,000円分の無料化と集客特典20,000円分で、合計71,000円相当の出店特典です。</p><table aria-label="出店準備費用の比較"><thead><tr><th scope="col">項目</th><th scope="col">通常手配</th><th scope="col">特典適用</th></tr></thead><tbody>
+     <tr><th scope="row">初期導入費用</th><td><s>15,500円</s></td><td><strong>無料</strong></td></tr>
+     <tr><th scope="row">注文受付タブレット</th><td><s>22,500円</s></td><td><strong>無料</strong></td></tr>
+     <tr><th scope="row">料理の写真撮影</th><td><s>13,000円</s></td><td><strong>無料</strong></td></tr>
+    </tbody><tfoot><tr><th scope="row">合計</th><td><s>51,000円</s></td><td><strong>0<span>円</span></strong></td></tr></tfoot></table><p class="oi-detail-note">※71,000円相当は費用の無料化と販促特典の合計です。</p></div></details>
+ </div>
+</section>
+
 
 <!-- ============================================================
      MOBILE FORM (モバイル限定：ヒーロー直下)
