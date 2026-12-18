@@ -57,6 +57,10 @@
 .biz-page .co-section { padding-block:clamp(56px,6vw,92px); }
 .biz-page .co-section .biz-feature { grid-template-columns:1.05fr 1fr; gap:clamp(32px,5vw,76px); }
 .biz-page .biz-feature img { aspect-ratio:1.15; object-fit:cover; }
+#solutions .biz-feature > img { height:auto; object-position:50% 10%; }
+@media (min-width:951px) {
+  #solutions .biz-feature > img { max-width:480px; aspect-ratio:3 / 2; justify-self:end; }
+}
 .biz-page #solutions h3 { margin-top:28px; font-size:clamp(21px,2.2vw,32px); line-height:1.55; }
 .biz-page .co-section a.biz-action {
   display:inline-flex; align-items:center; justify-content:space-between; gap:20px;
