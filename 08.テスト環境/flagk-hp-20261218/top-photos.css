@@ -1,0 +1,7 @@
+/* TOP: supplied PIXTA photographs. */
+.page-index .purpose-visual>img{object-position:center;filter:none}
+.page-index .business-item img[data-pixta-id="119100210"]{object-position:35% center;filter:none}
+.page-index .recruit-card>img{object-position:50% 35%;filter:saturate(.85)}
+.city-panorama{margin:0;overflow:hidden;background:#dce5ef}
+.city-panorama img{display:block;width:100%;height:clamp(240px,27vw,430px);object-fit:cover;object-position:center 60%}
+@media(max-width:850px){.page-index .purpose-visual>img{object-position:50% center}.city-panorama img{height:220px;object-position:42% center}.page-index .recruit-card>img{object-position:52% center}}

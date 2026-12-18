@@ -1,0 +1,73 @@
+/* High-contrast TOP palette. No global tokens or hero selectors are changed. */
+.page-index .header,.page-index main>.top-section,.page-index #contact,.page-index .footer-corporate{--ink:#0b1930;--navy:#091528;--blue:#4b70ac;--muted:#485466;--line:#d5dbe4}
+.page-index .header{background:rgba(255,255,255,.97);border-bottom-color:#d5dbe4}
+.page-index .header .nav a{color:#0b1930}
+.page-index .header .nav a .nav-en{color:#4b70ac}
+.page-index .header .nav a:hover{color:#4b70ac}
+.page-index .header .nav a[aria-current=location]:after{background:#4b70ac}
+.page-index .header .nav .contact-link{background:#36588f;color:#fff}
+.page-index .header .nav .contact-link .nav-en{color:#fff}
+.page-index .header .nav .contact-link:hover{background:#4b70ac;color:#fff}
+.page-index #purpose,.page-index #network,.page-index #numbers,.page-index #recruit,.page-index #news{background:#fff;color:#0b1930}
+.page-index main>.top-section{border-top-color:#e1e5eb}
+.page-index main>.top-section .title-pair>.eyebrow{color:#4b70ac}
+.page-index main>.top-section .title-pair>h2{color:#0b1930}
+.page-index main>.top-section .title-pair:before{background:#4b70ac}
+.page-index .purpose-copy h3,.page-index .support-card-copy h3,.page-index .top-recruit-copy h3,.page-index .channel-heading h3{color:#0b1930}
+.page-index .purpose-copy p,.page-index #network .showcase-head>p,.page-index .support-card-copy p,.page-index .top-recruit-copy p{color:#485466}
+.page-index .service-category,.page-index .top-company-facts dt,.page-index .channel-heading .eyebrow{color:#4b70ac}
+.page-index .top-company-facts dd{color:#0b1930}
+.page-index .purpose-visual:after,.page-index .top-recruit-photo:after{border-color:#4b70ac}
+.page-index .support-service-card{background:#fff;border-color:#d5dbe4;box-shadow:0 8px 28px #09152808}
+.page-index .support-card-copy{border-color:#d5dbe4}
+.page-index #network .channel-editorial .nf-source{border-color:#d5dbe4}
+.page-index #network .channel-editorial .nf-source h3,.page-index #network .channel-editorial .nf-hub strong{color:#0b1930}
+.page-index #network .channel-editorial .nf-source .nf-label,.page-index #network .channel-editorial .nf-hub .nf-label,.page-index #network .channel-editorial .nf-icon{color:#4b70ac}
+.page-index #network .channel-editorial .nf-source p,.page-index #network .channel-editorial .nf-hub p{color:#485466}
+.page-index #network .channel-editorial .nf-hub:before{background:#4b70ac}
+.page-index #network .channel-editorial .support-tracks path{stroke:#c0cbd9}
+.page-index #network .channel-editorial .support-packets path{stroke:#4b70ac}
+.page-index .channel-roles span{background:#f0f3f8;color:#3d6095}
+.page-index #numbers .numbers-panel,.page-index #partners,.page-index #contact{background:#091528;color:#fff}
+.page-index main>#numbers .title-pair>h2,.page-index main>#partners .title-pair>h2,.page-index #contact h2{color:#fff}
+.page-index main>#numbers .title-pair>.eyebrow,.page-index main>#partners .title-pair>.eyebrow,.page-index #contact .eyebrow{color:#9cb5df}
+.page-index #numbers .title-pair:before,.page-index #partners .title-pair:before{background:#7898cc}
+.page-index #numbers .results-intro,.page-index #partners .lead,.page-index #contact p{color:#d7e0ee}
+.page-index #numbers .results-category{color:#a5bce0}
+.page-index #numbers .results-metric>h3,.page-index #numbers .results-value small{color:#eef3fb}
+.page-index #numbers .stat>.results-symbol{color:#9cb5df}
+.page-index #numbers .results-accent,.page-index #numbers .results-calendar{stroke:#fff}
+.page-index #partners .partner-process-stage svg{background:#091528;stroke:#a5bce0}
+.page-index #partners .partner-process-stage span{color:#a5bce0}
+.page-index #partners .partner-process-stage strong{color:#fff}
+.page-index #partners .partner-process:before{background:#48607d}
+.page-index #partners .partner-process:after{background:#829fd3;box-shadow:0 0 14px #829fd355}
+.page-index #partners .partner-detail-note{color:#c6d2e3}
+.page-index .quality-type-title>span{color:#485466}
+.page-index .quality-type-title h3{color:#4b70ac}
+.page-index .quality-type-row>p,.page-index .quality-editorial-foot p{color:#0b1930}
+.page-index .quality-editorial-note>span{background:#fff;border-color:#4b70ac;color:#3d6095}
+.page-index .quality-editorial-note p,.page-index .quality-editorial-foot>span{color:#485466}
+.page-index .quality-type-row:after{background:#4b70ac}
+.page-index .top-section .destination-link,.page-index #network .showcase-action .destination-link,.page-index #partners .destination-link,.page-index #numbers .destination-link,.page-index #contact .destination-link{background:#4b70ac;color:#fff;border-color:#4b70ac}
+.page-index .top-section .destination-link:hover,.page-index #network .showcase-action .destination-link:hover,.page-index #partners .destination-link:hover,.page-index #numbers .destination-link:hover,.page-index #contact .destination-link:hover{background:#36588f;border-color:#36588f;color:#fff}
+.page-index .news-section .timeline{background:#fff;border-color:#d5dbe4}
+.page-index .news-section .timeline li{border-color:#d5dbe4}
+.page-index .news-section .timeline li time{color:#485466}
+.page-index .news-section .timeline li>span{color:#0b1930}
+.page-index #news .timeline li:before{background:#4b70ac}
+.page-index .footer-corporate{background:#fff;border-top-color:#d5dbe4;color:#0b1930}
+.page-index .footer-corporate .footer-company-name,.page-index .footer-corporate address,.page-index .footer-corporate .footer-email,.page-index .footer-corporate .footer-company-policies a{color:#0b1930}
+.page-index .footer-corporate .footer-policy-heading,.page-index .footer-corporate .footer-lp-area h2{color:#4b70ac}
+.page-index .footer-corporate .footer-policy-heading span,.page-index .footer-corporate .footer-lp-area h2 span,.page-index .footer-corporate .footer-bottom{color:#485466}
+.page-index .footer-corporate .lp-banner{background:#091528;color:#fff}
+.page-index .footer-corporate .lp-banner small{color:#b8c9e4}
+.page-index .footer-corporate .lp-banner:hover{background:#12336b}
+@media(hover:hover) and (pointer:fine){
+ .page-index #news .timeline li:hover{background:#f0f3f8;box-shadow:15px 0 #f0f3f8,-15px 0 #f0f3f8}
+ .page-index #news .timeline li:hover>time,.page-index #news .timeline li:hover>span{color:#4b70ac}
+}
+@media(max-width:850px){.page-index .header .nav{background:#fff}}
+
+/* Override the older service-section background at the same specificity. */
+.page-index main>#network{background:#fff}

@@ -1,0 +1,68 @@
+/* TOP: diagram, service overview and destination in one section. */
+body #network>.wrap{grid-template-columns:minmax(0,.9fr) minmax(0,1.35fr);gap:0 48px}
+body #network .business-heading{grid-column:1/-1;display:flex;align-items:baseline;gap:24px;margin-bottom:12px}
+body #network .business-heading .eyebrow{font-size:42px;letter-spacing:.09em;font-weight:500;margin:0}
+body #network .business-heading h2{font-size:16px;font-weight:500;letter-spacing:.04em;margin:0}
+body #network .network-flow{grid-column:2;grid-row:2}
+.business-overview{grid-column:1;grid-row:2;position:relative;z-index:4;padding:25px 0}
+body #network .business-overview>h3{font-size:30px;font-weight:600;line-height:1.9;margin:0 0 25px}
+.business-overview>p{font-size:15px;line-height:2.2;color:#60738b;margin:0 0 18px}
+.service-list{margin-top:35px}
+.service-list>.eyebrow{font-size:11px;letter-spacing:.1em;margin-bottom:12px;color:#6b829d}
+.service-list>a{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:22px 0;border-top:1px solid #becddd;text-decoration:none;font-size:17px;font-weight:500;line-height:1.8;transition:color .2s}
+.service-list>a:last-child{border-bottom:1px solid #becddd}
+.service-list small{display:block;color:#71869e;font-size:10px;letter-spacing:.08em;margin-bottom:5px}
+.service-plus{font-size:24px;line-height:1;flex-shrink:0;font-weight:400;transition:transform .2s}
+.service-list a:hover{color:#5478a8}.service-list a:hover .service-plus{transform:rotate(90deg)}
+body .business-more{width:100%;margin-top:30px;text-align:center}
+/* Corporate footer, without repeating the main navigation. */
+body .footer-corporate{background:#dce5e9;padding:65px 0 22px;color:#193048}
+.footer-groups{display:grid;grid-template-columns:1.2fr 1fr 1.15fr;gap:50px}
+body .footer-company img{display:block;width:250px;max-width:100%;height:auto;margin:-12px 0 15px}
+.footer-company-name{font-size:18px;font-weight:600;margin:0 0 15px}
+.footer-company address{font-style:normal;font-size:13px;line-height:2}
+.footer-company .footer-email{display:inline-block;font-size:13px;margin-top:12px;text-underline-offset:4px}
+.footer-group h2{font-size:15px;letter-spacing:.12em;font-weight:500;color:#617d8c;margin:0 0 24px}
+.footer-group h2>span{display:block;font-size:11px;letter-spacing:.04em;margin-top:5px}
+body .footer-group nav{display:flex;flex-direction:column;gap:20px;max-width:none}
+body .footer-group nav a{display:block;font-size:14px;line-height:1.9;text-decoration:none}
+body .footer-group nav a:hover{text-decoration:underline}
+body .footer-corporate .footer-bottom{display:flex;justify-content:center;text-align:center;margin-top:55px;padding-top:24px;border-top:1px solid #b8cbd4;font-size:12px}
+@media(max-width:1100px) and (min-width:851px){body #network>.wrap{gap:0 24px}.footer-groups{gap:30px}body #network .business-overview>h3{font-size:26px}}
+@media(max-width:850px){body #network>.wrap{display:flex;flex-direction:column;align-items:stretch}body #network .business-heading{order:0;gap:16px;margin:0;flex-wrap:wrap}body #network .business-heading .eyebrow{font-size:32px}body #network .business-heading h2{font-size:13px}body #network .network-flow{order:1;margin-top:24px;width:100%;flex-shrink:0}.business-overview{order:2;padding:10px 0 0}body #network .business-overview>h3{font-size:25px;line-height:1.8;margin-bottom:24px}.business-overview>p{font-size:15px;line-height:2.2}.service-list{margin-top:32px}.service-list>a{padding:23px 0;font-size:17px}body .business-more{margin-top:32px}body .footer-corporate{padding-top:45px}.footer-groups{display:flex;flex-direction:column;gap:38px}.footer-company{order:2}.footer-group{order:0}.footer-group h2{margin-bottom:18px}body .footer-group nav{gap:18px}body .footer-company img{width:245px}body .footer-corporate .footer-bottom{margin-top:38px}}
+@media(prefers-reduced-motion:reduce){.service-plus,.service-list>a{transition:none}}
+
+/* Preserve the original Business heading treatment. */
+body #network .business-heading{display:block;margin-bottom:20px}
+body #network .business-heading .eyebrow{font-size:14px;font-weight:700;letter-spacing:.16em;margin:0 0 18px}
+body #network .business-heading h2{font-size:clamp(26px,3vw,36px);font-weight:600;line-height:1.6;letter-spacing:.04em;margin:0 0 22px}
+@media(max-width:850px){body #network .business-heading{margin-bottom:0}body #network .business-heading .eyebrow{font-size:11px;margin-bottom:12px}body #network .business-heading h2{font-size:29px}}
+
+/* Company details, followed directly by its policy links. */
+body .footer-corporate .footer-groups{display:block}
+body .footer-corporate .footer-company-policies{display:flex;flex-direction:column;align-items:flex-start;gap:12px;max-width:none;margin-top:22px}
+body .footer-corporate .footer-company-policies a{display:block;font-size:12px;line-height:1.9;color:#536b80;text-decoration:none;overflow-wrap:anywhere}
+body .footer-corporate .footer-company-policies a:hover{text-decoration:underline}
+/* Small photo banners link directly to the existing landing pages. */
+body .footer-corporate .footer-groups{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:50px}
+.footer-lp-area h2{font-size:13px;font-weight:500;letter-spacing:.1em;color:#617d8c;margin:0 0 18px}
+.footer-lp-area h2 span{display:block;font-size:11px;letter-spacing:.03em;margin-top:4px}
+.footer-lp-banners{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:520px}
+body .lp-banner{display:flex;align-items:stretch;min-width:0;height:84px;background:#1b354f;color:#fff;overflow:hidden;text-decoration:none;transition:opacity .2s}
+body .lp-banner:hover{opacity:.82}
+body .lp-banner img{display:block;flex:0 0 32%;width:32%;height:100%;object-fit:cover;object-position:35% center}
+.lp-banner>span{display:flex;flex-direction:column;justify-content:center;min-width:0;padding:8px 10px}
+.lp-banner small{display:block;font-size:10px;line-height:1.5;color:#bdd1e6;margin-bottom:4px}
+.lp-banner strong{display:block;font-size:12px;line-height:1.6;font-weight:600}
+@media(max-width:850px){body .footer-corporate .footer-groups{display:flex;flex-direction:column;gap:32px}.footer-lp-area{order:3}.footer-lp-banners{gap:12px}body .lp-banner{height:80px}.lp-banner>span{padding:7px 8px}.lp-banner strong{font-size:11px}.lp-banner small{font-size:9px}}
+@media(max-width:360px){.footer-lp-banners{grid-template-columns:1fr;max-width:260px}body .lp-banner{height:76px}.lp-banner strong{font-size:12px}.lp-banner small{font-size:10px}}
+@media(prefers-reduced-motion:reduce){body .lp-banner{transition:none}}
+
+/* Match the focal point of each landing page's own hero image. */
+body .lp-banner img[src$="lp-support-hero.webp"]{object-position:65% center}
+body .lp-banner img[src$="lp-opening-hero.webp"]{object-position:80% center}
+body .lp-banner img[src$="lp-partner-hero.webp"]{object-position:50% center}
+
+body .footer-policy-heading{font-size:13px;font-weight:500;letter-spacing:.1em;color:#617d8c;margin:28px 0 18px}
+body .footer-policy-heading span{display:block;font-size:11px;letter-spacing:.03em;margin-top:4px}
+body .footer-corporate .footer-company-policies{margin-top:0}

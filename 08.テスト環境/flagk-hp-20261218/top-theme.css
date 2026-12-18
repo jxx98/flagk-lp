@@ -1,0 +1,88 @@
+/* Shared visual theme: precise lines, calm motion, navy and blue-grey.
+   Deliberately scoped to TOP sections; the original hero is untouched. */
+.page-index main>.top-section{position:relative;isolation:isolate;overflow:hidden;border-top:1px solid #dee6ef}
+.page-index main>.top-section>.wrap{position:relative;z-index:2}
+.page-index main>.top-section .title-pair{border-left:2px solid #6e92be;padding-left:18px}
+.page-index main>.top-section .title-pair>.eyebrow{color:#6280a3;font-size:13px;letter-spacing:.15em}
+.page-index main>.top-section .title-pair>h2{color:#183651;font-weight:600;letter-spacing:.02em}
+.page-index #purpose,.page-index #recruit{background:#fff}
+.page-index #network{background:#f0f4f9}
+.page-index #quality-preview{background:#f8fafd;border-top:1px solid #dee6ef;padding-top:66px}
+.page-index #news{background:#f3f6fa}
+.section-signal{position:absolute;right:-6%;bottom:-60px;width:min(64%,780px);height:calc(100% + 80px);color:#6d92be;opacity:.12;pointer-events:none;z-index:0;overflow:visible}
+.section-signal g{stroke:currentColor;stroke-width:1;vector-effect:non-scaling-stroke}
+.section-signal-trace{stroke:currentColor;stroke-width:1.5;stroke-dasharray:6 94;stroke-dashoffset:6;opacity:.7;animation:section-signal-travel 12s linear infinite;animation-play-state:paused}
+.motion-active>.section-signal .section-signal-trace,.motion-active .numbers-panel>.section-signal .section-signal-trace{animation-play-state:running}
+.page-index .top-section>.section-watermark{bottom:14px;height:clamp(92px,12vw,180px);opacity:.15;z-index:0}
+.page-index #purpose>.section-watermark{left:0;right:0;bottom:0;opacity:.10}
+.page-index #purpose .watermark-track{animation-duration:62s;animation-direction:reverse}
+.page-index #quality-preview .watermark-track{animation-duration:65s}
+.page-index #recruit .watermark-track{animation-duration:56s;animation-direction:reverse}
+.page-index #news .watermark-track{animation-duration:70s}
+.page-index #purpose>.section-signal{opacity:.1;right:-18%;width:58%}
+.page-index #network>.section-signal{opacity:.1;right:-15%;width:67%}
+.page-index #quality-preview>.section-signal{opacity:.08;right:-18%}
+.page-index #recruit>.section-signal{opacity:.1;right:-12%;transform:scaleX(-1)}
+.page-index #news>.section-signal{opacity:.08;right:-18%}
+/* Dark panels use the same motif, with finer light lines. */
+.page-index #partners,.page-index #contact{background:linear-gradient(115deg,#132b44,#1b3855);color:#eff5fc}
+.page-index #partners>.section-signal,.page-index #contact>.section-signal{color:#9cbce4;opacity:.19}
+.page-index #partners>.section-watermark,.page-index #contact>.section-watermark{opacity:.09}
+.page-index #partners .watermark-track>span,.page-index #contact .watermark-track>span{-webkit-text-stroke-color:#c1d5ee}
+.page-index #contact .watermark-track{animation-duration:58s;animation-direction:reverse}
+.page-index main>#partners .title-pair>.eyebrow,.page-index main>#contact .title-pair>.eyebrow{color:#a7bfdc}
+.page-index main>#partners .title-pair>h2,.page-index main>#contact .title-pair>h2{color:#f3f7fe}
+.page-index #partners .title-pair{border-color:#819fc6}
+.page-index #numbers .numbers-panel{position:relative;isolation:isolate;background:linear-gradient(115deg,#132b44,#1b3855)}
+.page-index #numbers .numbers-panel>.section-signal{position:absolute;z-index:0;right:-10%;bottom:-50px;opacity:.17;color:#9cbce4}
+.page-index #numbers .numbers-panel>.section-watermark{opacity:.10}
+.page-index #numbers .numbers-panel>:not(.section-watermark):not(.section-signal){position:relative;z-index:2}
+.page-index #numbers .title-pair{border-color:#819fc6}
+.page-index main>#numbers .title-pair>.eyebrow{color:#a7bfdc}
+.page-index main>#numbers .title-pair>h2{color:#f3f7fe}
+/* Photography remains a content panel, never a full background. */
+.page-index .purpose-visual,.page-index .top-recruit-photo{position:relative;isolation:isolate;border:0;padding:0;background:transparent}
+.page-index .purpose-visual:after,.page-index .top-recruit-photo:after{content:'';position:absolute;right:0;top:0;width:58px;height:58px;border-right:2px solid #86a6cd;border-top:2px solid #86a6cd;pointer-events:none}
+.page-index .support-service-card{border-color:#cad8e8;background:#ffffffed}
+.page-index .support-card-copy{border-top:1px solid #dae4ef}
+.page-index .service-category{color:#6280a3}
+.page-index .top-company-facts{border-color:#d6e1ed}
+.page-index .quality-diagram{position:relative;background:#ffffffdf;border:1px solid #cbd9e9;border-radius:0}
+.page-index .quality-stage{border-radius:0;border-top:2px solid #83a2c9;background:#f8fafd}
+.page-index .quality-stage-number{color:#e6edf6}
+.page-index .quality-foundation{background:#e7eef7}
+.page-index .partner-role-map>div:not(.partner-role-connector){background:#17344e80;border-color:#7694b77a}
+.page-index .news-section .timeline{background:#f3f6faeb;padding:0 0 0 20px;border-left:1px solid #c7d6e7}
+.page-index .news-section .timeline li{border-color:#cedce9}
+/* Solid enough button surfaces keep moving typography behind the content. */
+.page-index .top-section .destination-link{position:relative;background:#f8fafd;border-color:#8da8c9;color:#244a75;border-radius:0;min-height:54px}
+.page-index .top-section .destination-link:hover{background:#e8f0fa;border-color:#6388b7}
+.page-index #partners .destination-link,.page-index #numbers .destination-link{background:#183550;color:#eff5fc;border-color:#91adcf}
+.page-index #partners .destination-link:hover,.page-index #numbers .destination-link:hover{background:#234563}
+.page-index #contact .destination-link{background:#f6f9fd;color:#1b3c5d;border-color:#f6f9fd}
+.page-index #contact>.wrap{position:relative;z-index:2}
+.page-index .footer-corporate{border-top:1px solid #bacbdf;background:linear-gradient(110deg,#e6edf5,#dce6f0)}
+@keyframes section-signal-travel{0%{stroke-dashoffset:6;opacity:0}8%{opacity:.85}72%{opacity:.85}88%,100%{stroke-dashoffset:-100;opacity:0}}
+@media(max-width:850px){
+ .page-index main>.top-section .title-pair{padding-left:14px}
+ .page-index #quality-preview{padding-top:48px}
+ .section-signal{width:110%;right:-48%;bottom:-20px;opacity:.08}
+ .page-index .top-section>.section-watermark{font-size:90px;height:92px;opacity:.12}
+ .page-index #purpose>.section-signal{width:105%;right:-65%;opacity:.08}
+ .page-index #network>.section-signal{width:135%;right:-72%;opacity:.07}
+ .page-index #quality-preview>.section-signal,.page-index #news>.section-signal{right:-55%;opacity:.06}
+ .page-index #recruit>.section-signal{right:-55%;opacity:.08}
+ .page-index #partners>.section-signal,.page-index #contact>.section-signal{opacity:.13}
+ .page-index .purpose-visual:after,.page-index .top-recruit-photo:after{width:38px;height:38px}
+ .page-index .news-section .timeline{padding-left:0;border-left:0}
+ .page-index #numbers .numbers-panel>.section-signal{right:-35%;width:120%;opacity:.11}
+}
+@media(prefers-reduced-motion:reduce){.section-signal-trace{animation:none!important;stroke-dasharray:none;opacity:.4}}
+/* Contact uses .cta rather than .top-section: contain its decorative layer too. */
+.page-index #contact{position:relative;isolation:isolate;overflow:hidden}
+/* One shared inset for titles and prose; the accent sits outside their text axis. */
+.page-index main>.top-section>.wrap{padding-inline:24px}
+.page-index main>.top-section .title-pair{padding-left:0;border-left:0;position:relative}
+.page-index main>.top-section .title-pair:before{content:'';position:absolute;left:-18px;top:3px;bottom:3px;width:2px;background:#7698c2;pointer-events:none}
+.page-index #numbers .title-pair:before,.page-index #partners .title-pair:before{background:#91acd0}
+@media(max-width:850px){.page-index main>.top-section>.wrap{padding-inline:14px}.page-index main>.top-section .title-pair:before{left:-14px;width:1px}}

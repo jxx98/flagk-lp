@@ -1,0 +1,89 @@
+/* Illustration-led channel overview: three inputs, one shared operating team. */
+.channel-studio{position:relative;margin-top:46px;padding-top:38px;border-top:1px solid #d9dfe8}
+.studio-heading{display:flex;align-items:baseline;gap:22px;margin-bottom:24px}
+.page-index #network .studio-heading h3{font-size:23px;font-weight:600;line-height:1.6;color:#101d32;margin:0}
+.studio-sources{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.studio-source{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;padding:16px 28px 22px}
+.studio-source+article{border-left:1px solid #dce2ea}
+.studio-source-copy>span{display:block;font-size:12px;font-weight:600;line-height:1.7;letter-spacing:.09em;color:#62738a;margin:15px 0 10px}
+.studio-source h4{font-size:24px;line-height:1.65;font-weight:600;letter-spacing:.02em;color:#101d32;margin:0}
+.studio-connections{display:block;width:100%;height:66px;overflow:visible}
+.studio-rails path{stroke:#aabbd3;stroke-width:1;vector-effect:non-scaling-stroke}
+.studio-currents path{stroke:#4b70ac;stroke-width:2.5;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-dasharray:12 88;stroke-dashoffset:12;animation:studio-current 5s linear infinite;animation-delay:calc(var(--source)*-1.5s);animation-play-state:paused}
+.motion-active .studio-currents path{animation-play-state:running}
+.studio-destination{position:relative;display:grid;grid-template-columns:1fr 1fr auto;gap:30px;align-items:center;background:#101d32;color:#fff;border-radius:18px;padding:26px 36px}
+.studio-brand{display:flex;align-items:center;gap:22px}
+.studio-brand>span{font-size:11px;letter-spacing:.1em;line-height:1.8;color:#a7bee3;max-width:105px}
+.studio-brand>strong{font-size:38px;font-weight:600;letter-spacing:-.04em;line-height:1.2}
+.page-index #network .studio-destination>p{font-size:24px;font-weight:500;line-height:1.6;color:#fff;margin:0}
+.studio-destination>svg{width:40px;height:40px;stroke:#a7bee3;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+@keyframes studio-current{0%{stroke-dashoffset:12;opacity:0}10%{opacity:1}85%{opacity:1}100%{stroke-dashoffset:-100;opacity:0}}
+@media(min-width:851px) and (max-width:1100px){
+ .studio-source{padding-inline:18px}
+ .studio-source h4{font-size:21px}
+ .studio-destination{grid-template-columns:1fr 1fr;gap:24px;padding:25px 30px}
+ .studio-destination>svg{display:none}
+ .studio-brand{gap:16px}
+ .page-index #network .studio-destination>p{font-size:21px}
+}
+@media(max-width:850px){
+ .channel-studio{margin-top:32px;padding-top:28px}
+ .studio-heading{display:block;margin-bottom:24px}
+ .page-index #network .studio-heading h3{font-size:21px;margin-top:8px}
+ .studio-sources{display:grid;grid-template-columns:1fr;gap:14px;position:relative}
+ .studio-sources:before{content:'';position:absolute;left:48px;top:35px;bottom:-26px;width:1px;background:#aabbd3}
+ .studio-source,.studio-source+article{display:grid;grid-template-columns:100px minmax(0,1fr);gap:18px;padding:17px 18px 17px 0;border:0;border-radius:16px;background:#fff;text-align:left;align-items:center;z-index:1}
+ .studio-source:after{content:'';position:absolute;left:47px;bottom:-14px;width:3px;height:14px;border-radius:2px;background:#4b70ac;opacity:0;animation:studio-mobile-pass 5s linear infinite;animation-delay:calc(var(--source)*-1.5s);animation-play-state:paused}
+ .motion-active .studio-source:after{animation-play-state:running}
+ .studio-source-copy>span{font-size:10px;line-height:1.6;letter-spacing:.035em;margin:0 0 8px}
+ .studio-source h4{font-size:19px;line-height:1.65;letter-spacing:0}
+ .studio-connections{display:none}
+ .studio-destination{grid-template-columns:95px minmax(0,1fr);gap:18px;padding:24px 20px;margin-top:26px;border-radius:16px}
+ .studio-brand{display:block}
+ .studio-brand>span{display:block;font-size:8px;line-height:1.7;margin-bottom:8px}
+ .studio-brand>strong{display:block;font-size:31px}
+ .page-index #network .studio-destination>p{font-size:17px;line-height:1.8;letter-spacing:0}
+ .studio-destination>svg{display:none}
+}
+@keyframes studio-mobile-pass{0%,15%{opacity:0;transform:scaleY(.3)}35%,65%{opacity:1;transform:scaleY(1)}85%,100%{opacity:0;transform:scaleY(.3)}}
+
+/* One generated panorama, aligned across columns and cropped by subject on phones. */
+.studio-source {
+  padding-inline: 0;
+}
+.studio-source + article {
+  border-left: 0;
+}
+.studio-art {
+  width: 100%;
+  aspect-ratio: 1.28;
+  background: #07111f url("assets/sales-channels-tech.png") no-repeat;
+  background-size: 300% auto;
+  background-position: calc(var(--source) * 50%) center;
+}
+.studio-source:first-child .studio-art {
+  border-radius: 18px 0 0 18px;
+}
+.studio-source:last-child .studio-art {
+  border-radius: 0 18px 18px 0;
+}
+.studio-source-copy {
+  min-width: 0;
+}
+@media (max-width: 850px) {
+  .studio-source, .studio-source + article {
+    padding: 12px;
+    grid-template-columns: clamp(80px, 27vw, 120px) minmax(0, 1fr);
+  }
+  .studio-source .studio-art,
+  .studio-source:first-child .studio-art,
+  .studio-source:last-child .studio-art {
+    aspect-ratio: 1;
+    border-radius: 10px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .studio-currents, .studio-source::after {
+    display: none;
+  }
+}

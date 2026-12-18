@@ -1,0 +1,55 @@
+/* Body copy, excluding campaign headings and the hero. */
+#main :is(.home-canvas,.section,.editorial-contact) :is(p:not(.opportunity-label,.about-statement),dd,.co-history li,.opportunity-summary),
+#main .section li, .footer address { font-weight:500; }
+
+/* Keep the continuous side pattern visible through the tints. */
+.about-page #message { background:linear-gradient(120deg,#d9e9fc80,#c2d9f680); }
+.about-page #office,.biz-page .biz-tint { background:#dbe9fa80; }
+body:not(.page-index) main { isolation:isolate; position:relative; }
+body:not(.page-index) main::before,body:not(.page-index) main::after {
+  content:""; position:absolute; inset-block:0; left:0; z-index:-1;
+  width:clamp(76px,25vw,400px); pointer-events:none; opacity:.48;
+  background:radial-gradient(ellipse 145% 205px at -27% 50%,transparent 98%,#98b0d4 99%,transparent 100%) 0 0/100% 440px repeat-y,
+    radial-gradient(circle,#91acd1 1px,transparent 1.55px) 0 0/23px 23px;
+  mask-image:linear-gradient(to right,#000,transparent);
+}
+body:not(.page-index) main::after { left:auto; right:0; transform:scaleX(-1); }
+body:not(.page-index) main .section { background:transparent; }
+body:not(.page-index) main .section.tint { background:#e3ebf780; }
+
+@media(max-width:850px) {
+  .co-section .co-belief { grid-template-columns:minmax(0,1fr) auto; gap:0 12px; }
+  .co-belief > div { display:contents; }
+  .co-belief .co-copy { grid-column:1/-1; grid-row:2; }
+  .co-belief .co-flag { grid-area:1/2; width:clamp(84px,26vw,124px); }
+  .co-message-intro img { max-width:480px; object-position:50% 22%; }
+}
+@media(max-width:650px) and (orientation:portrait) {
+  .page-index .tech-hero { min-height:70vh; min-height:70svh; display:grid; align-items:center; }
+}
+#main .hero-bottom p { font-weight:500; }
+
+/* Shared type scale for the six corporate pages. */
+:root {
+  --copy-size: 1rem;
+  --action-size: clamp(.9375rem, 2vw, 1rem);
+  --section-size: clamp(26px, 2.8vw, 40px);
+}
+#main :is(.pagehero h1, .section h2, .section h3, .cta h2),
+#contact-form label:not(.privacy-consent) { font-weight:700; }
+#main :is(.section .title-pair h2, .co-section h2) { font-size:var(--section-size); }
+#main :is(.pagehero p, .section p:not(.lead,.contact-required-note), .section dd, .cta p, .contact-intro p:first-child) {
+  font-size:var(--copy-size);
+  font-weight:500;
+}
+#main .pagehero .crumb, #main .pagehero .crumb a { font-size:13px; }
+#main .detail-index a { font-size:clamp(14px,1.15vw,17px); font-weight:700; }
+#main .cta h2 { font-size:clamp(29px,3vw,40px); }
+#main :is(a.destination-link, a.biz-action, a.contact-panel-action, a.opportunity-link, .contact-form button.button),
+#main .home-canvas :is(#purpose,#numbers,#business) a.editorial-link {
+  font-size:var(--action-size);
+  font-weight:700;
+  line-height:1.5;
+}
+#main #numbers a.editorial-link { display:flex; margin-inline:auto; }
+#main .business-motion-toggle { font-family:inherit; }

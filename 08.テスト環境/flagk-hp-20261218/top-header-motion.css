@@ -1,0 +1,6 @@
+/* Restore the white sticky header; hero geometry comes from the original styles. */
+.page-index .header{background:#fff}
+/* Four separate rails carry light with staggered phases at the faster tempo. */
+.page-index .tech-hero .signal-trace{stroke-dasharray:70 930;animation:hero-multi-travel 8s linear infinite;animation-delay:var(--trace-delay,0s);opacity:.7}
+@keyframes hero-multi-travel{from{stroke-dashoffset:0}to{stroke-dashoffset:-1000}}
+@media(prefers-reduced-motion:reduce){.page-index .tech-hero .signal-trace{animation:none}}

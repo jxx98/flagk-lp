@@ -1,0 +1,41 @@
+/* A single management board replaces nested pale placeholder cards. */
+.page-index main>#quality-preview{background:#fff;border-top:0;padding-block:70px}
+.page-index #quality-preview>.section-signal{opacity:.05}
+.page-index .quality-board{border-radius:26px;background:#172d47;color:#fff;overflow:hidden;position:relative;box-shadow:0 18px 45px #172d4312}
+.page-index .quality-board-top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 32px;border-bottom:1px solid #ffffff21}
+.page-index .quality-status{font-size:12px;font-weight:600;border:1px solid #8bb0d36b;border-radius:999px;padding:5px 13px;color:#c2d8f0;white-space:nowrap}
+.page-index .quality-board-top p{font-size:13px;line-height:1.8;color:#b6c9df;margin:0}
+.page-index .quality-board-stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:34px 0 38px}
+.page-index .quality-board-stage{padding:0 34px;position:relative}
+.page-index .quality-board-stage+article{border-left:1px solid #ffffff24}
+.page-index .quality-board-phase{display:block;font-size:13px;font-weight:600;letter-spacing:.08em;color:#a9caee}
+.page-index .quality-board-stage svg{display:block;width:92px;height:92px;margin:25px 0 19px;stroke:#a9cff6;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.page-index .quality-board-stage:nth-child(2) svg{stroke:#8ed4df}
+.page-index .quality-board-stage:nth-child(3) svg{stroke:#bfc8ff}
+.page-index .quality-board-stage h3{font-size:25px;font-weight:600;line-height:1.5;color:#fff;margin:0 0 12px}
+.page-index .quality-board-stage p{font-size:14px;line-height:1.9;color:#c0cfdf;margin:0;max-width:240px}
+.page-index .quality-board-base{display:flex;align-items:center;gap:30px;padding:21px 32px;background:#244361;border-top:1px solid #9dbede29}
+.page-index .quality-board-base span{font-size:12px;color:#a9c5e4;white-space:nowrap}
+.page-index .quality-board-base strong{font-size:14px;line-height:1.8;font-weight:500;color:#eef5ff}
+.page-index .quality-wave{stroke-dasharray:180;stroke-dashoffset:0;animation:quality-wave-draw 5s ease-in-out infinite;animation-play-state:paused}
+.page-index .motion-active .quality-wave{animation-play-state:running}
+@keyframes quality-wave-draw{0%,12%{stroke-dashoffset:180;opacity:.35}45%,90%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:.35}}
+@media(max-width:850px){
+ .page-index main>#quality-preview{padding-block:52px}
+ .page-index .quality-board{border-radius:20px}
+ .page-index .quality-board-top{display:block;padding:22px}
+ .page-index .quality-status{display:inline-block}
+ .page-index .quality-board-top p{font-size:12px;margin-top:12px}
+ .page-index .quality-board-stages{grid-template-columns:1fr;padding:0 22px}
+ .page-index .quality-board-stage{display:grid;grid-template-columns:64px 1fr;gap:7px 20px;padding:25px 0}
+ .page-index .quality-board-stage+article{border-left:0;border-top:1px solid #ffffff24}
+ .page-index .quality-board-stage svg{grid-column:1;grid-row:1 / 4;width:64px;height:64px;align-self:center;margin:0}
+ .page-index .quality-board-phase,.page-index .quality-board-stage h3,.page-index .quality-board-stage p{grid-column:2}
+ .page-index .quality-board-phase{font-size:11px}
+ .page-index .quality-board-stage h3{font-size:22px;margin:0}
+ .page-index .quality-board-stage p{font-size:13px;max-width:none}
+ .page-index .quality-board-base{display:block;padding:20px 22px}
+ .page-index .quality-board-base span{display:block;margin-bottom:7px}
+ .page-index .quality-board-base strong{display:block;font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){.page-index .quality-wave{animation:none}}

@@ -1,0 +1,67 @@
+.page-contact .contact-layout {
+  grid-template-columns:minmax(0,1fr); max-width:780px;
+  gap:36px;
+}
+.page-contact .contact-intro h2 { font-size:clamp(24px,2.45vw,36px); }
+.contact-intro p { margin:28px 0 0; line-height:1.95; color:#384f6d; }
+.contact-intro .contact-required-note { font-size:14px; margin-top:18px; }
+.page-contact .contact-form {
+  scroll-margin-top:112px; display:grid; grid-template-columns:minmax(0,1fr);
+  gap:25px; min-width:0; margin:0; padding:0;
+  border:0; background:transparent; overflow:visible; box-shadow:none;
+}
+.contact-form .field { min-width:0; gap:10px; }
+.contact-form .field label { color:#172b48; font-weight:700; font-size:16px; }
+.page-contact .required {
+  display:inline-block; vertical-align:middle; padding:3px 8px;
+  margin:0 0 2px 10px; background:#e4effe; color:#26568c;
+  border-radius:5px; font-size:12px; font-weight:700; line-height:1.4;
+}
+.contact-intro .required { margin:0 6px 2px 0; }
+.contact-form .field :is(select,input,textarea) {
+  font:inherit; font-size:16px; line-height:1.6; color:#172b48;
+  min-height:54px; padding:13px 16px; border:1px solid #b5cbe3;
+  background-color:#f4f8fe; border-radius:10px;
+  transition:border-color .2s,background-color .2s;
+}
+.contact-form .field select { padding-right:40px; cursor:pointer; }
+.contact-form .field textarea { min-height:180px; }
+.contact-form .field :is(select,input,textarea):focus {
+  background-color:white; border-color:#2863a4; outline:3px solid #d3e5fc;
+}
+.contact-form small { color:#47617e; font-size:14px; line-height:1.6; }
+.contact-policy { padding-top:18px; border-top:1px solid #cad9ed; }
+.privacy-consent {
+  display:flex; align-items:center; justify-content:center; gap:10px;
+  min-height:44px; font-size:15px; cursor:pointer;
+}
+.privacy-consent input { width:20px; height:20px; flex:none; accent-color:#25486b; margin:0; }
+.privacy-consent a { color:#245690; text-decoration:underline; text-underline-offset:4px; }
+.page-contact .button {
+  display:flex; width:fit-content; margin-inline:auto; min-height:54px;
+  padding:12px 32px; border:0; border-radius:999px; background:#25476b; color:#fff;
+  font:inherit; font-size:16px; font-weight:700; letter-spacing:.025em;
+}
+.page-contact .button:is(:hover,:focus-visible) { background:#dceaff; color:#172b48; }
+#review-dialog {
+  width:min(90%,620px); max-height:85dvh; margin:auto; padding:clamp(20px,4vw,42px);
+  border:none; border-radius:18px; color:#172b48; background:white; overscroll-behavior:contain;
+}
+#review-dialog::backdrop { background:#101d35a6; }
+#review-title { font-size:clamp(22px,2vw,28px); line-height:1.45; margin:0; }
+#review-description { font-size:14px; color:#425c7d; margin:12px 0 22px; }
+#review-values { margin:0 0 26px; }
+#review-values dt { padding-top:12px; margin:12px 0 4px; border-top:1px solid #cbdcf0; color:#315d92; font-size:14px; font-weight:700; }
+#review-values dd { margin:0; line-height:1.7; font-size:16px; overflow-wrap:anywhere; white-space:pre-wrap; }
+@media(max-width:950px) {
+  .page-contact .contact-layout { gap:28px; }
+  .contact-intro p { margin-top:18px; }
+  .page-contact .contact-form { gap:22px; scroll-margin-top:92px; }
+}
+@media(max-width:370px) {
+  .privacy-consent { font-size:13px; gap:6px; }
+  .privacy-consent .required { margin-left:5px; }
+  .contact-form .field select { padding-left:10px; padding-right:30px; background-position:right 9px center; }
+}
+.page-contact #company:optional { background-color:#fff; }
+.page-contact label:has(+ #company:optional) #company-status { background:#eef1f5; color:#445569; }

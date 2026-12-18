@@ -1,0 +1,27 @@
+/* TOP-first review: one heading system, factual service labels, contact-only actions. */
+.page-index main .section .title-pair>.eyebrow{font-size:13px;font-weight:700;letter-spacing:.12em;margin:0 0 14px}
+.page-index main .section .title-pair>h2{font-size:clamp(28px,3vw,36px);font-weight:600;line-height:1.65;letter-spacing:.03em;margin:0 0 24px}
+.page-index .section p{font-size:15px;line-height:2.1}
+.page-index .purpose-copy .lead{font-size:18px;line-height:2;margin:25px 0 18px}
+.page-index .service-list>.eyebrow{display:block;font-size:11px;letter-spacing:.1em;margin-bottom:12px}
+.page-index .service-entry{padding:22px 0;border-top:1px solid #becddd;font-size:17px;font-weight:500;line-height:1.8}
+.page-index .service-entry:last-child{border-bottom:1px solid #becddd}
+.page-index .quality-preview p{font-size:14px;line-height:2;margin:12px 0 0;color:#60738b}
+.page-index .top-recruit-copy>h3{font-size:27px;line-height:1.75;letter-spacing:.02em}
+.page-index .partner-card{cursor:default}
+.page-index .partner-card .destination-link{margin-top:4px}
+.page-index .partner-card p{max-width:720px}
+.page-index .cta>.wrap{display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center}
+.page-index .cta .eyebrow{margin-bottom:14px}
+.page-index .cta h2{margin:0 0 18px}
+.page-index .cta p{margin:0}
+.page-index .cta .destination-link{background:#f5f8fc;color:#193048;border-color:#f5f8fc;min-width:270px}
+.page-index .cta .destination-link:hover{background:#dce8f7;color:#193048;border-color:#dce8f7}
+body .footer-corporate .footer-groups{display:block}
+body .footer-company-policies>span{display:block;font-size:12px;line-height:1.9;color:#536b80}
+@media(max-width:850px){.page-index main .section .title-pair>.eyebrow{font-size:11px;margin-bottom:12px}.page-index main .section .title-pair>h2{font-size:27px;line-height:1.65;margin-bottom:22px}.page-index .purpose-copy .lead{font-size:17px}.page-index .top-recruit-copy>h3{font-size:23px}.page-index .service-entry{font-size:16px}.page-index .cta .destination-link{width:100%;min-width:0;max-width:360px}.page-index .quality-preview p{font-size:13px}}
+/* Let the diagram caption grow with its text instead of escaping a fixed height. */
+.page-index .network-flow.nf-cloud{height:auto;min-height:0;padding-top:675px;padding-bottom:28px}
+.page-index .nf-cloud .nf-impact{position:relative;top:auto;left:auto;width:100%;transform:none}
+.page-index #network .nf-impact h3 br{display:block}
+@media(max-width:850px){.page-index .network-flow.nf-cloud{height:auto;padding-top:566px;padding-bottom:32px}.page-index #network .business-overview{padding-top:10px}}

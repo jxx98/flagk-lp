@@ -1,0 +1,17 @@
+/* TOP: name the destination and make all detail links recognisable. */
+body .destination-link{display:inline-flex;align-items:center;justify-content:space-between;gap:22px;max-width:100%;width:max-content;min-width:0;min-height:48px;box-sizing:border-box;border:1px solid #a9bbd1;padding:12px 18px;text-decoration:none;font-size:14px;font-weight:600;line-height:1.7;letter-spacing:.01em;transition:background .2s,border-color .2s,color .2s}
+body .destination-link:after{content:'＋';font-size:20px;font-weight:400;line-height:1;flex-shrink:0;transition:transform .2s}
+body .destination-link:hover,body a:hover .destination-link{background:#eaf0f7;border-color:#688bb8;color:#193b61}
+body .destination-link:hover:after,body a:hover .destination-link:after{transform:rotate(90deg)}
+body #network .nf-actions{margin-top:26px;padding:0;border:0}
+body #network .nf-actions .destination-link{width:max-content;max-width:100%;padding:12px 18px;gap:22px;font-size:14px}
+body .connect-card .destination-link,body .cta .destination-link{border-color:#a9bfd8;color:#edf4ff;background:#14213940}
+body .connect-card:hover .destination-link,body .cta .destination-link:hover{background:#ffffff14;border-color:#d6e5fa;color:#fff}
+@media(max-width:850px){body .destination-link,body #network .nf-actions .destination-link{font-size:13px;padding:12px 15px;gap:16px}body .business-item .destination-link{width:100%}body .cta .destination-link{width:100%}body .connect-card .destination-link{font-size:12px}}
+@media(prefers-reduced-motion:reduce){body .destination-link,body .destination-link:after{transition:none}}
+/* Policy links sit apart from the main page navigation. */
+body .footer .footer-policies{display:flex;flex-wrap:wrap;gap:12px 28px;max-width:none;margin-top:30px;padding-top:22px;border-top:1px solid #cbd7e5}
+body .footer .footer-policies a{display:block;font-size:12px;line-height:1.9;color:#536b87;text-decoration:none}
+body .footer .footer-policies a:hover{text-decoration:underline}
+body .purpose-visual:before{bottom:28px}
+@media(max-width:850px){body .footer .footer-policies{flex-direction:column;gap:14px;margin-top:24px}body .purpose-visual:before{bottom:20px}}

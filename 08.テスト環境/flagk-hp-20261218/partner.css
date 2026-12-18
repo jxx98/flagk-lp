@@ -1,0 +1,65 @@
+.partner-page #partnership .biz-feature > img { aspect-ratio:1.42; }
+.partner-page #partnership h3 { margin-top:18px; }
+.partner-page #partnership .biz-feature h3 { font-size:clamp(19px,2.15vw,32px); }
+.partner-page #partnership .biz-alliance h3 { flex:none; margin-top:6px; }
+.partner-page .biz-alliance p { margin-top:8px; }
+/* 協業までの流れ */
+.partner-flow {
+  --size: 84px;
+  --gap: 32px;
+  display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:var(--gap);
+  counter-reset:step; list-style:none; margin:0; padding:0;
+}
+.partner-flow li { position:relative; counter-increment:step; --delay:0s; }
+.partner-flow li:nth-child(2) { --delay:1.2s; }
+.partner-flow li:nth-child(3) { --delay:2.4s; }
+.partner-flow li:nth-child(4) { --delay:3.6s; }
+.flow-icon {
+  display:grid; place-items:center; width:var(--size); height:var(--size);
+  border-radius:50%; margin:0 auto 20px; color:white; background:#285897;
+  box-shadow:0 0 0 6px #e7f1ff;
+}
+.flow-icon svg { width:51%; height:auto; }
+.partner-flow li:last-child .flow-icon { background:#18365e; }
+.partner-flow li:not(:last-child)::after {
+  content:""; position:absolute; top:calc(var(--size)/2 - 1px);
+  left:calc(50% + var(--size)/2 + 6px);
+  width:calc(100% + var(--gap) - var(--size) - 12px); height:2px;
+  background:linear-gradient(#3478bd,#3478bd) left top / 100% 100% no-repeat #ccdaed;
+}
+.partner-page .partner-flow h3 { margin:0; text-align:center; font-size:clamp(18px,1.6vw,22px); }
+.partner-flow h3::before {
+  content:"STEP " counter(step,decimal-leading-zero); display:block;
+  color:#3167a5; letter-spacing:.12em; font-size:13px; margin-bottom:5px;
+}
+.partner-page .partner-flow p { margin:10px 0 0; }
+@media(prefers-reduced-motion:no-preference) {
+  .partner-flow.is-playing .flow-icon {
+    animation:flow-light .52s ease-out var(--delay) backwards;
+  }
+  .partner-flow.is-playing li:not(:last-child)::after {
+    animation:flow-trace .95s ease-in-out calc(var(--delay) + .25s) backwards;
+  }
+}
+@keyframes flow-light {
+  from { background:#edf4ff; color:#315990; box-shadow:0 0 0 1px #c7dbf4; }
+  65% { transform:scale(1.06); box-shadow:0 0 0 10px #daeaff; }
+}
+@keyframes flow-trace { from { background-size:var(--start,0% 100%); } }
+@media(min-width:721px) and (max-width:950px) {
+  .partner-page .co-index { grid-template-columns:repeat(3,1fr); }
+}
+@media(max-width:950px) {
+  .partner-page #partnership .biz-feature > img { aspect-ratio:2; object-position:50% 40%; }
+  .partner-flow { --size:56px; --gap:32px; --start:100% 0%; grid-template-columns:1fr; }
+  .partner-flow li { padding-left:78px; }
+  .flow-icon { position:absolute; top:0; left:0; }
+  .partner-page .partner-flow h3 { text-align:left; }
+  .partner-flow li:not(:last-child)::after {
+    left:calc(var(--size)/2 - 1px); top:calc(var(--size) + 6px);
+    bottom:calc(6px - var(--gap)); width:2px; height:auto;
+  }
+}
+@media(max-width:370px) {
+  .partner-page #products .biz-action { gap:6px; padding-left:12px; }
+}

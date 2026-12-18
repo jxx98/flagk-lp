@@ -1,0 +1,195 @@
+/* TOP refinement: clear service entries, restrained corporate presentation.
+   Scoped below the original hero; no hero selectors or shared token changes. */
+.page-index main>.top-section{padding:76px 0;border-top-color:#e0e7ee}
+.page-index main>.top-section:after{display:none}
+.page-index main .top-section .title-pair{padding:0;border:0;margin:0 0 28px}
+.page-index main .top-section .title-pair>.eyebrow{font-size:11px;letter-spacing:.17em;color:#5b789b;margin:0 0 12px}
+.page-index main .top-section .title-pair>h2{font-size:clamp(28px,2.8vw,38px);line-height:1.5;font-weight:600;margin:0;letter-spacing:.02em}
+.page-index .top-section p{line-height:2;color:#586c82}
+.page-index .top-section .destination-link{background:transparent;border:1px solid #a6b8cb;border-radius:0;box-shadow:none;min-height:52px;transition:background .2s,border-color .2s}
+.page-index .top-section .destination-link:hover{background:#eaf0f7;border-color:#4d729e;box-shadow:none}
+.page-index .purpose-layout{gap:64px;align-items:center}
+.page-index .purpose-visual{padding:0;border:0;background:none;overflow:hidden}
+.page-index .purpose-visual:before{display:none}
+.page-index .purpose-visual>img{height:auto;aspect-ratio:4/3;filter:none;object-fit:cover;object-position:center}
+.page-index #purpose .about-message{font-size:clamp(24px,2.6vw,34px);line-height:1.6;margin-bottom:22px}
+.top-company-facts{margin-top:24px;padding-top:18px;border-color:#e0e7ee}
+/* Two service cards form the primary entry; channels remain a supplement. */
+.page-index main>#network.service-showcase{padding:76px 0;background:#f3f6f9}
+.page-index #network.service-showcase>.wrap{display:block}
+.showcase-head{display:flex;justify-content:space-between;gap:40px;align-items:flex-end;margin-bottom:32px}
+.page-index #network .showcase-head .business-heading{display:block;grid-column:auto;margin:0}
+.page-index #network .showcase-head>p{max-width:420px;margin:0;font-size:14px;line-height:1.95}
+.support-service-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
+.support-service-card{min-width:0;background:#fff;border:1px solid #dce4ed}
+.support-service-card figure{margin:0;overflow:hidden}
+.support-service-card figure img{display:block;width:100%;height:auto;aspect-ratio:2.1/1;object-fit:cover;object-position:center}
+.support-card-copy{padding:24px 28px 28px}
+.service-category{display:block;color:#67809e;font-size:10px;line-height:1.7;letter-spacing:.09em;font-weight:500}
+.page-index .support-card-copy h3{font-size:23px;line-height:1.6;font-weight:600;margin:10px 0 12px;color:#19364f}
+.page-index .support-card-copy p{font-size:14px;line-height:1.95;margin:0}
+.sales-channel-band{display:grid;grid-template-columns:190px minmax(0,1fr);gap:35px;align-items:center;border-top:1px solid #cbd7e4;margin-top:34px;padding-top:30px}
+.channel-heading h3{font-size:17px;line-height:1.6;font-weight:600;color:#203d58;margin:8px 0 0}
+.page-index #network .sales-channel-band .network-flow.nf-compact{grid-template-columns:minmax(0,1fr) 130px;gap:42px;min-height:160px;margin:0;padding:0;width:100%}
+.page-index #network .sales-channel-band .nf-sources{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.page-index #network .sales-channel-band .nf-source{min-height:96px;padding:14px 12px;border-radius:0;box-shadow:none;z-index:2}
+.page-index #network .sales-channel-band .nf-source h3{font-size:14px;margin:7px 0 0;line-height:1.6;overflow-wrap:anywhere}
+.page-index #network .sales-channel-band .nf-source p,.page-index #network .sales-channel-band .nf-icon{display:none}
+.page-index #network .sales-channel-band .nf-source .nf-label{font-size:8px;letter-spacing:.025em;line-height:1.6}
+.page-index #network .sales-channel-band .nf-hub{width:116px;box-shadow:none;border-radius:3px;aspect-ratio:1}
+.page-index #network .sales-channel-band .nf-hub:after{display:none}
+.page-index #network .sales-channel-band .nf-hub-inner{padding:10px 6px}
+.page-index #network .sales-channel-band .nf-hub strong{font-size:28px;margin:4px 0}
+.page-index #network .sales-channel-band .nf-hub .nf-label{font-size:7px}
+.page-index #network .sales-channel-band .nf-hub p{font-size:9px;color:#d1e0f1}
+.showcase-action{display:flex;justify-content:center}
+.page-index #network .showcase-action .destination-link{margin-top:32px;min-width:290px;justify-content:space-between}
+/* Metrics first: illustrations identify each measure without overpowering it. */
+.page-index .numbers-panel{padding:44px 42px;background:#19344f;border:0;box-shadow:none}
+.page-index .numbers-panel:before{display:none}
+.page-index #numbers .top-section-head{align-items:center;gap:30px}
+.page-index #numbers .top-section-head .title-pair{margin:0}
+.page-index #numbers .results-intro{color:#b9cbe0;font-size:14px;line-height:1.9;margin:0}
+.page-index #numbers .results-visual-grid{margin-top:34px}
+.page-index #numbers .results-visual-stat,.page-index #numbers .results-visual-stat:first-child{gap:14px;padding:8px 24px}
+.page-index #numbers .stat>.results-symbol{width:84px;height:62px;color:#91abc9}
+.page-index #numbers .results-symbol:before{display:none}
+.page-index #numbers .results-value strong{font-size:64px;font-weight:500}
+.page-index #numbers .results-metric>h3{font-size:15px;margin:6px 0 14px}
+.page-index #numbers .top-section-action{margin-top:22px;text-align:center}
+.page-index #numbers .destination-link{margin-top:0;color:#f1f6ff;border-color:#8da7c3;background:transparent}
+.page-index #numbers .destination-link:hover{background:#ffffff0d;border-color:#c1d3e5}
+/* The quality frame is explicitly planned content, not a claim about operations. */
+.page-index main>.top-quality-section{padding-top:0}
+.page-index .quality-diagram{background:#f6f8fb;border:1px solid #d7e1eb;padding:26px}
+.quality-diagram-heading{margin-bottom:22px}
+.quality-stages{gap:20px}
+.quality-stage{min-height:155px;padding:22px;box-shadow:none;border-top-width:1px}
+.quality-stage-number{font-size:52px;right:14px;top:12px}
+.page-index .quality-stage h3{font-size:18px;margin-top:12px;line-height:1.75}
+.quality-stage-mark{height:20px;margin-top:15px;transform:scale(.8);transform-origin:left center}
+.quality-stage:not(:last-child):after{right:-20px;width:20px}
+.quality-foundation{margin-top:20px;padding:18px 22px;background:#e8eef5;border:0}
+.page-index .quality-foundation strong{font-size:13px}
+/* Recruitment and partnership are clear destinations, each with one action. */
+.page-index .top-partner-section{background:#19344f}
+.page-index .top-partner-section:before{display:none}
+.top-partner-layout{grid-template-columns:.85fr 1.15fr;gap:70px;align-items:center}
+.page-index .top-partner-section .title-pair{margin:0}
+.page-index .top-partner-section .title-pair>.eyebrow{color:#a7bfdc}
+.page-index .top-partner-section .title-pair>h2{font-size:clamp(27px,2.8vw,36px);line-height:1.7}
+.page-index .top-partner-copy .lead{font-size:18px;line-height:1.95;color:#eef4fc}
+.partner-role-map{margin:24px 0}
+.partner-role-map>div:not(.partner-role-connector){background:transparent;border-color:#96afca66;border-radius:0}
+.page-index .top-partner-copy>.partner-detail-note{font-size:13px;color:#b8cbe0}
+.page-index .top-partner-section .destination-link{color:#eff5ff;border-color:#93acc6;background:transparent}
+.page-index .top-partner-section .destination-link:hover{background:#ffffff0d;border-color:#d1dfee}
+.page-index .top-recruit-layout{gap:60px;align-items:center}
+.page-index .top-recruit-photo{padding:0;border:0;background:none}
+.page-index .top-recruit-photo img{aspect-ratio:3/2;height:auto;object-fit:cover}
+.page-index .top-recruit-copy>h3{font-size:clamp(23px,2.3vw,30px);line-height:1.75;margin-bottom:20px}
+.page-index .news-section{background:#f6f8fa}
+.page-index .news-layout{grid-template-columns:.65fr 1.7fr;gap:65px}
+.page-index .news-section .timeline li{padding:22px 0;display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px;align-items:baseline;border-color:#d8e1eb}
+.page-index .news-section .timeline li:first-child{padding-top:0}
+.page-index .news-section .timeline li>span{font-size:14px;line-height:1.9}
+.page-index #contact{padding:64px 0;background:#152e47}
+.page-index #contact p{color:#c2d1e1}
+@media(max-width:1100px) and (min-width:851px){
+ .sales-channel-band{grid-template-columns:1fr;gap:18px}.channel-heading{display:flex;align-items:center;gap:20px}.channel-heading h3{margin:0}
+ .page-index #network .sales-channel-band .nf-source{min-height:80px}.top-partner-layout{gap:38px}.support-card-copy{padding:22px}
+}
+@media(max-width:850px){
+ .page-index main>.top-section,.page-index main>#network.service-showcase{padding:52px 0}
+ .page-index main .top-section .title-pair{margin-bottom:24px}
+ .page-index main .top-section .title-pair>h2{font-size:27px;line-height:1.6}
+ .page-index .purpose-layout{gap:28px}.page-index .purpose-visual>img{aspect-ratio:3/2}
+ .showcase-head{display:block;margin-bottom:26px}.page-index #network .showcase-head .business-heading{margin-bottom:18px}
+ .page-index #network .showcase-head>p{max-width:none;font-size:14px}.desktop-break{display:none}
+ .support-service-cards{grid-template-columns:1fr;gap:24px}.support-service-card figure img{aspect-ratio:2/1}
+ .support-card-copy{padding:22px}.page-index .support-card-copy h3{font-size:21px;line-height:1.65;margin:8px 0 10px}
+ .page-index .support-card-copy p{font-size:14px;line-height:1.95}
+ .sales-channel-band{display:block;margin-top:28px;padding-top:24px}.channel-heading{margin-bottom:20px}.channel-heading h3{font-size:17px;margin-top:6px}
+ .page-index #network .sales-channel-band .network-flow.nf-compact{grid-template-columns:minmax(0,1fr) 110px;gap:32px;margin:0;min-height:0}
+ .page-index #network .sales-channel-band .nf-sources{grid-template-columns:1fr;gap:9px}
+ .page-index #network .sales-channel-band .nf-source{min-height:62px;padding:10px 12px}
+ .page-index #network .sales-channel-band .nf-source h3{margin:4px 0 0;font-size:13px}
+ .page-index #network .sales-channel-band .nf-hub{width:106px}
+ .page-index #network .showcase-action .destination-link{width:100%;min-width:0;margin-top:26px}
+ .page-index .numbers-panel{padding:29px 24px}.page-index #numbers .top-section-head{display:block}
+ .page-index #numbers .results-intro{margin:16px 0 0;font-size:13px}.page-index #numbers .results-intro br{display:none}
+ .page-index #numbers .results-visual-grid{margin-top:18px}
+ .page-index #numbers .results-visual-stat,.page-index #numbers .results-visual-stat:first-child{grid-template-columns:62px minmax(0,1fr);gap:20px;padding:22px 0}
+ .page-index #numbers .stat>.results-symbol{width:62px;height:55px}
+ .page-index #numbers .results-value strong{font-size:43px}.page-index #numbers .results-metric>h3{font-size:14px;margin-bottom:8px}
+ .page-index #numbers .top-section-action{margin-top:8px}
+ .page-index main>.top-quality-section{padding-top:0}.page-index .quality-diagram{padding:21px 18px}
+ .quality-diagram-heading{margin-bottom:20px}.quality-stage{min-height:0;padding:20px}.quality-stage-mark{transform:scale(.8)}
+ .page-index .quality-stage h3{font-size:17px}.quality-stage:not(:last-child):after{left:50%;right:auto;width:1px;height:20px}
+ .quality-foundation{padding:18px}.quality-foundation>div+div{padding:15px 0 0}
+ .top-partner-layout{grid-template-columns:1fr;gap:24px}.page-index .top-partner-copy .lead{font-size:16px}
+ .page-index .top-partner-section .title-pair>h2{font-size:27px;line-height:1.6}.partner-role-map{margin:22px 0}
+ .page-index .top-recruit-layout{gap:25px}.page-index .top-recruit-copy>h3{font-size:23px;margin-bottom:16px}
+ .page-index .news-layout{grid-template-columns:1fr;gap:8px}
+ .page-index .news-section .timeline li{grid-template-columns:1fr;gap:8px;padding:20px 0}.page-index .news-section .timeline li:first-child{padding-top:0}
+ .page-index #contact{padding:52px 0}.page-index #contact .destination-link{width:100%;max-width:360px}
+}
+@media(prefers-reduced-motion:reduce){.page-index .top-section .destination-link{transition:none}}
+/* Reference-inspired typography and imagery, with the FlagK palette retained. */
+.page-index main .top-section .title-pair>.eyebrow{font-size:14px;letter-spacing:.14em}
+.page-index .top-section p{font-size:16px}
+.page-index #network .showcase-head>p,.page-index .support-card-copy p{font-size:16px}
+.page-index .support-card-copy{padding:27px 28px 30px}
+.page-index .support-card-copy h3{font-size:25px}
+.service-category{font-size:12px;letter-spacing:.08em}
+.support-service-card figure img{transition:transform .65s ease}
+@media(hover:hover){.support-service-card:hover figure img{transform:scale(1.025)}}
+.page-index #network .sales-channel-band .nf-source .nf-label{font-size:10px;letter-spacing:.01em}
+.page-index #network .sales-channel-band .nf-source h3{font-size:15px}
+.page-index #network .sales-channel-band .nf-hub .nf-label{font-size:9px}
+.page-index #network .sales-channel-band .nf-hub p{font-size:11px}
+.page-index #network .sales-channel-band .network-flow.nf-compact{grid-template-columns:minmax(0,1fr) 150px;gap:40px;min-height:176px}
+.page-index #network .sales-channel-band .nf-hub{width:138px}
+.page-index #network .sales-channel-band .nf-hub strong{font-size:33px}
+.page-index #numbers .results-intro{font-size:16px}
+.page-index .news-section .timeline li>span{font-size:16px}
+.page-index .news-section .timeline li time{font-size:13px}
+.page-index .top-partner-copy>.partner-detail-note{font-size:14px}
+.page-index .quality-diagram-heading p{font-size:14px}
+.page-index .top-section .destination-link{font-size:15px;min-height:54px}
+@media(max-width:1100px) and (min-width:851px){.page-index #network .sales-channel-band .nf-source .nf-label{font-size:10px}}
+@media(max-width:850px){
+ .page-index main .top-section .title-pair>.eyebrow{font-size:13px}
+ .page-index .top-section p,.page-index #network .showcase-head>p,.page-index .support-card-copy p{font-size:16px;line-height:1.95}
+ .page-index .support-card-copy{padding:23px}
+ .page-index .support-card-copy h3{font-size:22px}
+ .page-index #network .sales-channel-band .network-flow.nf-compact{grid-template-columns:minmax(0,1fr) 126px;gap:28px;min-height:0}
+ .page-index #network .sales-channel-band .nf-hub{width:120px}
+ .page-index #network .sales-channel-band .nf-hub strong{font-size:30px}
+ .page-index #network .sales-channel-band .nf-hub .nf-label{font-size:8px}
+ .page-index #network .sales-channel-band .nf-hub p{font-size:10px}
+ .page-index #network .sales-channel-band .nf-source .nf-label{font-size:10px}
+ .page-index #network .sales-channel-band .nf-source h3{font-size:14px}
+ .page-index #numbers .results-intro{font-size:14px}
+ .page-index .top-section .destination-link{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){.support-service-card figure img{transition:none}.support-service-card:hover figure img{transform:none}}
+/* Keep the channel caption and diagram on one row on desktop. */
+.page-index #network .sales-channel-band .network-flow{grid-column:2;grid-row:1}
+@media(max-width:1100px) and (min-width:851px){.page-index #network .sales-channel-band .network-flow{grid-column:1;grid-row:auto}}
+/* Quiet, continuous outline typography behind the section content. */
+.page-index #network,.page-index #partners{overflow:hidden;isolation:isolate}
+.section-watermark{position:absolute;inset:auto 0 12px;height:clamp(90px,12vw,180px);overflow:hidden;pointer-events:none;user-select:none;z-index:0;opacity:.32}
+.watermark-track{display:flex;width:max-content;animation:section-outline-drift 48s linear infinite;animation-play-state:paused;will-change:transform}
+.watermark-track>span{display:block;flex:none;padding-right:80px;font-family:Arial,sans-serif;font-size:clamp(90px,12vw,180px);font-weight:700;line-height:1;letter-spacing:.025em;white-space:nowrap;color:transparent;-webkit-text-stroke:1px #829fbd}
+.motion-active>.section-watermark .watermark-track,.motion-active .numbers-panel>.section-watermark .watermark-track{animation-play-state:running}
+.page-index #partners>.section-watermark{opacity:.18;bottom:15px}
+.page-index #partners .watermark-track>span{padding-right:100px;-webkit-text-stroke-color:#d2e1f2}
+.page-index #partners .watermark-track{animation-direction:reverse;animation-duration:58s}
+.page-index #numbers .numbers-panel>.section-watermark{position:absolute;inset:18px 0 auto;height:clamp(90px,12vw,180px);opacity:.12;z-index:0}
+.page-index #numbers .watermark-track>span{-webkit-text-stroke-color:#d1e1f4}
+.page-index #numbers .numbers-panel>:not(.section-watermark){position:relative;z-index:1}
+.page-index #numbers .results-value strong{font-variant-numeric:tabular-nums}
+@keyframes section-outline-drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:850px){.section-watermark{bottom:10px;height:90px;opacity:.23}.watermark-track>span{font-size:90px;padding-right:40px}.page-index #numbers .numbers-panel>.section-watermark{height:100px;top:24px;opacity:.09}}
+@media(prefers-reduced-motion:reduce){.watermark-track{animation:none!important;will-change:auto}}

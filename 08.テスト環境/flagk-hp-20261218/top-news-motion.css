@@ -1,0 +1,12 @@
+/* Each news item responds independently, without implying a new link. */
+.page-index #news .timeline li{position:relative;isolation:isolate;transition:background-color .25s ease,box-shadow .25s ease}
+.page-index #news .timeline li:before{content:'';position:absolute;left:-15px;top:20px;bottom:20px;width:3px;border-radius:3px;background:#507eb5;transform:scaleY(0);transform-origin:center;transition:transform .25s ease}
+.page-index #news .timeline li>time,.page-index #news .timeline li>span{transition:transform .25s ease,color .25s ease}
+@media(hover:hover) and (pointer:fine){
+ .page-index #news .timeline li:hover{background:#edf3fb;box-shadow:15px 0 #edf3fb,-15px 0 #edf3fb}
+ .page-index #news .timeline li:hover:before{transform:scaleY(1)}
+ .page-index #news .timeline li:hover>time,.page-index #news .timeline li:hover>span{transform:translateX(7px);color:#315f9a}
+}
+.page-index #news .timeline li:focus-within{background:#edf3fb}
+.page-index #news .timeline li:focus-within:before{transform:scaleY(1)}
+@media(prefers-reduced-motion:reduce){.page-index #news .timeline li,.page-index #news .timeline li:before,.page-index #news .timeline li>time,.page-index #news .timeline li>span{transition:none}.page-index #news .timeline li:hover>time,.page-index #news .timeline li:hover>span{transform:none}}
