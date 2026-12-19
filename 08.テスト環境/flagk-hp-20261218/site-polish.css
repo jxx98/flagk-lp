@@ -76,9 +76,9 @@ body.page-index .footer-sitemap a:hover { color:#245991; text-decoration:underli
   body.page-index .home-footer-lps { width:min(100%,440px); margin:0; }
   body.page-index .home-footer-inner { grid-template-columns:minmax(0,1fr); justify-items:center; }
   body.page-index .home-footer :is(.home-footer-company,.home-footer-legal,.footer-sitemap) { width:min(100%,440px); }
-  body.page-index .home-footer .footer-sitemap { grid-template-columns:1fr; gap:0; padding:6px 0; }
-  .footer-sitemap div { display:grid; grid-template-columns:1.2fr 1.3fr 1fr; padding:0; }
-  .footer-sitemap div + div { border:0; }
+  body.page-index .home-footer .footer-sitemap { grid-template-columns:1.16fr 1fr 1.24fr; gap:0; padding:6px 0; }
+  .footer-sitemap div { display:contents; }
+  body.page-index .footer-sitemap a:is([href*="#profile"],[href*="#office"],[href="#footer-policy"]) { display:none; }
   body.page-index .footer-sitemap a { font-size:clamp(12px,3.3vw,14px); padding:0; justify-content:center; }
 }
 @media(max-width:720px) {
