@@ -172,22 +172,22 @@
 .biz-page #flow .biz-channels { grid-column:1/-1; display:grid; grid-template-columns:repeat(3,1fr); gap:3%; }
 .biz-page #flow .biz-channels li { flex-direction:column; align-items:start; gap:12px; scroll-margin-top:110px; }
 .biz-page #flow .biz-channels li:target { background:#ffffffa8; border-color:#316ac6; }
-.biz-page #flow .channel-map {
+.biz-page #flow .biz-channel-scenes {
   background:transparent; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); align-items:start;
   width:min(100%,550px); margin:auto; container-type:inline-size; text-align:center;
 }
-.biz-page #flow .channel-map a {
+.biz-page #flow .biz-channel-scenes a {
   display:grid; justify-items:center; margin:0; gap:6px; color:#193965;
   text-decoration:none; font-size:clamp(11px,3.55cqw,17px); line-height:1.6;
 }
-.channel-map a svg { width:84%; height:auto; }
-.channel-map a svg,.meeting-scene { filter:drop-shadow(0 7px 6px #28578824); }
-.channel-map a:is(:hover,:focus-visible) { text-decoration:underline; text-underline-offset:4px; }
-.meeting-map,.channel-map strong { grid-column:1/-1; }
+.biz-channel-scenes a svg { width:84%; height:auto; }
+.biz-channel-scenes a svg,.meeting-scene { filter:drop-shadow(0 7px 6px #28578824); }
+.biz-channel-scenes a:is(:hover,:focus-visible) { text-decoration:underline; text-underline-offset:4px; }
+.meeting-map,.biz-channel-scenes strong { grid-column:1/-1; }
 .meeting-map { width:100%; margin-top:6px; }
-.channel-map strong { font-size:clamp(16px,4cqw,22px); color:#17345c; }
+.biz-channel-scenes strong { font-size:clamp(16px,4cqw,22px); color:#17345c; }
 @media(max-width:950px) {
-  .biz-page #flow .channel-map { margin:24px auto 32px; max-width:460px; }
+  .biz-page #flow .biz-channel-scenes { margin:24px auto 32px; max-width:460px; }
 }
 @media(max-width:950px){
   .biz-page #flow .co-wrap,.biz-page #flow .biz-channels { grid-template-columns:minmax(0,1fr); gap:0; }
@@ -200,7 +200,7 @@
   .sales-scene .flag-wave { animation:flag-breeze 3s ease-in-out infinite alternate; }
   .sales-scene .notice { animation:success-float 3s ease-in-out infinite alternate; }
   .sales-trace { animation:route-run 2.8s linear infinite; }
-  .channel-map .map-detail { animation:brief-float 2.6s ease-in-out infinite alternate; }
+  .biz-channel-scenes .map-detail { animation:brief-float 2.6s ease-in-out infinite alternate; }
 }
 @keyframes route-run { to { stroke-dashoffset:-56; } }
 @keyframes bar-grow { 0%,100% { transform:scaleY(.45); } 40%,70% { transform:scaleY(1); } }
