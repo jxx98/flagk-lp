@@ -216,3 +216,14 @@
 @keyframes flag-breeze { to { transform:skewY(7deg) scaleX(.89); } }
 @keyframes success-float { to { transform:translate(542px,157px); } }
 @keyframes channel-cycle { to { transform:rotate(360deg); } }
+
+#strengths .strength-scene { margin-top:24px; max-width:410px; }
+@media (prefers-reduced-motion:no-preference) {
+  .strength-scene .brief-bubble { animation:brief-float 2.6s ease-in-out infinite alternate; }
+  .strength-scene .copy-line,.strength-scene .ai-glint { transform-box:fill-box; }
+  .strength-scene .copy-line { transform-origin:left center; animation:menu-copy 5s ease-in-out var(--delay,0s) infinite; }
+  .strength-scene .ai-glint { transform-origin:center; animation:menu-spark 2.5s ease-in-out infinite; }
+}
+@keyframes brief-float { to { transform:translateY(-8px); } }
+@keyframes menu-copy { 0%,100% { transform:scaleX(.18); } 18%,80% { transform:scaleX(1); } }
+@keyframes menu-spark { 50% { transform:scale(.72); opacity:.6; } }
