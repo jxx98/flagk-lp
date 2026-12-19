@@ -243,14 +243,14 @@
   position:relative; display:grid; justify-items:center; align-content:start; gap:8px;
   text-align:center; color:#244672; font-size:clamp(11px,3.45cqw,15px); font-weight:700; line-height:1.55;
 }
-.job-route svg { display:block; width:min(65%,80px); height:auto; }
+.job-route svg { display:block; width:min(90%,154px); height:auto; filter:drop-shadow(0 6px 6px #284d8221); }
 .job-route li + li::before {
-  content:""; position:absolute; top:min(10cqw,38px); left:0; width:8px; height:8px;
+  content:""; position:absolute; top:min(15cqw,76px); left:0; width:7px; height:7px;
   border:solid #4186c5; border-width:2px 2px 0 0; transform:translateX(-60%) rotate(45deg);
 }
 @media(prefers-reduced-motion:no-preference) {
   .job-route li:nth-child(2) { --step-delay:.9s; }
   .job-route li:nth-child(3) { --step-delay:1.8s; }
-  .job-route svg { animation:job-step 4.8s ease-in-out var(--step-delay,0s) infinite; }
+  .job-route .role-pop { animation:job-step 4.8s ease-in-out var(--step-delay,0s) infinite; }
 }
 @keyframes job-step { 0%,36%,100% { transform:translateY(0); } 16% { transform:translateY(-6px); } }
