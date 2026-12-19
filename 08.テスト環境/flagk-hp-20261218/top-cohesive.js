@@ -43,12 +43,4 @@
     observer.observe(end);
     observer.observe(document.querySelector('.home-footer'));
   }
-  const narrow = matchMedia('(max-width:720px)');
-  let idle;
-  window.addEventListener('scroll', () => {
-    if (!narrow.matches) return;
-    link.classList.add('is-scrolling');
-    clearTimeout(idle);
-    idle = setTimeout(() => link.classList.remove('is-scrolling'), 240);
-  }, { passive:true });
 })();
