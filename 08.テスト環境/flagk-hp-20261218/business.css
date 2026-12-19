@@ -198,14 +198,19 @@
   .sales-scene .travel { animation:route-run 2s linear infinite; }
   .sales-scene .bar { animation:bar-grow 4s ease-in-out var(--lag) infinite; }
   .sales-scene .flag-wave { animation:flag-breeze 3s ease-in-out infinite alternate; }
-  .sales-scene .notice { animation:success-float 3s ease-in-out infinite alternate; }
   .sales-trace { animation:route-run 2.8s linear infinite; }
   .biz-channel-scenes .map-detail { animation:brief-float 2.6s ease-in-out infinite alternate; }
 }
 @keyframes route-run { to { stroke-dashoffset:-56; } }
 @keyframes bar-grow { 0%,100% { transform:scaleY(.45); } 40%,70% { transform:scaleY(1); } }
 @keyframes flag-breeze { to { transform:skewY(7deg) scaleX(.89); } }
-@keyframes success-float { to { transform:translate(542px,157px); } }
+@media (min-width:951px) and (prefers-reduced-motion:no-preference) {
+  .sales-scene .notice { animation:success-float 3s ease-in-out infinite alternate; }
+}
+@keyframes success-float {
+  from { transform:translate(542px,168px); }
+  to { transform:translate(542px,157px); }
+}
 
 #strengths .strength-scene { margin-top:24px; max-width:410px; }
 @media (max-width:720px) {
