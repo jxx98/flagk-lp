@@ -766,10 +766,15 @@
   grid-area: action;
   justify-self: center;
   width: min(100%, 18rem);
-  gap: clamp(6px, 4cqi, 16px);
+  padding-inline: 48px 8px;
+  gap: 0;
   font-size: clamp(.8125rem, 5cqi, 1rem);
   font-weight: 700;
-  text-align: left;
+  text-align: center;
+}
+.opportunity-card a.opportunity-link > span {
+  flex: 1;
+  text-align: center;
 }
 
 .opportunity-card .opportunity-link::before {
