@@ -208,6 +208,9 @@
 @keyframes success-float { to { transform:translate(542px,157px); } }
 
 #strengths .strength-scene { margin-top:24px; max-width:410px; }
+@media (max-width:720px) {
+  #strengths .strength-scene { width:min(85%,350px); margin-inline:auto; }
+}
 @media (prefers-reduced-motion:no-preference) {
   .strength-scene .brief-bubble { animation:brief-float 2.6s ease-in-out infinite alternate; }
   .strength-scene .copy-line,.strength-scene .ai-glint { transform-box:fill-box; }
