@@ -52,4 +52,3 @@ body:not(.page-index) main .section.tint { background:#e3ebf780; }
   line-height:1.5;
 }
 #main #numbers a.editorial-link { display:flex; margin-inline:auto; }
-#main .business-motion-toggle { font-family:inherit; }

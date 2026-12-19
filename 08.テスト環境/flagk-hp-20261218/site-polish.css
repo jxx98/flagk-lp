@@ -137,3 +137,18 @@ body.page-index .footer-sitemap a:hover { color:#245991; text-decoration:underli
   html:root { scroll-behavior:auto!important; }
   .page-index *, .page-index *::before, .page-index *::after { animation:none!important; transition:none!important; }
 }
+
+@media(min-width:901px) {
+  body.page-index .home-footer .footer-sitemap {
+    display:flex; align-items:center; justify-content:space-evenly; container:footer-links / inline-size;
+  }
+  .footer-sitemap div { display:contents; }
+  body.page-index .footer-sitemap a { white-space:nowrap; padding:0 4px; }
+  @container footer-links (width < 825px) {
+    body.page-index .footer-sitemap a:is([href*="#profile"],[href*="#office"],[href="#footer-policy"]) { display:none; }
+  }
+  @container footer-links (width < 550px) {
+    body.page-index .footer-sitemap a[href$="#news"] { display:none; }
+    body.page-index .footer-sitemap a { font-size:13px; }
+  }
+}

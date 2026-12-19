@@ -18,20 +18,6 @@
   });
 })();
 
-// Pause the business flow highlight and the moving background together.
-(() => {
-  const toggles = document.querySelectorAll('.business-motion-toggle');
-  toggles.forEach(toggle => {
-    toggle.hidden = false;
-    toggle.addEventListener('click', () => {
-      const paused = toggle.closest('.page-index').classList.toggle('is-motion-paused');
-      toggles.forEach(control => {
-        control.textContent = paused ? '動きを再生する' : '動きを止める';
-      });
-    });
-  });
-})();
-
 // Keep the floating contact link clear of the contact panel and footer.
 (() => {
   const link = document.querySelector('.floating-contact');

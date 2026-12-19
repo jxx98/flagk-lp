@@ -199,17 +199,11 @@
   .sales-scene { max-width:440px; }
 }
 @media(prefers-reduced-motion:no-preference){
-  .biz-page #main .business-motion-toggle:not([hidden]) {
-    position:static; display:block; width:auto; height:auto; min-height:40px;
-    margin:4px 0 0 auto; padding:6px 10px; clip-path:none; font-size:12px;
-  }
-  .biz-page #flow .business-motion-toggle:not([hidden]) { margin-left:0; }
   .sales-scene .travel { animation:route-run 2s linear infinite; }
   .sales-scene .bar { animation:bar-grow 4s ease-in-out var(--lag) infinite; }
   .sales-scene .flag-wave { animation:flag-breeze 3s ease-in-out infinite alternate; }
   .sales-scene .notice { animation:success-float 3s ease-in-out infinite alternate; }
   .wheel-spin { animation:channel-cycle 26s linear infinite; }
-  .biz-page.is-motion-paused :is(.sales-scene svg *, .wheel-spin) { animation-play-state:paused; }
 }
 @keyframes route-run { to { stroke-dashoffset:-56; } }
 @keyframes bar-grow { 0%,100% { transform:scaleY(.45); } 40%,70% { transform:scaleY(1); } }
@@ -227,3 +221,36 @@
 @keyframes brief-float { to { transform:translateY(-8px); } }
 @keyframes menu-copy { 0%,100% { transform:scaleX(.18); } 18%,80% { transform:scaleX(1); } }
 @keyframes menu-spark { 50% { transform:scale(.72); opacity:.6; } }
+
+#quality .handover-example { background:#fff; padding:clamp(18px,3vw,36px); border-radius:14px; }
+#quality .handover-example h3 { font-size:clamp(16px,1.6vw,21px); margin:0; text-wrap:balance; }
+#quality .handover-example p { margin:8px 0 20px; }
+.handover-example ol { display:grid; grid-template-columns:repeat(3,1fr); gap:48px; list-style:none; margin:0; padding:0; }
+.handover-example li { position:relative; line-height:1.7; }
+.handover-example b { display:block; color:#23599b; }
+.handover-example li + li:before { content:""; position:absolute; left:-32px; top:22px; width:10px; height:10px; border:solid #6a97ce; border-width:2px 2px 0 0; transform:rotate(45deg); }
+@media(max-width:720px) {
+  .handover-example ol { grid-template-columns:1fr; gap:28px; }
+  .handover-example li + li:before { left:12px; top:-22px; transform:rotate(135deg); }
+}
+
+/* One route per role, with the text always readable. */
+.biz-alliance .job-route {
+  display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); list-style:none;
+  margin:18px 0 10px; padding:0; width:100%; container-type:inline-size;
+}
+.job-route li {
+  position:relative; display:grid; justify-items:center; align-content:start; gap:8px;
+  text-align:center; color:#244672; font-size:clamp(11px,3.45cqw,15px); font-weight:700; line-height:1.55;
+}
+.job-route svg { display:block; width:min(65%,80px); height:auto; }
+.job-route li + li::before {
+  content:""; position:absolute; top:min(10cqw,38px); left:0; width:8px; height:8px;
+  border:solid #4186c5; border-width:2px 2px 0 0; transform:translateX(-60%) rotate(45deg);
+}
+@media(prefers-reduced-motion:no-preference) {
+  .job-route li:nth-child(2) { --step-delay:.9s; }
+  .job-route li:nth-child(3) { --step-delay:1.8s; }
+  .job-route svg { animation:job-step 4.8s ease-in-out var(--step-delay,0s) infinite; }
+}
+@keyframes job-step { 0%,36%,100% { transform:translateY(0); } 16% { transform:translateY(-6px); } }
