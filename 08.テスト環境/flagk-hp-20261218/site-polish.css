@@ -152,3 +152,36 @@ body.page-index .footer-sitemap a:hover { color:#245991; text-decoration:underli
     body.page-index .footer-sitemap a { font-size:13px; }
   }
 }
+
+
+/* Keep the question and answer labels on the same baseline as their text. */
+.faq-items { --qa-indent: 2.25rem; }
+.faq-items summary { position:relative; padding-inline-start:var(--qa-indent); }
+.faq-items summary::before, .faq-items details > :is(p,dl)::before {
+  position:absolute; inset-inline-start:0; width:1.25rem; text-align:center;
+  font-size:1.25rem; font-weight:700; line-height:1.4;
+}
+.page-index #faq details p, .hiring-page #open-positions details dl {
+  position:relative; padding-inline-start:var(--qa-indent);
+}
+.faq-items details > :is(p,dl)::before { content:"A"; color:#147477; top:.12em; }
+.faq-items details > dl::before { top:16px; }
+.faq-items summary > span { min-width:0; text-wrap:balance; }
+
+/* Explicit icon width also counts towards the link's intrinsic size in Safari. */
+.page-index #main .home-canvas :is(#purpose,#business,#quality-preview) a.editorial-link {
+  width:max-content; max-width:100%;
+}
+.page-index #main .home-canvas a.editorial-link::after { width:40px; min-width:40px; }
+
+@media (max-width:850px) {
+  .faq-items { --qa-indent:1.85rem; }
+  .faq-items details > dl::before { top:12px; }
+  /* Prefer authored phrase boundaries. Allow emergency breaks on narrow screens. */
+  #main :is(p,span,li,dd,h3,dt,small):has(> wbr) {
+    word-break:keep-all; overflow-wrap:anywhere; line-break:strict;
+  }
+  #main :is(.about-description p,.opportunity-summary > span,.biz-feature p,.co-section p,.co-section dd,.contact-intro p) {
+    text-wrap:balance;
+  }
+}
