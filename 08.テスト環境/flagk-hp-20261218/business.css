@@ -57,10 +57,6 @@
 .biz-page .co-section { padding-block:clamp(56px,6vw,92px); }
 .biz-page .co-section .biz-feature { grid-template-columns:1.05fr 1fr; gap:clamp(32px,5vw,76px); }
 .biz-page .biz-feature img { aspect-ratio:1.15; object-fit:cover; }
-#solutions .biz-feature > img { height:auto; object-position:50% 10%; }
-@media (min-width:951px) {
-  #solutions .biz-feature > img { max-width:480px; aspect-ratio:3 / 2; justify-self:end; }
-}
 .biz-page #solutions h3 { margin-top:28px; font-size:clamp(21px,2.2vw,32px); line-height:1.55; }
 .biz-page .co-section a.biz-action {
   display:inline-flex; align-items:center; justify-content:space-between; gap:20px;
@@ -170,3 +166,53 @@
   .biz-case figcaption { left:8px; bottom:8px; padding:6px 10px; font-size:12px; }
   .biz-case figcaption img { width:72px; }
 }
+
+
+/* Sales illustrations */
+.sales-scene { position:relative; width:min(100%,540px); margin:auto; }
+.sales-scene svg { display:block; width:100%; height:auto; }
+.sales-scene .island { filter:drop-shadow(0 11px 10px #29579929); }
+.sales-scene .bar,.sales-scene .flag-wave { transform-box:fill-box; transform-origin:bottom left; }
+.biz-page #flow .co-wrap { grid-template-columns:1fr 1fr; align-items:center; }
+.biz-page #flow .biz-channels { grid-column:1/-1; display:grid; grid-template-columns:repeat(3,1fr); gap:3%; }
+.biz-page #flow .biz-channels li { flex-direction:column; align-items:start; gap:12px; scroll-margin-top:110px; }
+.biz-page #flow .biz-channels li:target { background:#ffffffa8; border-color:#316ac6; }
+.channel-wheel { position:relative; width:min(100%,480px); aspect-ratio:400/340; margin:auto; container-type:inline-size; }
+.wheel-track { width:100%; height:100%; }
+.wheel-spin { transform-origin:200px 176px; }
+.channel-wheel .wheel-center,.biz-page #flow .channel-wheel a {
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  position:absolute; transform:translate(-50%,-50%); margin:0; text-decoration:none;
+  border-radius:50%; aspect-ratio:1; font-weight:700; line-height:1.4;
+}
+.wheel-center { top:52%; left:50%; width:28%; color:white; font-size:clamp(18px,5.7cqw,28px); background:linear-gradient(145deg,#3262a1,#13294c); box-shadow:0 8px 22px #16305829; }
+.wheel-center span { font-size:.6em; letter-spacing:.06em; color:#c9e3ff; }
+.biz-page #flow .channel-wheel a { width:32%; background:white; color:#153256; gap:4px; font-size:clamp(11px,3.85cqw,18px); box-shadow:0 8px 26px #123f761f; border:2px solid white; }
+.channel-wheel a:nth-of-type(1) { top:19%; left:50%; --accent:#2863bc; }
+.channel-wheel a:nth-of-type(2) { top:71%; left:81%; --accent:#078783; }
+.channel-wheel a:nth-of-type(3) { top:71%; left:19%; --accent:#5757af; }
+.channel-wheel a svg { width:31%; fill:none; stroke:var(--accent); stroke-linejoin:round; stroke-linecap:round; stroke-width:1.65; }
+.biz-page #flow .channel-wheel a:is(:hover,:focus-visible) { border-color:var(--accent); }
+@media(max-width:950px){
+  .biz-page #flow .co-wrap,.biz-page #flow .biz-channels { grid-template-columns:minmax(0,1fr); gap:0; }
+  .biz-page #flow .biz-channels li { flex-direction:row; scroll-margin-top:80px; }
+  .sales-scene { max-width:440px; }
+}
+@media(prefers-reduced-motion:no-preference){
+  .biz-page #main .business-motion-toggle:not([hidden]) {
+    position:static; display:block; width:auto; height:auto; min-height:40px;
+    margin:4px 0 0 auto; padding:6px 10px; clip-path:none; font-size:12px;
+  }
+  .biz-page #flow .business-motion-toggle:not([hidden]) { margin-left:0; }
+  .sales-scene .travel { animation:route-run 2s linear infinite; }
+  .sales-scene .bar { animation:bar-grow 4s ease-in-out var(--lag) infinite; }
+  .sales-scene .flag-wave { animation:flag-breeze 3s ease-in-out infinite alternate; }
+  .sales-scene .notice { animation:success-float 3s ease-in-out infinite alternate; }
+  .wheel-spin { animation:channel-cycle 26s linear infinite; }
+  .biz-page.is-motion-paused :is(.sales-scene svg *, .wheel-spin) { animation-play-state:paused; }
+}
+@keyframes route-run { to { stroke-dashoffset:-56; } }
+@keyframes bar-grow { 0%,100% { transform:scaleY(.45); } 40%,70% { transform:scaleY(1); } }
+@keyframes flag-breeze { to { transform:skewY(7deg) scaleX(.89); } }
+@keyframes success-float { to { transform:translate(542px,157px); } }
+@keyframes channel-cycle { to { transform:rotate(360deg); } }

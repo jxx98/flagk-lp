@@ -20,14 +20,15 @@
 
 // Pause the business flow highlight and the moving background together.
 (() => {
-  const toggle = document.querySelector('.business-motion-toggle');
-  if (!toggle) return;
-  const page = toggle.closest('.page-index');
-
-  toggle.hidden = false;
-  toggle.addEventListener('click', () => {
-    const paused = page.classList.toggle('is-motion-paused');
-    toggle.textContent = paused ? '動きを再生する' : '動きを止める';
+  const toggles = document.querySelectorAll('.business-motion-toggle');
+  toggles.forEach(toggle => {
+    toggle.hidden = false;
+    toggle.addEventListener('click', () => {
+      const paused = toggle.closest('.page-index').classList.toggle('is-motion-paused');
+      toggles.forEach(control => {
+        control.textContent = paused ? '動きを再生する' : '動きを止める';
+      });
+    });
   });
 })();
 
