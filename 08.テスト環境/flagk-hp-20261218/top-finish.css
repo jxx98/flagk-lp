@@ -774,6 +774,7 @@
 }
 .opportunity-card a.opportunity-link > span {
   flex: 1;
+  font-size: inherit;
   text-align: center;
 }
 
