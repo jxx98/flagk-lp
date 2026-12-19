@@ -31,3 +31,15 @@
     observer.observe(document.querySelector('.home-footer'));
   }
 })();
+
+(() => {
+  const toggle = document.querySelector('#quality-preview .sales-toggle');
+  if (!toggle) return;
+  toggle.setAttribute('aria-expanded', 'false');
+  toggle.hidden = false;
+  toggle.addEventListener('click', () => {
+    const opening = toggle.getAttribute('aria-expanded') === 'false';
+    toggle.setAttribute('aria-expanded', String(opening));
+    toggle.textContent = opening ? '詳細を閉じる' : '連携の流れを見る';
+  });
+})();

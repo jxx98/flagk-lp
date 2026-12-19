@@ -1160,3 +1160,27 @@
   .sales-checks dl { grid-template-columns:1fr; gap:18px; margin:22px 0; }
   .sales-checks dd { margin-top:5px; }
 }
+
+.sales-checks :is(.sales-dialogue, .sales-toggle) { display:none; }
+@media (max-width:760px) {
+  .sales-checks .sales-dialogue {
+    display:block; width:min(100%,340px); margin:20px auto 22px;
+    filter:drop-shadow(0 7px 9px #1f568b16);
+  }
+  .sales-checks .sales-toggle:not([hidden]) {
+    display:flex; gap:18px; align-items:center; margin:auto; padding:8px 8px 8px 22px;
+    border:1px solid white; border-radius:40px; color:#172b48; background:#e5effc;
+    box-shadow:0 8px 18px #192e521a; font:inherit; font-weight:700; cursor:pointer;
+  }
+  .sales-toggle::after {
+    content:""; width:38px; height:38px; border-radius:50%;
+    background:linear-gradient(white,white) center/14px 2px no-repeat,
+      linear-gradient(white,white) center/2px 14px no-repeat,#254779;
+  }
+  .sales-toggle[aria-expanded="true"]::after { background-size:14px 2px,0 0,auto; }
+  .sales-toggle[aria-expanded="false"] + #sales-details { display:none; }
+}
+@media (max-width:760px) and (prefers-reduced-motion:no-preference) {
+  .dialogue-route { animation:dialogue-flow 2s linear infinite; }
+}
+@keyframes dialogue-flow { to { stroke-dashoffset:-42; } }
