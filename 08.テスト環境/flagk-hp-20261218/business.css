@@ -254,3 +254,11 @@
   .job-route .role-pop { animation:job-step 4.8s ease-in-out var(--step-delay,0s) infinite; }
 }
 @keyframes job-step { 0%,36%,100% { transform:translateY(0); } 16% { transform:translateY(-6px); } }
+
+/* Business overview */
+.biz-page #quality + #faq { background:#fff; }
+.biz-page #suppliers { scroll-margin-top:140px; }
+.biz-page #suppliers .business-partner-link {
+  color:#dbeaff; text-decoration:underline; text-underline-offset:5px; font-size:14px;
+}
+.biz-page #services .biz-case h3 { word-break:keep-all; overflow-wrap:anywhere; }
