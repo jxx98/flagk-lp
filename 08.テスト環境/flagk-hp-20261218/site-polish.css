@@ -195,7 +195,7 @@ body.page-index .footer-sitemap a:hover { color:#245991; text-decoration:underli
 }
 
 /* 営業実績 */
-#numbers.sales-record dd, #results .biz-stats dd {
+#main #numbers.sales-record dd, #main #results .biz-stats dd {
   font-weight:800; font-variant-numeric:tabular-nums; white-space:nowrap;
 }
 #numbers.sales-record dd small, #results .biz-stats dd span {
@@ -204,6 +204,6 @@ body.page-index .footer-sitemap a:hover { color:#245991; text-decoration:underli
 #results .biz-stats div { container-type:inline-size; }
 #results .biz-stats dd {
   font-size:clamp(20px,6vw,36px);
-  font-size:clamp(18px,18cqi,36px);
+  font-size:clamp(18px,17cqi,36px);
   letter-spacing:normal;
 }
