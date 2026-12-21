@@ -55,3 +55,7 @@
 @media(max-width:370px) {
   .partner-page #products .biz-action { gap:6px; padding-left:12px; }
 }
+
+@media (min-width:901px) {
+  .partner-page .home-footer-lps { align-self:center; }
+}
