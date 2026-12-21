@@ -45,3 +45,11 @@
 @media(max-width:600px) {
   .hiring-page .job-terms div { grid-template-columns:1fr; gap:4px; }
 }
+
+.hiring-page .training-intro img {
+  display:block; width:100%; height:auto; margin-top:clamp(20px,3vw,36px);
+  border-radius:16px;
+}
+@media (max-width:950px) {
+  .hiring-page .training-intro img { aspect-ratio:1.8; object-fit:cover; }
+}
