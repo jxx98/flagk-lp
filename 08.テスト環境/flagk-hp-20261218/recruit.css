@@ -15,12 +15,10 @@
 .job-terms dd { margin:0; color:#375983; }
 @media(min-width:951px) {
   .hiring-page .co-split { grid-template-columns:34% minmax(0,1fr); }
-  .hiring-page #people .biz-feature img { aspect-ratio:1.28; }
 }
 @media(max-width:950px) {
   .hiring-page .co-split { grid-template-columns:minmax(0,1fr); }
   .hiring-page .biz-feature > img { aspect-ratio:1.8; }
-  .hiring-page #people img { order:1; }
 }
 @media(max-width:720px) {
   .hiring-page .co-index a { font-size:clamp(12px,3.6vw,15px); gap:3px; }
@@ -38,6 +36,12 @@
 }
 .hiring-page #work { padding-top:clamp(40px,5vw,72px); }
 .hiring-page #work .biz-alliance h3 { text-wrap:pretty; }
-@media(max-width:720px) {
-  .hiring-page #people a.biz-action { font-size:14px; gap:10px; }
+
+.hiring-page .career-paths {
+  display:grid; gap:6px 16px; grid-template-columns:repeat(auto-fit,minmax(min(100%,16em),1fr));
+  margin:16px 0 0; padding-left:1.2em; line-height:1.7; color:#254b78;
+}
+.hiring-page .career-paths li::marker { color:#3574af; }
+@media(max-width:600px) {
+  .hiring-page .job-terms div { grid-template-columns:1fr; gap:4px; }
 }
