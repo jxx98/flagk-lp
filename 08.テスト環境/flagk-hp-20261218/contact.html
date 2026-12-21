@@ -28,12 +28,12 @@
         <div class="contact-intro">
           <h2 id="form-heading">ご相談・お問い合わせ<span lang="en">CONTACT FORM</span></h2>
           <p>商材の取り扱いや<wbr>事業提携、<wbr>代理店・紹介店としての<wbr>協業、<wbr>採用に関する<wbr>ご相談を<wbr>承ります。</p>
-          <p class="contact-email">採用・代理店・事業提携の共通窓口<br><a href="mailto:info@flagk-co.jp">info@flagk-co.jp</a></p>
           <a class="line-jump" href="#line-contact">Uber Eatsの店舗登録・出店申請は<wbr>公式LINEへ</a>
           <p class="contact-required-note"><span class="required">必須</span>の項目はすべてご入力ください。</p>
         </div>
         
-<form id="contact-form" class="contact-form">
+<form id="contact-form" class="contact-form" method="post">
+<input type="hidden" name="form_type" value="hp">
 <div class="field">
 <label for="category">お問い合わせ種別<span class="required">必須</span></label><select id="category" name="category" required><option value="">選択してください</option><option value="事業提携・商材のご相談">事業提携・商材のご相談</option><option value="パートナー・代理店のご相談">パートナー・代理店のご相談</option><option value="採用について">採用について</option><option value="その他">その他</option></select></div>
 <div class="field">
@@ -44,7 +44,7 @@
 <label for="email">メールアドレス<span class="required">必須</span></label><input id="email" name="email" type="email" required maxlength="254" autocomplete="off"></div>
 <div class="field">
 <label for="message">お問い合わせ内容<span class="required">必須</span></label><textarea aria-describedby="message-help" id="message" name="message" required maxlength="5000"></textarea><small id="message-help">ご相談の内容をご記入ください。</small></div>
-<div class="contact-policy"><label class="privacy-consent" for="privacy-consent"><input type="checkbox" id="privacy-consent" name="privacy_consent" value="agreed" required><span><a href="https://flagk-co.jp/privacy-policy.html" target="_blank" rel="noopener noreferrer">個人情報保護方針</a>に同意する<span class="required">必須</span></span></label></div><button id="review-button" class="button" type="submit">入力内容を確認する</button></form>
+<div class="contact-policy"><label class="privacy-consent" for="privacy-consent"><input type="checkbox" id="privacy-consent" name="privacy" value="agreed" required><span><a href="https://flagk-co.jp/privacy-policy.html" target="_blank" rel="noopener noreferrer">個人情報保護方針</a>に同意する<span class="required">必須</span></span></label></div><button id="review-button" class="button" type="submit">入力内容を確認する</button></form>
         <section id="line-contact" aria-labelledby="line-title">
           <div>
             <h2 id="line-title">公式LINEでのご相談</h2>
