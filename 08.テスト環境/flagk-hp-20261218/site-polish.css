@@ -207,3 +207,26 @@ body.page-index .footer-sitemap a:hover { color:#245991; text-decoration:underli
   font-size:clamp(18px,17cqi,36px);
   letter-spacing:normal;
 }
+
+/* Static weights for consistent JP rendering across browsers. */
+@font-face { font-family:"Noto Sans JP"; font-weight:400; font-style:normal; font-display:swap; src:url("assets/fonts/noto-jp-400.woff2") format("woff2"); }
+@font-face { font-family:"Noto Sans JP"; font-weight:500; font-style:normal; font-display:swap; src:url("assets/fonts/noto-jp-500.woff2") format("woff2"); }
+@font-face { font-family:"Noto Sans JP"; font-weight:600; font-style:normal; font-display:swap; src:url("assets/fonts/noto-jp-600.woff2") format("woff2"); }
+@font-face { font-family:"Noto Sans JP"; font-weight:700; font-style:normal; font-display:swap; src:url("assets/fonts/noto-jp-700.woff2") format("woff2"); }
+@font-face { font-family:"Noto Sans JP"; font-weight:800; font-style:normal; font-display:swap; src:url("assets/fonts/noto-jp-800.woff2") format("woff2"); }
+
+/* Keep all logo artwork visible. The 2481 x 709 image includes transparent margins. */
+body[class] .header .header-inner .logo {
+  transform: translateY(2px);
+  overflow: visible;
+  flex-shrink: 1;
+  min-width: 0;
+}
+body[class] .header .header-inner .logo img {
+  width: 116%;
+  max-width: none;
+  height: auto;
+  left: -6.5%;
+  top: 50%;
+  transform: translateY(-47%);
+}
