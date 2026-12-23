@@ -22,6 +22,7 @@ if(form){
  ]);
  function updateFields() {
   const value = form.elements.category.value;
+  form.elements.inquiry_type.value=value;
   const hiring = value === categories.recruit;
   company.required = !hiring;
   status.textContent = hiring ? '任意' : '必須';
@@ -44,6 +45,7 @@ if(form){
    review.append(dt,dd);
   }
   dialog.showModal();
+  form.dispatchEvent(new Event('hp-review'));
  });
  document.querySelector('#close-review').addEventListener('click',()=>dialog.close());
  dialog.addEventListener('close',()=>{review.replaceChildren();document.querySelector('#review-button').focus();});
