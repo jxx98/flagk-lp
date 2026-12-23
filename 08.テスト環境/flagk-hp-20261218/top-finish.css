@@ -300,6 +300,7 @@
   margin-block: 0;
 }
 
+.page-index #partners { overflow:hidden; }
 .page-index .home-canvas .opportunity-grid > :is(#partners, #recruit) {
   position: relative;
   isolation: isolate;
