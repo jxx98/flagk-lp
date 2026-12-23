@@ -230,3 +230,5 @@ body[class] .header .header-inner .logo img {
   top: 50%;
   transform: translateY(-47%);
 }
+
+:is(#purpose,#business,#news,#contact,#major-clients,#service-panel-01,#service-panel-02) { scroll-margin-top: 100px; }

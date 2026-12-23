@@ -37,7 +37,7 @@ if(form){
   e.preventDefault();
   if(!form.reportValidity())return;
   review.replaceChildren();
-  for(const [name,label] of [['category','お問い合わせ種別'],['company','会社名'],['name','お名前'],['email','メールアドレス'],['message','お問い合わせ内容']]){
+  for(const [name,label] of [['category','お問い合わせ種別'],['company','会社名'],['name','お名前'],['tel','電話番号'],['email','メールアドレス'],['message','お問い合わせ内容']]){
    if(name==='company' && !company.required && !company.value.trim()) continue;
    const dt=document.createElement('dt');dt.textContent=label;
    const dd=document.createElement('dd');dd.textContent=form.elements[name].value;
