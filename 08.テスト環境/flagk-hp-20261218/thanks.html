@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google tag (gtag.js) -->
+  
+  
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>【休業期間中の表示確認】お問い合わせ完了 | 株式会社FlagK</title>
+  <meta name="robots" content="noindex,nofollow">
+  
+  
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-accent: #5577a8;
+      --font-body: 'Helvetica Neue', 'Arial', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif;
+    }
+    body {
+      font-family: var(--font-body);
+      background: #f5f5f7;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: #ffffff;
+      border-bottom: 3px solid var(--color-accent);
+      padding: 0 40px;
+      height: 80px;
+      display: flex;
+      align-items: center;
+    }
+    header a { display: flex; align-items: center; text-decoration: none; }
+    header img { height: 60px; width: auto; }
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 24px;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 4px;
+      padding: 64px 48px;
+      text-align: center;
+      max-width: 680px;
+      width: 100%;
+    }
+    .icon {
+      width: 56px;
+      height: 56px;
+      background: var(--color-accent);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 28px;
+    }
+    .icon svg { width: 28px; height: 28px; }
+    h1 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-bottom: 20px;
+      letter-spacing: 0.05em;
+    }
+    p {
+      font-size: 0.9375rem;
+      line-height: 1.9;
+      color: #555555;
+      margin-bottom: 12px;
+    }
+    .tel-note {
+      font-size: 1rem;
+    }
+    .tel-number {
+      display: inline-block;
+      color: var(--color-accent);
+      font-weight: 700;
+      font-size: 1.3rem;
+      letter-spacing: 0.03em;
+      text-decoration: none;
+      white-space: nowrap;
+      margin: 0 2px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 36px;
+      padding: 14px 40px;
+      background: #1a1a1a;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      border-radius: 2px;
+    }
+    .msg-br-sp { display: none; }
+    @media (max-width: 768px) {
+      header { padding: 0 16px; height: 60px; }
+      header img { height: 40px; }
+      .card { padding: 48px 24px; }
+      .msg-br-sp { display: inline; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html">
+      <img src="assets/logo.png" alt="株式会社FlagK">
+    </a>
+  </header>
+  <main>
+    <div class="card">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="20 6 9 17 4 12"/>
+        </svg>
+      </div>
+      <h1>お問い合わせありがとうございました。</h1>
+      <aside id="winter-2026" aria-labelledby="winter-heading" style="margin:20px auto;padding:16px clamp(12px,3vw,22px);border-radius:12px;background:#edf4fc;color:#223344;font-size:15px;line-height:1.8;letter-spacing:normal">
+        <strong id="winter-heading" style="display:block;color:#234f80;font-size:16px">年末年始休業のお知らせ</strong>
+        <div style="font-size:14px;margin:6px 0 10px"><span style="display:inline-block">2026年12月25日（金）</span>〜<wbr><span style="display:inline-block">2027年1月3日（日）</span></div>
+        <div style="text-align:center;text-wrap:balance;margin:auto"><span style="display:inline-block">休業中のお問い合わせには、</span><strong style="color:#234f80;display:inline-block">1月4日（月）以降、</strong><span style="display:inline-block">順次ご連絡いたします。</span></div>
+      </aside>
+      <div id="winter-normal" hidden><p id="msg">担当者より、平日9:30〜18:30の営業時間内に<br class="msg-br-sp">順次ご連絡いたします。<br>土日・祝日にいただいたお問い合わせは、翌営業日より順次対応いたします。</p></div>
+      
+      <p class="tel-note">ご連絡は、フリーダイヤル<a href="tel:0800-805-2440" class="tel-number">0800-805-2440</a>からお電話いたします。</p>
+      <a class="btn" id="back-btn" href="index.html">トップページへ戻る</a>
+    </div>
+  </main>
+  <script>
+    // 文言は全種別・HP/LP共通。LPフォームの場合のみ戻り先ボタンを切り替える
+    var LP_TYPES = ['hero', 'mobile', 'tel', 'campaign', 'resource', 'promotion'];
+    var type = new URLSearchParams(location.search).get('type');
+    if (new URLSearchParams(location.search).get('lp_variant') === 'partner_recruitment') {
+      document.getElementById('back-btn').href = 'partner.html';
+      document.getElementById('back-btn').textContent = '代理店募集ページへ戻る';
+    } else if (type && LP_TYPES.indexOf(type) !== -1) {
+      document.getElementById('back-btn').href = 'index.html';
+      document.getElementById('back-btn').textContent = 'メインページへ戻る';
+    }
+  </script>
+  
+</body>
+</html>
