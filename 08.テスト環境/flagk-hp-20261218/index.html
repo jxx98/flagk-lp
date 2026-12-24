@@ -225,6 +225,14 @@
   <div class="editorial-wrap editorial-columns">
     <h2 class="editorial-display home-section-title"><span>お知らせ</span><span lang="en">NEWS</span></h2>
     <ul class="editorial-index news-list">
+      <li id="winter-2026" class="news-item">
+        <div class="news-meta"><time datetime="2026-12-24">2026.12.24</time><span class="news-tag">会社情報</span></div>
+        <div class="news-title" style="min-width:0">
+          <strong>年末年始休業のお知らせ</strong>
+          <div style="margin-top:.45em;line-height:1.8;font-size:.95em"><span style="display:inline-block">2026年12月25日（金）</span>〜<wbr><span style="display:inline-block">2027年1月3日（日）</span></div>
+          <div style="margin-top:.35em;font-size:.95em;line-height:1.8"><span style="display:inline-block">休業中のお問い合わせには、</span><strong style="display:inline-block">1月4日（月）以降、</strong><span style="display:inline-block">順次ご連絡いたします。</span></div>
+        </div>
+      </li>
       <li>
         <div class="news-meta"><time datetime="2026-11-04">2026.11.04</time><span class="news-tag">方針</span></div>
         <a href="https://flagk-co.jp/customer-harassment-policy.html">カスタマーハラスメントに対する<wbr>基本方針を公開</a>
@@ -238,6 +246,29 @@
         <span>Uber Eatsの<wbr>一次代理店として<wbr>参画</span>
       </li>
     </ul>
+<script>
+(() => {
+  const notice = document.getElementById('winter-2026');
+  const normal = document.getElementById('winter-normal');
+  const start = Date.parse('2026-12-25T00:00:00+09:00');
+  const end = Date.parse('2027-01-04T00:00:00+09:00');
+  let timer;
+  function update() {
+    clearTimeout(timer);
+    const now = Date.now();
+    if (normal) normal.style.display = now >= start && now < end ? 'none' : '';
+    if (now >= end) {
+      notice.remove();
+      window.removeEventListener('pageshow', update);
+      return;
+    }
+    const next = now < start ? start : end;
+    timer = setTimeout(update, Math.min(next - now, 2147483647));
+  }
+  window.addEventListener('pageshow', update);
+  update();
+})();
+</script>
   </div>
 </section>
 
